@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Obrigado por entrar em contato com a Padaria Letícia.">
+    <meta name="theme-color" content="#b5121b">
+    <title>Mensagem enviada | Padaria Letícia</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        .thank-you-section {
+            min-height: 75vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        .thank-you-content {
+            max-width: 650px;
+            width: 100%;
+        }
+        .success-icon {
+            width: 100px;
+            height: 100px;
+            background: #e9f7ef;
+            color: #219653;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 45px;
+            margin: 0 auto 30px;
+        }
+        .thank-you-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(32px, 5vw, 46px);
+            margin-bottom: 20px;
+            color: #252525;
+        }
+        .thank-you-content p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        .thank-you-content .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        @media (max-width: 600px) {
+            .thank-you-section { min-height: 70vh; padding: 60px 20px; }
+            .success-icon { width: 85px; height: 85px; font-size: 38px; }
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header">
+            <a class="logo" href="index.html">
+                <img src="images/logo-padaria.png" alt="Padaria Letícia">
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="thank-you-section">
+            <div class="thank-you-content">
+                <div class="success-icon" aria-hidden="true">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <span class="eyebrow">Padaria Letícia</span>
+                <h1>Mensagem enviada com sucesso!</h1>
+                <p>Agradecemos por entrar em contato conosco. Recebemos sua mensagem e nossa equipe terá prazer em atendê-lo.</p>
+                <p>Será sempre um prazer receber você!</p>
+                <a href="index.html" class="btn btn-red">
+                    <i class="fa-solid fa-house"></i>
+                    Voltar ao início
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="bottom">
+                © 2026 Padaria Letícia. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
