@@ -2792,3 +2792,332 @@ button:focus-visible {
         animation-iteration-count: 1 !important;
     }
 }
+
+/* =========================================================
+   HERO PRINCIPAL — FOTO EM TODA A ÁREA E CONTEÚDO SOBREPOSTO
+   Atualização da página inicial da Padaria Letícia
+========================================================= */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    min-height: 560px;
+    height: clamp(560px, 46vw, 680px);
+    overflow: hidden;
+    color: #fff;
+    background: #3a1718;
+}
+
+/* Fotografia ocupa toda a largura e toda a altura do banner. */
+.hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
+    object-fit: cover;
+    object-position: center 55%;
+    box-shadow: none;
+}
+
+/* Degradê escuro: mantém a foto visível e o texto legível. */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        linear-gradient(90deg,
+            rgba(28, 8, 10, .84) 0%,
+            rgba(40, 10, 13, .70) 43%,
+            rgba(40, 10, 13, .28) 100%),
+        linear-gradient(0deg,
+            rgba(20, 7, 8, .22),
+            rgba(20, 7, 8, .08));
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    width: min(1180px, 92%);
+    min-height: 560px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 65px 0;
+}
+
+.hero-text {
+    width: 100%;
+    max-width: 850px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.hero .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 18px;
+    color: #ffe1df;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero .eyebrow::before {
+    content: "";
+    display: block;
+    width: 32px;
+    height: 2px;
+    border-radius: 10px;
+    background: #f4c5c4;
+}
+
+.hero h1 {
+    max-width: 760px;
+    margin: 0 0 19px;
+    color: #fff;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(42px, 5vw, 66px);
+    font-weight: 700;
+    line-height: 1.06;
+    letter-spacing: -.8px;
+    text-shadow: 0 3px 18px rgba(0, 0, 0, .2);
+}
+
+.hero h1 span {
+    display: block;
+    color: #ffd5d3;
+}
+
+.hero p {
+    max-width: 610px;
+    margin: 0 0 30px;
+    color: rgba(255, 255, 255, .94);
+    font-size: 17px;
+    line-height: 1.7;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, .2);
+}
+
+.hero .actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.hero .actions .btn,
+.hero .actions .btn-outline-white {
+    min-height: 49px;
+    padding: 13px 20px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.25;
+    box-shadow: 0 7px 22px rgba(0, 0, 0, .17);
+    transition:
+        transform .25s ease,
+        background-color .25s ease,
+        box-shadow .25s ease;
+}
+
+.hero .actions .btn:hover,
+.hero .actions .btn-outline-white:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 11px 26px rgba(0, 0, 0, .23);
+}
+
+.hero .actions .btn-white {
+    background: #fff;
+    color: #8f1019;
+}
+
+.hero .actions .btn-white:hover {
+    background: #fff2ef;
+    color: #720b13;
+}
+
+.hero .actions .btn-outline-white {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    border: 1px solid rgba(255, 255, 255, .82);
+    background: rgba(255, 255, 255, .10);
+    color: #fff;
+    backdrop-filter: blur(5px);
+}
+
+.hero .actions .btn-outline-white:hover {
+    background: rgba(255, 255, 255, .2);
+}
+
+/* Terceiro botão: destaque próprio, sem fugir da identidade da marca. */
+.hero .actions .btn-business {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    border: 1px solid #fff;
+    background: #b5121b;
+    color: #fff;
+}
+
+.hero .actions .btn-business:hover {
+    background: #8f0e17;
+    color: #fff;
+}
+
+.hero .business-arrow {
+    margin-left: 2px;
+    font-size: 11px;
+    opacity: .85;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .hero {
+        min-height: 540px;
+        height: auto;
+    }
+
+    .hero-content {
+        min-height: 540px;
+        padding: 60px 0;
+    }
+
+    .hero-text {
+        max-width: 760px;
+    }
+
+    .hero h1 {
+        font-size: clamp(40px, 6vw, 58px);
+    }
+
+    .hero .actions {
+        gap: 10px;
+    }
+
+    .hero .actions .btn,
+    .hero .actions .btn-outline-white {
+        padding: 12px 16px;
+        font-size: 13px;
+    }
+}
+
+/* Celular: texto centralizado e botões empilhados sobre a fotografia. */
+@media (max-width: 760px) {
+    .hero {
+        min-height: 650px;
+        height: auto;
+    }
+
+    .hero-image img {
+        object-position: 58% center;
+    }
+
+    .hero::before {
+        background:
+            linear-gradient(180deg,
+                rgba(25, 7, 9, .55) 0%,
+                rgba(25, 7, 9, .73) 48%,
+                rgba(25, 7, 9, .86) 100%);
+    }
+
+    .hero-content {
+        width: min(100% - 36px, 560px);
+        min-height: 650px;
+        padding: 58px 0 52px;
+        justify-content: center;
+    }
+
+    .hero-text {
+        align-items: center;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .hero .eyebrow {
+        justify-content: center;
+        margin-bottom: 16px;
+        font-size: 11px;
+        letter-spacing: 2.5px;
+    }
+
+    .hero h1 {
+        max-width: 560px;
+        margin-bottom: 17px;
+        font-size: clamp(36px, 9vw, 48px);
+        line-height: 1.08;
+    }
+
+    .hero p {
+        max-width: 470px;
+        margin: 0 auto 25px;
+        font-size: 15px;
+        line-height: 1.65;
+    }
+
+    .hero .actions {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 11px;
+    }
+
+    .hero .actions .btn,
+    .hero .actions .btn-outline-white {
+        width: 100%;
+        max-width: 360px;
+        min-height: 50px;
+        padding: 13px 16px;
+        font-size: 14px;
+        text-align: center;
+    }
+}
+
+/* Celulares estreitos */
+@media (max-width: 380px) {
+    .hero {
+        min-height: 680px;
+    }
+
+    .hero-content {
+        min-height: 680px;
+        width: calc(100% - 30px);
+        padding-top: 45px;
+        padding-bottom: 45px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    .hero .actions .btn,
+    .hero .actions .btn-outline-white {
+        font-size: 13px;
+    }
+}
