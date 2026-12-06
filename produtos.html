@@ -1,1301 +1,602 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-        content="Conheça os produtos da Padaria Letícia: pães, bolos, doces, salgados, cafés e bebidas em Belo Horizonte.">
-
-    <meta name="theme-color" content="#b5121b">
 
     <title>Produtos | Padaria Letícia</title>
 
+    <meta name="description" content="Conheça os produtos da Padaria Letícia: pães, bolos, doces, roscas, salgados e bebidas. Tradição familiar em Belo Horizonte desde 1996.">
+    <meta name="theme-color" content="#35251f">
+    <meta name="author" content="Padaria Letícia">
 
-    <!-- GOOGLE FONTS -->
+    <link rel="canonical" href="https://padarialeticia.com/produtos.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Produtos | Padaria Letícia">
+    <meta property="og:description" content="Conheça um pouco dos sabores e produtos da Padaria Letícia.">
+    <meta property="og:url" content="https://padarialeticia.com/produtos.html">
+    <meta property="og:image" content="https://padarialeticia.com/images/paes.jpeg">
+
+    <link rel="icon" href="images/Favicon.png" type="image/png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link rel="preconnect"
-        href="https://fonts.gstatic.com"
-        crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
-        rel="stylesheet">
-
-
-    <!-- FONT AWESOME -->
-
-    <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-
-    <!-- CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <link rel="stylesheet" href="style.css">
-
+    <link rel="stylesheet" href="produtos.css">
 </head>
 
+<body class="products-page">
 
-<body>
-
-
-    <!-- =====================================================
-         BARRA SUPERIOR
-    ====================================================== -->
-
+    <!-- BARRA SUPERIOR -->
     <div class="topbar">
-
-        <div class="container">
-
+        <div class="container topbar-content">
             <span>
-                <i class="fa-solid fa-location-dot"></i>
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
                 Belo Horizonte - MG
             </span>
 
-            <span class="clock">
-                <i class="fa-regular fa-clock"></i>
-                Venha nos visitar!
+            <span>
+                <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                Todos os dias, das 06h às 21h
             </span>
-
         </div>
-
     </div>
 
-
-
-    <!-- =====================================================
-         CABEÇALHO
-    ====================================================== -->
-
-    <header>
-
+    <!-- CABEÇALHO -->
+    <header class="site-header">
         <div class="container header">
 
-
-            <!-- MENU ESQUERDO -->
-
-            <nav class="nav-left">
-
-                <a href="index.html">
-                    Início
-                </a>
-
-                <a href="historia.html">
-                    Nossa história
-                </a>
-
-                <a href="produtos.html" class="active">
-                    Ver produtos
-                </a>
-
+            <nav class="nav-left" id="nav-esquerda" aria-label="Navegação principal">
+                <a href="index.html">Início</a>
+                <a href="historia.html">Nossa história</a>
+                <a href="produtos.html" aria-current="page">Produtos</a>
             </nav>
 
-
-
-            <!-- LOGO CENTRAL -->
-
-            <a class="logo" href="index.html">
-
-                <img
-                    src="images/logo-padaria.png"
-                    alt="Padaria Letícia">
-
+            <a class="logo" href="index.html" aria-label="Padaria Letícia - Página inicial">
+                <img src="images/Logo.png" alt="Padaria Letícia desde 1996">
             </a>
 
-
-
-            <!-- MENU DIREITO -->
-
-            <nav class="nav-right">
-
-                <a href="/#galeria">
-                    Galeria
+            <nav class="nav-right" id="nav-direita" aria-label="Navegação complementar">
+                <a href="index.html#galeria">Galeria</a>
+                <a href="index.html#localizacao">Visite-nos</a>
+                <a href="contato.html">Contato</a>
+                <a href="https://pages.padarialeticia.com/" target="_blank" rel="noopener noreferrer">
+                    Para empresas
                 </a>
-
-                <a href="/#localizacao">
-                    Visite-nos
-                </a>
-
-                <a href="contato.html">
-                    Fale conosco
-                </a>
-
             </nav>
-
-
-
-            <!-- MENU MOBILE -->
 
             <button
                 class="menu"
-                aria-label="Abrir menu">
-
-                <i class="fa-solid fa-bars"></i>
-
+                type="button"
+                aria-label="Abrir menu"
+                aria-expanded="false"
+                aria-controls="nav-esquerda nav-direita"
+            >
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
             </button>
 
-
         </div>
-
     </header>
-
-
-
-    <!-- =====================================================
-         CONTEÚDO PRINCIPAL
-    ====================================================== -->
 
     <main>
 
+        <!-- BANNER PRINCIPAL -->
+        <section class="products-hero" aria-labelledby="products-title">
 
+            <img
+                class="products-hero-image"
+                src="images/paes.jpg"
+                alt=""
+                fetchpriority="high"
+                width="900"
+                height="400"
+            >
 
-        <!-- =================================================
-             HERO
-        ================================================== -->
+            <div class="products-hero-overlay"></div>
 
-        <section class="page-hero">
+            <div class="container products-hero-content">
+                <span class="home-section-tag">Padaria Letícia · Desde 1996</span>
 
-            <div>
-
-                <div class="eyebrow">
-                    Padaria Letícia
-                </div>
-
-                <h1>
-                    Nossos produtos
+                <h1 id="products-title">
+                    Sabores que fazem parte da sua história.
                 </h1>
 
                 <p>
-                    Sabores preparados com carinho para fazer parte
-                    dos seus melhores momentos.
+                    Tradição, cuidado e variedade para acompanhar os momentos
+                    simples e especiais do seu dia.
                 </p>
 
+                <a href="#categorias" class="home-btn home-btn-primary">
+                    Conheça nossos produtos
+                </a>
             </div>
 
         </section>
 
-
-
-        <!-- =================================================
-             PÃES
-        ================================================== -->
-
-        <section
-            class="section cream"
-            id="paes">
+        <!-- INTRODUÇÃO E NAVEGAÇÃO DAS CATEGORIAS -->
+        <section class="products-intro section-padding" id="categorias">
 
             <div class="container">
 
+                <div class="products-heading">
+                    <span class="home-section-tag">Nossas delícias</span>
 
-                <div class="title">
+                    <h2>Um pouco do que espera por você</h2>
 
-                    <span>
-                        Padaria
-                    </span>
+                    <p>
+                        Conheça algumas das categorias da Padaria Letícia.
+                        A variedade pode mudar conforme a produção e o dia.
+                    </p>
+                </div>
 
-                    <h2>
+                <nav class="products-category-nav" aria-label="Navegar pelas categorias">
+                    <a href="#paes">
+                        <i class="fa-solid fa-bread-slice" aria-hidden="true"></i>
                         Pães
-                    </h2>
-
-                    <p>
-                        Pães fresquinhos para todos os momentos.
-                    </p>
-
-                </div>
-
-
-                <div class="products">
-
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/paes.jpeg"
-                                alt="Pães fresquinhos da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-
-                            <h3>
-                                Pães fresquinhos
-                            </h3>
-
-                        </div>
-
-                    </article>
-
-
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/paoespecial.jpeg"
-                                alt="Pães especiais da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-
-                            <h3>
-                                Pães especiais
-                            </h3>
-
-                        </div>
-
-                    </article>
-
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/pao1.jpeg"
-                                alt="Pães especiais da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-
-                            <h3>
-                                Pães saborosos
-                            </h3>
-
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =================================================
-             BOLOS
-        ================================================== -->
-
-        <section
-            class="section"
-            id="bolos">
-
-            <div class="container">
-
-
-                <div class="title">
-
-                    <span>
-                        Confeitaria
-                    </span>
-
-                    <h2>
-                        Bolos
-                    </h2>
-
-                    <p>
-                        Deliciosos bolos para deixar seus momentos ainda mais especiais.
-                    </p>
-
-                </div>
-
-
-
-                <div class="products products-gallery">
-
-
-                    <!-- BOLO 1 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/bolos.jpeg"
-                                alt="Bolo da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Delícias da Confeitaria</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- BOLO 2 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/bolos+.jpeg"
-                                alt="Bolo da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Sabores que Encantam</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- BOLO 3 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/bolo1.png"
-                                alt="Bolo da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Momentos Mais Doces</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- BOLO 4 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/bolo2.jpeg"
-                                alt="Bolo da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Feitos com Carinho</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- BOLO 5 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/bolos (2).jpeg"
-                                alt="Bolo da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Especialidades da Casa</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- BOLO 6 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/bolo4.jpeg"
-                                alt="Bolo da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Uma Fatia de Carinho</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- BOLO 7 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/tipos_de_bolos.jpeg"
-                                alt="Bolo da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Para Adoçar o Dia</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- BOLO 8 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/bolo5.jpeg"
-                                alt="Bolo da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Do Jeito que Você Gosta</h3>
-                        </div>
-
-                    </article>
-
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =================================================
-             DOCES
-        ================================================== -->
-
-        <section
-            class="section cream"
-            id="doces">
-
-            <div class="container">
-
-
-                <div class="title">
-
-                    <span>
-                        Confeitaria
-                    </span>
-
-                    <h2>
+                    </a>
+
+                    <a href="#bolos">
+                        <i class="fa-solid fa-cake-candles" aria-hidden="true"></i>
+                        Bolos e tortas
+                    </a>
+
+                    <a href="#doces">
+                        <i class="fa-solid fa-cookie-bite" aria-hidden="true"></i>
                         Doces
-                    </h2>
+                    </a>
 
-                    <p>
-                        Doces e sobremesas preparados para adoçar o seu dia.
-                    </p>
-
-                </div>
-
-
-
-                <div class="products products-gallery">
-
-
-                    <!-- DOCE 1 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/doce1.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Tentação de Chocolate</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- DOCE 2 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/doce8.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Doçura que Surpreende</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- DOCE 3 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/doce3.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Um Pedacinho de Felicidade</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- DOCE 4 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/doce4.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Encanto em Cada Camada</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- DOCE 5 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/Doce6.jpg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Aquele Doce Irresistível</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- DOCE 6 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/doce2.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Carinho em Forma de Doce</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- DOCE 7 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/doce7.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Para Comer com os Olhos</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- DOCE 8 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/pudim.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>O Final Perfeito</h3>
-                        </div>
-
-                    </article>
-
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-
-        <!-- =================================================
-             ROSCA
-        ================================================== -->
-
-        <section
-            class="section cream"
-            id="roscas">
-
-            <div class="container">
-
-
-                <div class="title">
-
-                    <span>
-                        Confeitaria
-                    </span>
-
-                    <h2>
+                    <a href="#roscas">
+                        <i class="fa-solid fa-ring" aria-hidden="true"></i>
                         Roscas
-                    </h2>
+                    </a>
 
-                    <p>
-                        Roscas preparadas para adoçar o seu dia.
-                    </p>
-
-                </div>
-
-
-
-                <div class="products products-gallery">
-
-
-                    <!-- ROSCA 1 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/rosca.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Tentação de Chocolate</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- ROSCA 2 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/rosca1.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Doçura que Surpreende</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- ROSCA 3 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/rosca2.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Um Pedacinho de Felicidade</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- ROSCA 4 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/rosca3.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Encanto em Cada Camada</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- ROSCA 5 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/rosca4.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Aquele Doce Irresistível</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- ROSCA 6 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/rosca5.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Carinho em Forma de Doce</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- ROSCA 7 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/doce1.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Para Comer com os Olhos</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- ROSCA 8 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/pao1.jpeg"
-                                alt="Doce da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>O Final Perfeito</h3>
-                        </div>
-
-                    </article>
-
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- =================================================
-             SALGADOS
-        ================================================== -->
-
-        <section
-            class="section"
-            id="salgados">
-
-            <div class="container">
-
-
-                <div class="title">
-
-                    <span>
-                        Lanches
-                    </span>
-
-                    <h2>
+                    <a href="#salgados">
+                        <i class="fa-solid fa-pizza-slice" aria-hidden="true"></i>
                         Salgados
-                    </h2>
-
-                    <p>
-                        Opções deliciosas para o seu lanche ou para suas comemorações.
-                    </p>
-
-                </div>
-
-
-
-                <div class="products products-gallery">
-
-
-                    <!-- SALGADO 1 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/salgado.png"
-                                alt="Salgado da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Sabor que Aconchega</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- SALGADO 2 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/salgado1.jpeg"
-                                alt="Salgado da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Delícias Salgadas</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- SALGADO 3 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/salgados.jpeg"
-                                alt="Salgado da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Clássicos da Padaria</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- SALGADO 4 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/salgado2.jpg"
-                                alt="Salgado da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Tentação Salgada</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- SALGADO 5 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/salgado3.jpeg"
-                                alt="Salgado da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Feitos para Saborear</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- SALGADO 6 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/salgado4.jpeg"
-                                alt="Salgado da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Sabores que Encantam</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- SALGADO 7 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/salgado5.jpeg"
-                                alt="Salgado da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Irresistíveis do Dia</h3>
-                        </div>
-
-                    </article>
-
-
-
-                    <!-- SALGADO 8 -->
-
-                    <article class="card">
-
-                        <div class="card-img">
-
-                            <img
-                                src="images/salgado6.jpeg"
-                                alt="Salgado da Padaria Letícia">
-
-                        </div>
-
-                        <div class="card-body">
-                            <h3>Cantinho dos Salgados</h3>
-                        </div>
-
-                    </article>
-
-
-                </div>
+                    </a>
+
+                    <a href="#bebidas">
+                        <i class="fa-solid fa-mug-hot" aria-hidden="true"></i>
+                        Bebidas
+                    </a>
+                </nav>
 
             </div>
-
         </section>
 
-
-
-        <!-- =================================================
-             CAFÉS E BEBIDAS
-        ================================================== -->
-
-        <section
-            class="section cream"
-            id="bebidas">
+        <!-- PÃES -->
+        <section class="products-category section-padding" id="paes">
 
             <div class="container">
 
-                <div class="title">
-
-                    <span>
-                        Café
-                    </span>
-
-                    <h2>
-                        Cafés &amp; Bebidas
-                    </h2>
-
-                    <p>
-                        Consulte as opções disponíveis na loja.
-                    </p>
-
+                <div class="products-heading">
+                    <span class="home-section-tag">Da nossa padaria</span>
+                    <h2>Pães</h2>
+                    <p>O cheirinho de pão fresquinho é um convite para começar bem o dia.</p>
                 </div>
 
+                <div class="products-grid">
+
+                    <article class="products-card">
+                        <img
+                            src="images/paes4.jpg"
+                            alt="Pães variados em uma cesta"
+                            loading="lazy"
+                            width="1500"
+                            height="1000"
+                        >
+                        <div class="products-card-caption">
+                            <h3>Pães fresquinhos</h3>
+                            <p>Clássicos que fazem parte da rotina.</p>
+                        </div>
+                    </article>
+
+                    <article class="products-card">
+                        <img
+                            src="images/paes1.jpg"
+                            alt="Pães especiais da Padaria Letícia"
+                            loading="lazy"
+                        >
+                        <div class="products-card-caption">
+                            <h3>Pães especiais</h3>
+                            <p>Variedade e sabor para diferentes momentos.</p>
+                        </div>
+                    </article>
+
+                    <article class="products-card">
+                        <img
+                            src="images/producao.jpg"
+                            alt="Padeiro organizando pães para assar"
+                            loading="lazy"
+                            width="1500"
+                            height="1000"
+                        >
+                        <div class="products-card-caption">
+                            <h3>Produção cuidadosa</h3>
+                            <p>O cuidado presente em cada etapa.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BOLOS E TORTAS -->
+        <section class="products-category products-category-alt section-padding" id="bolos">
+
+            <div class="container">
+
+                <div class="products-heading">
+                    <span class="home-section-tag">Para compartilhar</span>
+                    <h2>Bolos e tortas</h2>
+                    <p>Uma seleção para acompanhar o café, celebrar e tornar o dia mais gostoso.</p>
+                </div>
+
+                <div class="products-grid">
+
+                    <article class="products-card">
+                        <img src="images/bolos.jpeg" alt="Bolos da Padaria Letícia" loading="lazy">
+                        <div class="products-card-caption">
+                            <h3>Bolos</h3>
+                            <p>Opções para diferentes ocasiões.</p>
+                        </div>
+                    </article>
+
+                    <article class="products-card">
+                        <img src="images/bolo9.png" alt="Variedade de bolos" loading="lazy">
+                        <div class="products-card-caption">
+                            <h3>Variedade de bolos</h3>
+                            <p>Sabores para acompanhar bons momentos.</p>
+                        </div>
+                    </article>
+
+                    <article class="products-card">
+                        <img src="images/bolo2.jpeg" alt="Bolo preparado pela Padaria Letícia" loading="lazy">
+                        <div class="products-card-caption">
+                            <h3>Bolos da casa</h3>
+                            <p>Um carinho a cada fatia.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- DOCES -->
+        <section class="products-category section-padding" id="doces">
+
+            <div class="container">
+
+                <div class="products-heading">
+                    <span class="home-section-tag">Um toque de doçura</span>
+                    <h2>Doces</h2>
+                    <p>Pequenas delícias para adoçar a rotina e os momentos especiais.</p>
+                </div>
+
+                <div class="products-grid">
+
+                    <article class="products-card">
+                        <img src="images/pudim.jpeg" alt="Pudim da Padaria Letícia" loading="lazy">
+                        <div class="products-card-caption">
+                            <h3>Pudim</h3>
+                            <p>Uma sobremesa clássica e querida.</p>
+                        </div>
+                    </article>
+
+                    <article class="products-card">
+                        <img src="images/doce8.jpeg" alt="Doce preparado pela Padaria Letícia" loading="lazy">
+                        <div class="products-card-caption">
+                            <h3>Doces da casa</h3>
+                            <p>Opções para quem aprecia um doce.</p>
+                        </div>
+                    </article>
+
+                    <article class="products-card">
+                        <img src="images/doce4.jpeg" alt="Variedade de doces da padaria" loading="lazy">
+                        <div class="products-card-caption">
+                            <h3>Doces e sobremesas</h3>
+                            <p>Sabores para completar seu momento.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- ROSCAS -->
+        <section class="products-category products-category-alt section-padding" id="roscas">
+
+            <div class="container">
+
+                <div class="products-heading">
+                    <span class="home-section-tag">Tradição à mesa</span>
+                    <h2>Roscas</h2>
+                    <p>Roscas para dividir, servir no café e aproveitar em boa companhia.</p>
+                </div>
+
+                <div class="products-grid">
+
+                    <article class="products-card">
+                        <img src="images/rosca.jpeg" alt="Rosca da Padaria Letícia" loading="lazy">
+                        <div class="products-card-caption">
+                            <h3>Roscas</h3>
+                            <p>Uma companhia especial para o café.</p>
+                        </div>
+                    </article>
+
+                    <article class="products-card">
+                        <img src="images/rosca4.jpeg" alt="Rosca preparada pela padaria" loading="lazy">
+                        <div class="products-card-caption">
+                            <h3>Roscas da casa</h3>
+                            <p>Para compartilhar com a família.</p>
+                        </div>
+                    </article>
+
+                    <article class="products-card">
+                        <img src="images/rosca5.jpeg" alt="Rosca doce" loading="lazy">
+                        <div class="products-card-caption">
+                            <h3>Variedades</h3>
+                            <p>Mais sabor para a sua mesa.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SALGADOS -->
+        <section class="products-category section-padding" id="salgados">
+
+            <div class="container">
+
+                <div class="products-heading">
+                    <span class="home-section-tag">Para a pausa do dia</span>
+                    <h2>Salgados</h2>
+                    <p>Opções saborosas para o lanche e para acompanhar seus momentos.</p>
+                </div>
+
+                <div class="products-grid">
+
+                    <article class="products-card">
+                        <img src="images/salgado1.jpeg" alt="Salgados variados da Padaria Letícia" loading="lazy">
+                        <div class="products-card-caption">
+                            <h3>Salgados variados</h3>
+                            <p>Opções para diferentes momentos.</p>
+                        </div>
+                    </article>
+
+                    <article class="products-card">
+                        <img
+                            src="images/salgados7.jpg"
+                            alt="Salgados dourados servidos em um prato"
+                            loading="lazy"
+                            width="1500"
+                            height="1000"
+                        >
+                        <div class="products-card-caption">
+                            <h3>Salgados assados e fritos</h3>
+                            <p>Variedade para seu lanche.</p>
+                        </div>
+                    </article>
+
+                    <article class="products-card">
+                        <img
+                            src="images/salgado2.jpg"
+                            alt="Sanduíche servido em um prato"
+                            loading="lazy"
+                            width="1500"
+                            height="1000"
+                        >
+                        <div class="products-card-caption">
+                            <h3>Lanches</h3>
+                            <p>Uma pausa gostosa durante o dia.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BEBIDAS -->
+        <section class="products-category products-category-alt section-padding" id="bebidas">
+
+            <div class="container">
+
+                <div class="products-heading">
+                    <span class="home-section-tag">Para acompanhar</span>
+                    <h2>Bebidas</h2>
+                    <p>Uma bebida para acompanhar seu pão, seu lanche ou aquele momento de pausa.</p>
+                </div>
+
+                <div class="products-grid products-grid-compact">
+
+                    <article class="products-card">
+                        <img
+                            src="images/cafe1.jpg"
+                            alt="Xícara de café"
+                            loading="lazy"
+                            width="1500"
+                            height="1000"
+                        >
+                        <div class="products-card-caption">
+                            <h3>Café</h3>
+                            <p>Um clássico para qualquer hora.</p>
+                        </div>
+                    </article>
+
+                    <article class="products-card">
+                        <img
+                            src="images/cafe2.jpg"
+                            alt="Café da manhã servido à mesa"
+                            loading="lazy"
+                            width="1500"
+                            height="1000"
+                        >
+                        <div class="products-card-caption">
+                            <h3>Café da manhã</h3>
+                            <p>Uma combinação para começar bem o dia.</p>
+                        </div>
+                    </article>
+
+                    <article class="products-card">
+                        <img
+                            src="images/cafe3.jpg"
+                            alt="Mesa com café e pães"
+                            loading="lazy"
+                            width="1500"
+                            height="1000"
+                        >
+                        <div class="products-card-caption">
+                            <h3>Bebidas para acompanhar</h3>
+                            <p>Consulte a variedade disponível na padaria.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CHAMADA FINAL -->
+        <section class="products-closing">
+
+            <div class="products-stripe" aria-hidden="true"></div>
+
+            <div class="container">
+                <span class="home-section-tag">Padaria Letícia · Desde 1996</span>
+
+                <h2>O carinho de sempre, em cada detalhe.</h2>
+
+                <p>
+                    Há mais de 30 anos fazendo parte dos momentos de Belo Horizonte.
+                </p>
+
+                <a href="index.html#localizacao" class="home-btn home-btn-primary">
+                    Visite-nos
+                </a>
             </div>
 
         </section>
-
 
     </main>
 
+    <!-- RODAPÉ -->
+    <footer class="home-footer">
 
+        <div class="container home-footer-grid">
 
-    <!-- =====================================================
-         RODAPÉ
-    ====================================================== -->
+            <div class="home-footer-brand">
+                <a href="index.html" aria-label="Voltar ao início">
+                    <img src="images/Logo.png" alt="Padaria Letícia">
+                </a>
 
-    <footer class="footer">
-
-        <div class="container">
-
-
-            <div class="footer-grid">
-
-
-                <!-- COLUNA 1 -->
-
-                <div>
-
-                    <img
-                        class="footer-logo"
-                        src="images/logo-padaria.png"
-                        alt="Padaria Letícia">
-
-                    <p>
-                        Mais de 30 anos fazendo parte da rotina de BH.
-                    </p>
-
-
-                    <div class="social">
-
-                        <a
-                            href="https://www.instagram.com/padaria_leticia_/"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label="Instagram">
-
-                            <i class="fa-brands fa-instagram"></i>
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-
-
-                <!-- COLUNA 2 -->
-
-                <div>
-
-                    <h3>
-                        Navegue
-                    </h3>
-
-                    <ul>
-
-                        <li>
-                            <a href="/">
-                                Início
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="historia.html">
-                                Nossa história
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="produtos.html">
-                                Ver produtos
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="contato.html">
-                                Fale conosco
-                            </a>
-                        </li>
-
-                        <li>
-                            <a href="trabalhe-conosco.html">
-                                Trabalhe conosco
-                            </a>
-                        </li>
-
-                    </ul>
-
-                </div>
-
-
-
-                <!-- COLUNA 3 -->
-
-                <div>
-
-                    <h3>
-                        Encontre-nos
-                    </h3>
-
-                    <p>
-                        Avenida Elias Antônio Issa, 1048
-                    </p>
-
-                    <p>
-                        Belo Horizonte - MG
-                    </p>
-
-                    <p>
-                        Instagram: @padaria_leticia
-                    </p>
-
-                </div>
-
-
-
-                <!-- COLUNA 4 -->
-
-                <div>
-
-                    <h3>
-                        Venha nos visitar
-                    </h3>
-
-                    <p>
-                        Esperamos por você!
-                    </p>
-
-                    <a
-                        class="btn btn-red"
-                        style="margin-top:10px"
-                        href="index.html#localizacao">
-
-                        <i class="fa-solid fa-location-dot"></i>
-
-                        Ver localização
-
-                    </a>
-
-                </div>
-
-
+                <p>
+                    Mais de 30 anos de tradição, carinho e sabor em Belo Horizonte.
+                </p>
             </div>
 
+            <div class="home-footer-links">
+                <h3>Navegação</h3>
 
+                <a href="index.html">Início</a>
+                <a href="historia.html">Nossa história</a>
+                <a href="produtos.html" aria-current="page">Produtos</a>
+                <a href="index.html#galeria">Galeria</a>
+                <a href="contato.html">Contato</a>
 
-            <!-- COPYRIGHT -->
-
-            <div class="bottom">
-
-                © 2026 Padaria Letícia.
-                Todos os direitos reservados.
-
+                <a href="https://pages.padarialeticia.com/" target="_blank" rel="noopener noreferrer">
+                    Para empresas
+                </a>
             </div>
 
+            <div class="home-footer-contact">
+                <h3>Fale conosco</h3>
 
+                <p>Avenida Elias Antônio Issa, 1048</p>
+                <p>Bairro Letícia - Belo Horizonte - MG</p>
+                <p>Todos os dias, das 06h às 21h</p>
+
+                <a href="tel:+553134583666">(31) 3458-3666</a>
+            </div>
+
+            <div class="home-footer-social">
+                <h3>Acompanhe</h3>
+
+                <a
+                    href="https://www.instagram.com/padaria_leticia_/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram da Padaria Letícia"
+                >
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                    Instagram
+                </a>
+
+                <a
+                    href="https://wa.me/553134583666"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="WhatsApp da Padaria Letícia"
+                >
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    WhatsApp
+                </a>
+            </div>
+
+        </div>
+
+        <div class="home-footer-bottom">
+            <div class="container">
+                <p>
+                    © <span id="current-year">2026</span> Padaria Letícia.
+                    Todos os direitos reservados.
+                </p>
+
+                <p>Tradição familiar desde 1996.</p>
+            </div>
         </div>
 
     </footer>
 
-
-
-    <!-- =====================================================
-         BOTÃO WHATSAPP
-    ====================================================== -->
-
+    <!-- INSTAGRAM FLUTUANTE -->
     <a
-        class="whatsapp"
-        href="https://wa.me/553134583666"
+        href="https://www.instagram.com/padaria_leticia_/"
+        class="home-instagram-float"
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp">
-
-        <i class="fa-brands fa-whatsapp"></i>
-
+        aria-label="Acesse nosso Instagram"
+    >
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
     </a>
 
-
-
-    <!-- JAVASCRIPT -->
+    <!-- WHATSAPP FLUTUANTE -->
+    <a
+        href="https://wa.me/553134583666"
+        class="home-whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Entre em contato pelo WhatsApp"
+    >
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    </a>
 
     <script src="script.js"></script>
 
+    <script>
+        const yearElement = document.getElementById("current-year");
+
+        if (yearElement) {
+            yearElement.textContent = new Date().getFullYear();
+        }
+    </script>
 
 </body>
-
 </html>
-```

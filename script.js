@@ -1,4 +1,36 @@
 
-const btn=document.querySelector(".menu");
-const nav=document.querySelector("nav");
-if(btn&&nav){btn.addEventListener("click",()=>nav.classList.toggle("active"));document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("active")));}
+document.addEventListener("DOMContentLoaded", () => {
+    const btn = document.querySelector(".menu");
+    const header = document.querySelector("header");
+
+    if (!btn || !header) return;
+
+    const fecharMenu = () => {
+        header.classList.remove("menu-open");
+        btn.setAttribute("aria-expanded", "false");
+        btn.setAttribute("aria-label", "Abrir menu");
+    };
+
+    btn.setAttribute("aria-expanded", "false");
+    btn.setAttribute("aria-label", "Abrir menu");
+
+    btn.addEventListener("click", () => {
+        const aberto = header.classList.toggle("menu-open");
+
+        btn.setAttribute("aria-expanded", String(aberto));
+        btn.setAttribute(
+            "aria-label",
+            aberto ? "Fechar menu" : "Abrir menu"
+        );
+    });
+
+    header.querySelectorAll("nav a").forEach(link => {
+        link.addEventListener("click", fecharMenu);
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+            fecharMenu();
+        }
+    });
+});
