@@ -3,6 +3,9 @@
    PADARIA LETÍCIA
    CSS EXCLUSIVO DA PÁGINA INICIAL
    Carregado depois de style.css
+
+   Cabeçalho integrado ao banner:
+   Logo à esquerda e menu à direita.
    ========================================================= */
 
 
@@ -69,78 +72,69 @@
 
 /* ---------------------------------------------------------
    2. TOPO
+
+   A barra superior foi retirada da página inicial.
+   O cabeçalho agora fica diretamente sobre o banner.
 --------------------------------------------------------- */
 
 .home-page .topbar {
-    position: relative;
-    z-index: 20;
-    padding: 9px 0;
-    color: var(--home-brown);
-    background-color: #f8f5f0;
-    background-image:
-        repeating-linear-gradient(
-            90deg,
-            rgba(190, 213, 232, 0.42) 0,
-            rgba(190, 213, 232, 0.42) 7px,
-            transparent 7px,
-            transparent 17px
-        );
-    border-bottom: 1px solid rgba(75, 48, 40, 0.08);
-}
-
-.home-page .topbar-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-    font-size: 0.82rem;
-    font-weight: 600;
-}
-
-.home-page .topbar-content span {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.home-page .topbar-content i {
-    color: var(--home-red);
+    display: none;
 }
 
 
 /* ---------------------------------------------------------
-   3. CABEÇALHO E NAVEGAÇÃO
+   3. CABEÇALHO SOBRE O BANNER
 --------------------------------------------------------- */
 
 .home-page .site-header {
-    position: relative;
+    position: absolute;
     z-index: 100;
-    background: var(--home-white);
-    border-bottom: 1px solid rgba(75, 48, 40, 0.08);
-    box-shadow: 0 4px 18px rgba(48, 32, 25, 0.045);
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: transparent;
+    border: none;
+    box-shadow: none;
 }
 
 .home-page .site-header .header {
-    min-height: 104px;
+    min-height: 115px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 24px;
+    gap: 25px;
 }
+
+/* LOGO — SEM FUNDO, CÍRCULO OU MOLDURA */
 
 .home-page .site-header .logo {
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     flex: 0 0 auto;
-    width: 190px;
+    width: 185px;
+    padding: 0;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
 }
 
 .home-page .site-header .logo img {
+    display: block;
     width: 100%;
-    max-height: 82px;
+    max-height: 90px;
+    padding: 0;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
     object-fit: contain;
 }
+
+/* NAVEGAÇÃO */
 
 .home-page .site-header nav {
     display: flex;
@@ -152,9 +146,10 @@
 .home-page .site-header nav a {
     position: relative;
     padding: 10px 0;
-    color: var(--home-brown);
-    font-size: 1rem;
+    color: #ffffff;
+    font-size: 0.95rem;
     font-weight: 600;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.5);
     transition: color 0.2s ease;
 }
 
@@ -165,7 +160,7 @@
     bottom: 3px;
     left: 0;
     height: 2px;
-    background: var(--home-red);
+    background: #ffffff;
     transform: scaleX(0);
     transform-origin: left;
     transition: transform 0.2s ease;
@@ -173,7 +168,7 @@
 
 .home-page .site-header nav a:hover,
 .home-page .site-header nav a[aria-current="page"] {
-    color: var(--home-red);
+    color: #f1d9c2;
 }
 
 .home-page .site-header nav a:hover::after,
@@ -181,20 +176,21 @@
     transform: scaleX(1);
 }
 
+/* BOTÃO DO MENU */
+
 .home-page .site-header .menu {
     display: none;
     align-items: center;
     justify-content: center;
     width: 44px;
     height: 44px;
-    border: 0;
-    border-radius: 8px;
-    color: var(--home-white);
-    background: var(--home-red);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 6px;
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.25);
     font-size: 1.2rem;
     cursor: pointer;
 }
-
 
 /* ---------------------------------------------------------
    4. BOTÕES
@@ -204,15 +200,21 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
+
     gap: 9px;
+
     min-height: 48px;
     padding: 13px 23px;
+
     border: 1px solid transparent;
     border-radius: 5px;
+
     font-family: "DM Sans", sans-serif;
     font-size: 0.91rem;
     font-weight: 700;
+
     text-align: center;
+
     transition:
         background-color 0.2s ease,
         color 0.2s ease,
@@ -280,57 +282,82 @@
 
 .home-page .home-hero {
     position: relative;
+
     display: flex;
     align-items: center;
-    min-height: 610px;
+
+    min-height: 690px;
+
     overflow: hidden;
+
     color: var(--home-white);
+
     background-image: url("images/paes.jpeg");
     background-position: center;
     background-size: cover;
+
     isolation: isolate;
 }
 
+/* SOBREPOSIÇÃO ESCURA PARA MELHOR LEITURA */
+
 .home-page .home-hero-overlay {
     position: absolute;
-    z-index: -1;
+    z-index: 0;
+
     inset: 0;
+
     background:
         linear-gradient(
             90deg,
-            rgba(29, 19, 15, 0.82) 0%,
-            rgba(29, 19, 15, 0.62) 48%,
-            rgba(29, 19, 15, 0.12) 100%
+            rgba(29, 19, 15, 0.84) 0%,
+            rgba(29, 19, 15, 0.66) 45%,
+            rgba(29, 19, 15, 0.20) 100%
         );
 }
 
+/* CONTEÚDO DO BANNER */
+
 .home-page .home-hero-content {
-    padding-top: 80px;
-    padding-bottom: 80px;
+    position: relative;
+    z-index: 1;
+
+    padding-top: 155px;
+    padding-bottom: 75px;
 }
 
 .home-page .home-eyebrow {
     display: inline-block;
+
     margin-bottom: 20px;
+
     color: #f1d9c2;
+
     font-size: 0.82rem;
     font-weight: 700;
+
     letter-spacing: 0.15em;
     text-transform: uppercase;
 }
 
 .home-page .home-hero h1 {
     max-width: 720px;
+
     margin: 0 0 22px;
+
     color: var(--home-white);
+
     font-size: clamp(2.7rem, 5.5vw, 4.8rem);
     line-height: 1.08;
 }
 
 .home-page .home-hero-content > p {
     max-width: 590px;
+
     margin: 0 0 30px;
+
     color: rgba(255, 255, 255, 0.92);
+
     font-size: 1.08rem;
 }
 
@@ -343,12 +370,18 @@
 .home-page .home-business-link {
     display: inline-flex;
     align-items: center;
+
     gap: 8px;
+
     margin-top: 25px;
+
     color: var(--home-white);
+
     font-size: 0.91rem;
     font-weight: 700;
+
     border-bottom: 1px solid rgba(255, 255, 255, 0.65);
+
     padding-bottom: 4px;
 }
 
@@ -364,18 +397,24 @@
 
 .home-page .home-intro {
     position: relative;
+
     text-align: center;
+
     background: var(--home-cream);
+
     overflow: hidden;
 }
 
 .home-page .home-intro::before {
     content: "";
+
     position: absolute;
     top: 0;
     left: 0;
+
     width: 100%;
     height: 12px;
+
     background: repeating-linear-gradient(
         90deg,
         var(--home-blue) 0,
@@ -391,10 +430,14 @@
 
 .home-page .home-section-tag {
     display: inline-block;
+
     margin-bottom: 13px;
+
     color: var(--home-red);
+
     font-size: 0.78rem;
     font-weight: 700;
+
     letter-spacing: 0.14em;
     text-transform: uppercase;
 }
@@ -402,12 +445,14 @@
 .home-page .home-intro h2,
 .home-page .home-section-heading h2 {
     margin: 0 0 17px;
+
     font-size: clamp(2rem, 3.5vw, 2.8rem);
     line-height: 1.2;
 }
 
 .home-page .home-intro p {
     margin: 0;
+
     color: var(--home-muted);
     font-size: 1.03rem;
 }
@@ -419,7 +464,9 @@
 
 .home-page .home-section-heading {
     max-width: 760px;
+
     margin: 0 auto 42px;
+
     text-align: center;
 }
 
@@ -439,23 +486,33 @@
 
 .home-page .home-category-grid {
     display: grid;
+
     grid-template-columns: repeat(3, minmax(0, 1fr));
+
     gap: 20px;
 }
 
 .home-page .home-category-card {
     position: relative;
+
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+
     min-height: 190px;
+
     padding: 25px 18px;
+
     overflow: hidden;
+
     border: 1px solid var(--home-border);
     border-radius: 9px;
+
     background: var(--home-cream);
+
     text-align: center;
+
     transition:
         transform 0.25s ease,
         box-shadow 0.25s ease,
@@ -464,11 +521,14 @@
 
 .home-page .home-category-card::before {
     content: "";
+
     position: absolute;
     top: 0;
     left: 0;
+
     width: 100%;
     height: 7px;
+
     background: repeating-linear-gradient(
         90deg,
         var(--home-blue) 0,
@@ -480,7 +540,9 @@
 
 .home-page .home-category-card:hover {
     transform: translateY(-5px);
+
     border-color: var(--home-blue);
+
     box-shadow: 0 12px 28px rgba(57, 45, 38, 0.09);
 }
 
@@ -488,12 +550,17 @@
     display: flex;
     align-items: center;
     justify-content: center;
+
     width: 58px;
     height: 58px;
+
     margin-bottom: 13px;
+
     border-radius: 50%;
+
     color: var(--home-red);
     background: var(--home-blue-light);
+
     font-size: 1.45rem;
 }
 
@@ -511,6 +578,7 @@
 .home-page .home-center-cta {
     display: flex;
     justify-content: center;
+
     margin-top: 35px;
 }
 
@@ -525,26 +593,36 @@
 
 .home-page .home-highlight-grid {
     display: grid;
+
     grid-template-columns: repeat(4, minmax(0, 1fr));
+
     gap: 20px;
 }
 
 .home-page .home-highlight-card {
     overflow: hidden;
+
     border-radius: 8px;
+
     background: var(--home-white);
+
     box-shadow: 0 7px 22px rgba(57, 45, 38, 0.07);
-    transition: transform 0.25s ease, box-shadow 0.25s ease;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
 }
 
 .home-page .home-highlight-card:hover {
     transform: translateY(-5px);
+
     box-shadow: 0 13px 28px rgba(57, 45, 38, 0.12);
 }
 
 .home-page .home-highlight-card img {
     width: 100%;
     height: 220px;
+
     object-fit: cover;
 }
 
@@ -559,7 +637,9 @@
 
 .home-page .home-highlight-caption p {
     margin: 0;
+
     color: var(--home-muted);
+
     font-size: 0.88rem;
     line-height: 1.55;
 }
@@ -575,7 +655,9 @@
 
 .home-page .home-story-grid {
     display: grid;
+
     grid-template-columns: 1fr 1fr;
+
     align-items: center;
     gap: 65px;
 }
@@ -587,13 +669,18 @@
 
 .home-page .home-story-image::before {
     content: "";
+
     position: absolute;
     z-index: 0;
+
     right: 0;
     bottom: 0;
+
     width: 75%;
     height: 75%;
+
     border-radius: 8px;
+
     background: repeating-linear-gradient(
         90deg,
         var(--home-blue) 0,
@@ -606,15 +693,20 @@
 .home-page .home-story-image img {
     position: relative;
     z-index: 1;
+
     width: 100%;
+
     min-height: 430px;
     max-height: 510px;
+
     border-radius: 8px;
+
     object-fit: cover;
 }
 
 .home-page .home-story-content h2 {
     margin: 0 0 20px;
+
     font-size: clamp(2rem, 3.5vw, 2.8rem);
     line-height: 1.2;
 }
@@ -639,21 +731,28 @@
 
 .home-page .home-gallery-grid {
     display: grid;
+
     grid-template-columns: repeat(4, minmax(0, 1fr));
+
     gap: 16px;
 }
 
 .home-page .home-gallery-item {
     display: block;
+
     overflow: hidden;
+
     border-radius: 8px;
+
     background: var(--home-white);
 }
 
 .home-page .home-gallery-item img {
     width: 100%;
     height: 245px;
+
     object-fit: cover;
+
     transition: transform 0.4s ease;
 }
 
@@ -668,20 +767,27 @@
 
 .home-page .home-business-section {
     position: relative;
+
     padding: 62px 0;
+
     color: var(--home-white);
     background: var(--home-red-dark);
+
     overflow: hidden;
 }
 
 .home-page .home-business-section::after {
     content: "";
+
     position: absolute;
     top: 0;
     right: 0;
+
     width: 30%;
     height: 100%;
+
     opacity: 0.13;
+
     background: repeating-linear-gradient(
         90deg,
         var(--home-blue) 0,
@@ -689,15 +795,18 @@
         transparent 10px,
         transparent 22px
     );
+
     pointer-events: none;
 }
 
 .home-page .home-business-content {
     position: relative;
     z-index: 1;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
+
     gap: 35px;
 }
 
@@ -711,7 +820,9 @@
 
 .home-page .home-business-content h2 {
     margin: 0 0 12px;
+
     color: var(--home-white);
+
     font-size: clamp(1.8rem, 3vw, 2.5rem);
     line-height: 1.2;
 }
@@ -732,7 +843,9 @@
 
 .home-page .home-location-grid {
     display: grid;
+
     grid-template-columns: 0.9fr 1.1fr;
+
     gap: 35px;
     align-items: stretch;
 }
@@ -741,10 +854,14 @@
     display: flex;
     flex-direction: column;
     justify-content: center;
+
     gap: 24px;
+
     padding: 30px;
+
     border: 1px solid var(--home-border);
     border-radius: 9px;
+
     background: var(--home-cream);
 }
 
@@ -757,18 +874,24 @@
 .home-page .home-info-icon {
     display: flex;
     flex: 0 0 44px;
+
     align-items: center;
     justify-content: center;
+
     width: 44px;
     height: 44px;
+
     border-radius: 50%;
+
     color: var(--home-red);
     background: var(--home-blue-light);
+
     font-size: 1.05rem;
 }
 
 .home-page .home-info-item h3 {
     margin: 0 0 5px;
+
     font-family: "DM Sans", sans-serif;
     font-size: 1rem;
     font-weight: 700;
@@ -776,7 +899,9 @@
 
 .home-page .home-info-item p {
     margin: 0;
+
     color: var(--home-muted);
+
     font-size: 0.92rem;
     line-height: 1.6;
 }
@@ -793,6 +918,7 @@
 .home-page .home-location-actions {
     display: flex;
     flex-wrap: wrap;
+
     gap: 10px;
     margin-top: 5px;
 }
@@ -803,16 +929,21 @@
 
 .home-page .home-map {
     min-height: 430px;
+
     overflow: hidden;
+
     border-radius: 9px;
+
     background: var(--home-blue-light);
 }
 
 .home-page .home-map iframe {
     display: block;
+
     width: 100%;
     height: 100%;
     min-height: 430px;
+
     border: 0;
 }
 
@@ -828,15 +959,20 @@
 
 .home-page .home-footer-grid {
     display: grid;
+
     grid-template-columns: 1.3fr 1fr 1.3fr 0.8fr;
+
     gap: 35px;
+
     padding-top: 60px;
     padding-bottom: 50px;
 }
 
 .home-page .home-footer h3 {
     margin: 0 0 18px;
+
     color: var(--home-white);
+
     font-family: "DM Sans", sans-serif;
     font-size: 1rem;
 }
@@ -844,13 +980,16 @@
 .home-page .home-footer-brand img {
     width: 185px;
     max-height: 95px;
+
     margin-bottom: 17px;
+
     object-fit: contain;
 }
 
 .home-page .home-footer-brand p,
 .home-page .home-footer-contact p {
     margin: 0 0 9px;
+
     font-size: 0.88rem;
     line-height: 1.65;
 }
@@ -866,8 +1005,11 @@
 .home-page .home-footer-social a,
 .home-page .home-footer-contact a {
     margin-bottom: 10px;
+
     color: rgba(255, 255, 255, 0.82);
+
     font-size: 0.88rem;
+
     transition: color 0.2s ease;
 }
 
@@ -889,6 +1031,7 @@
 
 .home-page .home-footer-bottom {
     padding: 18px 0;
+
     border-top: 1px solid rgba(255, 255, 255, 0.13);
 }
 
@@ -896,12 +1039,15 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+
     gap: 15px;
 }
 
 .home-page .home-footer-bottom p {
     margin: 0;
+
     color: rgba(255, 255, 255, 0.65);
+
     font-size: 0.78rem;
 }
 
@@ -915,20 +1061,30 @@
 .home-page .home-whatsapp-float {
     position: fixed;
     z-index: 90;
+
     right: 22px;
     bottom: 22px;
+
     display: flex;
     align-items: center;
     justify-content: center;
+
     width: 58px;
     height: 58px;
+
     border: 3px solid rgba(255, 255, 255, 0.9);
     border-radius: 50%;
+
     color: var(--home-white);
     background: #20a45a;
+
     box-shadow: 0 5px 18px rgba(0, 0, 0, 0.22);
+
     font-size: 1.8rem;
-    transition: transform 0.2s ease, background-color 0.2s ease;
+
+    transition:
+        transform 0.2s ease,
+        background-color 0.2s ease;
 }
 
 .home-page .home-whatsapp-float:hover {
@@ -942,16 +1098,22 @@
 .home-page .home-instagram-float {
     position: fixed;
     z-index: 90;
+
     left: 22px;
     bottom: 22px;
+
     display: flex;
     align-items: center;
     justify-content: center;
+
     width: 58px;
     height: 58px;
+
     border: 3px solid rgba(255, 255, 255, 0.9);
     border-radius: 50%;
+
     color: #ffffff;
+
     background: linear-gradient(
         45deg,
         #feda75,
@@ -960,8 +1122,11 @@
         #962fbf,
         #4f5bd5
     );
+
     box-shadow: 0 5px 18px rgba(0, 0, 0, 0.22);
+
     font-size: 1.8rem;
+
     transition: transform 0.2s ease;
 }
 
@@ -971,25 +1136,29 @@
 
 
 /* ---------------------------------------------------------
-   16. TABLETS
+   16. TABLETS E TELAS MÉDIAS
 --------------------------------------------------------- */
 
-@media (max-width: 1000px) {
+@media (max-width: 1100px) {
 
     .home-page .site-header .header {
-        gap: 15px;
+        gap: 18px;
     }
 
     .home-page .site-header .logo {
         width: 150px;
     }
 
+    .home-page .header-navigation {
+        gap: 16px;
+    }
+
     .home-page .site-header nav {
-        gap: 12px;
+        gap: 13px;
     }
 
     .home-page .site-header nav a {
-        font-size: 0.79rem;
+        font-size: 0.82rem;
     }
 
     .home-page .home-highlight-grid {
@@ -1003,93 +1172,160 @@
     .home-page .home-footer-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
 }
 
 
 /* ---------------------------------------------------------
    17. MENU MOBILE
-   Compatível com script.js que alterna header.menu-open
+   O script.js continua alternando header.menu-open.
 --------------------------------------------------------- */
 
-@media (max-width: 760px) {
+@media (max-width: 850px) {
 
-    .home-page .topbar-content {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 5px 18px;
-        font-size: 0.75rem;
-    }
+    /* CABEÇALHO */
 
     .home-page .site-header .header {
         position: relative;
-        min-height: 82px;
+
+        min-height: 92px;
+
         flex-wrap: wrap;
         justify-content: space-between;
+
         gap: 0;
-        padding-top: 10px;
-        padding-bottom: 10px;
+        padding-top: 12px;
+        padding-bottom: 12px;
     }
 
     .home-page .site-header .logo {
         order: 1;
+
         justify-content: flex-start;
+
         width: 155px;
     }
 
     .home-page .site-header .logo img {
-        max-height: 62px;
+        max-height: 68px;
     }
+
+    /* BOTÃO HAMBÚRGUER */
 
     .home-page .site-header .menu {
         display: inline-flex;
+
         order: 2;
+
         margin-left: auto;
     }
 
-    .home-page .site-header nav {
+    /* PAINEL DO MENU */
+
+    .home-page .header-navigation {
+        position: absolute;
+
+        top: calc(100% - 2px);
+        right: 0;
+
         display: none;
-        order: 3;
-        width: 100%;
+
+        width: min(100%, 380px);
+
         flex-direction: column;
         align-items: stretch;
+
         gap: 0;
-        padding: 5px 0;
-        border-top: 1px solid var(--home-border);
+
+        margin: 0;
+        padding: 12px 20px;
+
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 8px;
+
+        background: rgba(37, 25, 21, 0.97);
+
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
     }
 
-    .home-page .site-header.menu-open nav {
+    .home-page .site-header.menu-open .header-navigation {
         display: flex;
+    }
+
+    /* LINKS NO MOBILE */
+
+    .home-page .site-header nav {
+        display: flex;
+
+        width: 100%;
+
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 0;
+    }
+
+    .home-page .site-header nav + nav {
+        border-top: 1px solid rgba(255, 255, 255, 0.16);
+        margin-top: 5px;
+        padding-top: 5px;
     }
 
     .home-page .site-header nav a {
         display: block;
+
         width: 100%;
-        padding: 13px 8px;
-        border-bottom: 1px solid rgba(75, 48, 40, 0.08);
-        font-size: 0.92rem;
+
+        padding: 13px 5px;
+
+        border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+
+        color: var(--home-white);
+
+        font-size: 0.93rem;
+
+        text-shadow: none;
+    }
+
+    .home-page .site-header nav a:hover,
+    .home-page .site-header nav a[aria-current="page"] {
+        color: #f1d9c2;
     }
 
     .home-page .site-header nav a::after {
         display: none;
     }
 
+    /* BANNER */
+
     .home-page .home-hero {
-        min-height: 570px;
+        min-height: 650px;
+
         background-position: 58% center;
     }
 
     .home-page .home-hero-overlay {
-        background: rgba(29, 19, 15, 0.65);
+        background:
+            linear-gradient(
+                90deg,
+                rgba(29, 19, 15, 0.82),
+                rgba(29, 19, 15, 0.55)
+            );
     }
 
     .home-page .home-hero-content {
-        padding-top: 70px;
-        padding-bottom: 70px;
+        padding-top: 155px;
+        padding-bottom: 65px;
     }
 
     .home-page .home-hero h1 {
-        font-size: clamp(2.4rem, 9vw, 3.5rem);
+        font-size: clamp(2.4rem, 7vw, 3.5rem);
     }
+
+    /* CATEGORIAS */
 
     .home-page .home-category-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1101,6 +1337,8 @@
         padding: 20px 12px;
     }
 
+    /* HISTÓRIA E LOCALIZAÇÃO */
+
     .home-page .home-story-grid,
     .home-page .home-location-grid {
         grid-template-columns: 1fr;
@@ -1111,14 +1349,20 @@
         max-height: 420px;
     }
 
+    /* GALERIA */
+
     .home-page .home-gallery-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
+    /* EMPRESAS */
 
     .home-page .home-business-content {
         align-items: flex-start;
         flex-direction: column;
     }
+
+    /* LOCALIZAÇÃO */
 
     .home-page .home-location-info {
         padding: 25px 20px;
@@ -1128,6 +1372,7 @@
     .home-page .home-map iframe {
         min-height: 350px;
     }
+
 }
 
 
@@ -1145,18 +1390,43 @@
         padding: 65px 0;
     }
 
-    .home-page .topbar-content {
-        flex-direction: column;
-        gap: 4px;
+    /* CABEÇALHO */
+
+    .home-page .site-header .header {
+        min-height: 82px;
     }
 
+    .home-page .site-header .logo {
+        width: 140px;
+    }
+
+    .home-page .site-header .logo img {
+        max-height: 60px;
+    }
+
+    .home-page .site-header .menu {
+        width: 43px;
+        height: 43px;
+    }
+
+    .home-page .header-navigation {
+        width: 100%;
+    }
+
+    /* BANNER */
+
     .home-page .home-hero {
-        min-height: 540px;
+        min-height: 620px;
+        background-position: 58% center;
     }
 
     .home-page .home-hero-content {
-        padding-top: 60px;
-        padding-bottom: 60px;
+        padding-top: 140px;
+        padding-bottom: 55px;
+    }
+
+    .home-page .home-eyebrow {
+        font-size: 0.72rem;
     }
 
     .home-page .home-hero h1 {
@@ -1176,6 +1446,8 @@
         width: 100%;
     }
 
+    /* CATEGORIAS */
+
     .home-page .home-category-grid {
         gap: 10px;
     }
@@ -1188,6 +1460,8 @@
         font-size: 1.08rem;
     }
 
+    /* DESTAQUES */
+
     .home-page .home-highlight-grid {
         grid-template-columns: 1fr;
     }
@@ -1195,6 +1469,8 @@
     .home-page .home-highlight-card img {
         height: 230px;
     }
+
+    /* GALERIA */
 
     .home-page .home-gallery-grid {
         gap: 10px;
@@ -1204,6 +1480,8 @@
         height: 165px;
     }
 
+    /* LOCALIZAÇÃO */
+
     .home-page .home-location-actions {
         flex-direction: column;
     }
@@ -1212,9 +1490,13 @@
         width: 100%;
     }
 
+    /* RODAPÉ */
+
     .home-page .home-footer-grid {
         grid-template-columns: 1fr;
+
         gap: 28px;
+
         padding-top: 45px;
         padding-bottom: 35px;
     }
@@ -1225,9 +1507,12 @@
         gap: 5px;
     }
 
+    /* ÍCONES FLUTUANTES */
+
     .home-page .home-whatsapp-float {
         right: 15px;
         bottom: 15px;
+
         width: 54px;
         height: 54px;
     }
@@ -1235,9 +1520,11 @@
     .home-page .home-instagram-float {
         left: 15px;
         bottom: 15px;
+
         width: 54px;
         height: 54px;
     }
+
 }
 
 
@@ -1255,4 +1542,5 @@
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
     }
+
 }

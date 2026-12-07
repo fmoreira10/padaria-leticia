@@ -1719,3 +1719,534 @@
         height: 54px;
     }
 }
+
+
+
+/* =========================================================
+   21. PADRONIZAÇÃO FINAL — CABEÇALHO INTEGRADO À CAPA
+   Estrutura visual baseada na página inicial atual.
+========================================================= */
+
+.history-page .container {
+    width: min(1160px, calc(100% - 40px));
+    margin-inline: auto;
+}
+
+.history-page .history-hero {
+    min-height: 690px;
+    padding-top: 0;
+    background-position: center;
+}
+
+.history-page .history-hero .site-header {
+    position: absolute;
+    z-index: 100;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+
+.history-page .history-hero .site-header .header {
+    position: relative;
+    min-height: 115px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.history-page .history-hero .site-header .logo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex: 0 0 auto;
+    width: 185px;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    overflow: visible;
+}
+
+.history-page .history-hero .site-header .logo img {
+    display: block;
+    width: 100%;
+    max-height: 90px;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    object-fit: contain;
+    filter: none;
+}
+
+.history-page .history-hero .site-header .logo:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.history-page .history-hero .header-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(12px, 1.6vw, 25px);
+    margin-left: auto;
+}
+
+.history-page .history-hero .site-header nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(12px, 1.6vw, 25px);
+    width: auto;
+    flex-direction: row;
+}
+
+.history-page .history-hero .site-header nav a {
+    position: relative;
+    display: inline-block;
+    width: auto;
+    padding: 10px 0;
+    border: 0;
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: normal;
+    white-space: nowrap;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, .5);
+    transition: color .2s ease;
+}
+
+.history-page .history-hero .site-header nav a:hover,
+.history-page .history-hero .site-header nav a[aria-current="page"] {
+    color: #f1d9c2;
+}
+
+.history-page .history-hero .site-header nav a::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 3px;
+    left: 0;
+    height: 2px;
+    background: #fff;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .2s ease;
+}
+
+.history-page .history-hero .site-header nav a:hover::after,
+.history-page .history-hero .site-header nav a[aria-current="page"]::after {
+    display: block;
+    transform: scaleX(1);
+}
+
+.history-page .history-hero .site-header .menu {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, .6);
+    border-radius: 6px;
+    color: #fff;
+    background: rgba(0, 0, 0, .25);
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.history-page .history-hero-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 155px;
+    padding-bottom: 75px;
+}
+
+.history-page .history-hero-overlay {
+    z-index: 0;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(29, 19, 15, .84) 0%,
+            rgba(29, 19, 15, .66) 45%,
+            rgba(29, 19, 15, .20) 100%
+        );
+}
+
+.history-page .history-hours {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin: -12px 0 28px;
+    color: rgba(255, 255, 255, .95);
+    font-size: .95rem;
+    font-weight: 600;
+}
+
+.history-page .history-hours i {
+    color: #f1d9c2;
+    font-size: 1rem;
+}
+
+
+/* =========================================================
+   22. RODAPÉ — MESMAS COLUNAS, CORES E ESPAÇAMENTOS DA HOME
+========================================================= */
+
+.history-page .home-footer {
+    padding: 0;
+    color: rgba(255, 255, 255, .82);
+    background: #35251f;
+}
+
+.history-page .home-footer-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1.3fr .8fr;
+    gap: 35px;
+    padding-top: 60px;
+    padding-bottom: 50px;
+}
+
+.history-page .home-footer h3 {
+    margin: 0 0 18px;
+    color: #fff;
+    font-family: "DM Sans", sans-serif;
+    font-size: 1rem;
+}
+
+.history-page .home-footer p {
+    margin: 0 0 9px;
+    color: rgba(255, 255, 255, .82);
+    font-size: .88rem;
+    line-height: 1.65;
+}
+
+.history-page .home-footer-brand img {
+    display: block;
+    width: 185px;
+    max-width: 100%;
+    max-height: 95px;
+    height: auto;
+    margin-bottom: 17px;
+    object-fit: contain;
+}
+
+.history-page .home-footer-links,
+.history-page .home-footer-social {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.history-page .home-footer-links a,
+.history-page .home-footer-social a,
+.history-page .home-footer-contact a {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 10px;
+    color: rgba(255, 255, 255, .82);
+    font-size: .88rem;
+    text-decoration: none;
+    transition: color .2s ease;
+}
+
+.history-page .home-footer-links a:hover,
+.history-page .home-footer-social a:hover,
+.history-page .home-footer-contact a:hover {
+    color: #f1d9c2;
+}
+
+.history-page .home-footer-social i {
+    font-size: 1.1rem;
+}
+
+.history-page .home-footer-bottom {
+    padding: 18px 0;
+    border-top: 1px solid rgba(255, 255, 255, .13);
+}
+
+.history-page .home-footer-bottom .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.history-page .home-footer-bottom p {
+    margin: 0;
+    color: rgba(255, 255, 255, .65);
+    font-size: .78rem;
+}
+
+
+/* =========================================================
+   23. ÍCONES FLUTUANTES — MESMO PADRÃO DA PÁGINA INICIAL
+========================================================= */
+
+.history-page a.home-whatsapp-float {
+    position: fixed;
+    z-index: 9999;
+    right: 22px;
+    bottom: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    box-sizing: border-box;
+    padding: 0;
+    border: 3px solid rgba(255, 255, 255, .9);
+    border-radius: 50%;
+    color: #fff;
+    background: #20a45a;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .22);
+    font-size: 1.8rem;
+    line-height: 1;
+    text-decoration: none;
+    transition: transform .2s ease, background-color .2s ease;
+}
+
+.history-page a.home-whatsapp-float i {
+    display: block;
+    color: #fff;
+    font-family: "Font Awesome 6 Brands";
+    font-weight: 400;
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+.history-page a.home-whatsapp-float:hover {
+    transform: translateY(-4px);
+    background: #168348;
+}
+
+.history-page a.home-instagram-float {
+    position: fixed;
+    z-index: 9999;
+    left: 22px;
+    bottom: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    box-sizing: border-box;
+    padding: 0;
+    border: 3px solid rgba(255, 255, 255, .9);
+    border-radius: 50%;
+    color: #fff;
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .22);
+    font-size: 1.8rem;
+    line-height: 1;
+    text-decoration: none;
+    transition: transform .2s ease;
+}
+
+.history-page a.home-instagram-float:hover {
+    transform: translateY(-4px);
+}
+
+
+/* =========================================================
+   24. RESPONSIVIDADE — CABEÇALHO, HORÁRIO E RODAPÉ
+========================================================= */
+
+@media (max-width: 1100px) {
+    .history-page .history-hero .site-header .header {
+        gap: 18px;
+    }
+
+    .history-page .history-hero .site-header .logo {
+        width: 150px;
+    }
+
+    .history-page .history-hero .header-navigation {
+        gap: 13px;
+    }
+
+    .history-page .history-hero .site-header nav {
+        gap: 13px;
+    }
+
+    .history-page .history-hero .site-header nav a {
+        font-size: .82rem;
+    }
+
+    .history-page .home-footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 850px) {
+    .history-page .history-hero .site-header .header {
+        position: relative;
+        min-height: 92px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0;
+        padding-top: 12px;
+        padding-bottom: 12px;
+    }
+
+    .history-page .history-hero .site-header .logo {
+        width: 155px;
+    }
+
+    .history-page .history-hero .site-header .logo img {
+        max-height: 68px;
+    }
+
+    .history-page .history-hero .site-header .menu {
+        display: inline-flex;
+        margin-left: auto;
+    }
+
+    .history-page .history-hero .header-navigation {
+        position: absolute;
+        top: calc(100% - 2px);
+        right: 0;
+        display: none;
+        width: min(100%, 380px);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        margin: 0;
+        padding: 12px 20px;
+        border: 1px solid rgba(255, 255, 255, .12);
+        border-radius: 8px;
+        background: rgba(37, 25, 21, .97);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+    }
+
+    .history-page .history-hero .site-header.menu-open .header-navigation {
+        display: flex;
+    }
+
+    .history-page .history-hero .site-header nav {
+        display: flex;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .history-page .history-hero .site-header nav + nav {
+        margin-top: 5px;
+        padding-top: 5px;
+        border-top: 1px solid rgba(255, 255, 255, .16);
+    }
+
+    .history-page .history-hero .site-header nav a {
+        display: block;
+        width: 100%;
+        padding: 13px 5px;
+        border-bottom: 1px solid rgba(255, 255, 255, .10);
+        color: #fff;
+        font-size: .93rem;
+        text-shadow: none;
+    }
+
+    .history-page .history-hero .site-header nav a::after {
+        display: none;
+    }
+
+    .history-page .history-hero {
+        min-height: 650px;
+    }
+
+    .history-page .history-hero-content {
+        padding-top: 155px;
+        padding-bottom: 65px;
+    }
+
+    .history-page .home-footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-top: 45px;
+        padding-bottom: 35px;
+    }
+
+    .history-page .home-footer-bottom .container {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+@media (max-width: 480px) {
+    .history-page .container {
+        width: min(100% - 30px, 1160px);
+    }
+
+    .history-page .history-hero {
+        min-height: 640px;
+        background-position: 58% center;
+    }
+
+    .history-page .history-hero-content {
+        padding-top: 145px;
+        padding-bottom: 55px;
+    }
+
+    .history-page .history-hours {
+        margin-top: -10px;
+        margin-bottom: 24px;
+        font-size: .88rem;
+    }
+
+    .history-page .history-hero .site-header .header {
+        min-height: 82px;
+    }
+
+    .history-page .history-hero .site-header .logo {
+        width: 145px;
+    }
+
+    .history-page .history-hero .site-header .menu {
+        width: 43px;
+        height: 43px;
+    }
+
+    .history-page .home-whatsapp-float {
+        right: 15px;
+        bottom: 15px;
+        width: 54px;
+        height: 54px;
+    }
+
+    .history-page .home-whatsapp-float i {
+        font-size: 1.65rem;
+    }
+
+    .history-page .home-instagram-float {
+        left: 15px;
+        bottom: 15px;
+        width: 54px;
+        height: 54px;
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    .history-page .history-hero .site-header *,
+    .history-page .home-footer *,
+    .history-page a.home-whatsapp-float,
+    .history-page a.home-instagram-float {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+}

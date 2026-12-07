@@ -1,7 +1,7 @@
 
 document.addEventListener("DOMContentLoaded", () => {
-    const btn = document.querySelector(".menu");
-    const header = document.querySelector("header");
+    const btn = document.querySelector(".site-header .menu");
+    const header = document.querySelector(".site-header");
 
     if (!btn || !header) return;
 
@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
         );
     });
 
-    header.querySelectorAll("nav a").forEach(link => {
+    header.querySelectorAll(".header-navigation a").forEach(link => {
         link.addEventListener("click", fecharMenu);
     });
 

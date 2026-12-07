@@ -1,0 +1,160 @@
+/* =========================================================
+   PADARIA LETÍCIA
+   COMPLEMENTO DA PÁGINA INICIAL
+   Avaliações + correção visual da imagem da história
+   Carregado depois de home.css
+========================================================= */
+
+/* ---------------------------------------------------------
+   1. AVALIAÇÕES
+--------------------------------------------------------- */
+
+.home-page .home-reviews {
+    background: var(--home-cream, #fbf8f3);
+}
+
+.home-page .home-reviews-summary {
+    display: grid;
+    grid-template-columns: minmax(220px, 0.75fr) minmax(0, 1.25fr);
+    align-items: center;
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto 30px;
+    padding: 30px;
+    border: 1px solid var(--home-border, #e9e1d9);
+    border-radius: 10px;
+    background: #ffffff;
+    box-shadow: 0 8px 24px rgba(57, 45, 38, 0.06);
+}
+
+.home-page .home-reviews-score {
+    text-align: center;
+    padding: 10px;
+}
+
+.home-page .home-reviews-score-number {
+    color: var(--home-brown, #4b3028);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(3.2rem, 6vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1;
+}
+
+.home-page .home-reviews-score-outof {
+    color: var(--home-muted, #756b65);
+    font-size: 1rem;
+}
+
+.home-page .home-reviews-stars,
+.home-page .home-review-card-stars {
+    color: #e5a323;
+    letter-spacing: 0.12em;
+    font-size: 1.35rem;
+}
+
+.home-page .home-reviews-score-caption {
+    display: block;
+    margin-top: 8px;
+    color: var(--home-muted, #756b65);
+    font-size: 0.78rem;
+}
+
+.home-page .home-reviews-summary-copy h3 {
+    margin: 0 0 10px;
+    color: var(--home-brown, #4b3028);
+    font-size: 1.45rem;
+}
+
+.home-page .home-reviews-summary-copy p {
+    margin: 0 0 18px;
+    color: var(--home-muted, #756b65);
+    font-size: 0.95rem;
+}
+
+.home-page .home-review-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.home-page .home-review-card {
+    padding: 25px;
+    border: 1px solid var(--home-border, #e9e1d9);
+    border-radius: 9px;
+    background: #ffffff;
+    box-shadow: 0 6px 20px rgba(57, 45, 38, 0.045);
+}
+
+.home-page .home-review-card blockquote {
+    margin: 13px 0 18px;
+    color: var(--home-text, #443b36);
+    font-size: 1rem;
+    line-height: 1.7;
+}
+
+.home-page .home-review-author {
+    margin: 0 0 3px;
+    color: var(--home-brown, #4b3028);
+    font-weight: 700;
+}
+
+.home-page .home-review-source {
+    color: var(--home-muted, #756b65);
+    font-size: 0.76rem;
+}
+
+.home-page .home-reviews-note {
+    max-width: 900px;
+    margin: 20px auto 0;
+    color: var(--home-muted, #756b65);
+    font-size: 0.76rem;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* ---------------------------------------------------------
+   2. IMAGEM DA SEÇÃO "NOSSA HISTÓRIA"
+   Remove o elemento decorativo listrado atrás do panetone.
+   Não altera nem substitui o arquivo original.
+--------------------------------------------------------- */
+
+.home-page .home-story-image {
+    padding: 0;
+    background: transparent;
+}
+
+.home-page .home-story-image::before {
+    content: none;
+    display: none;
+}
+
+.home-page .home-story-image img {
+    background: transparent;
+}
+
+/* ---------------------------------------------------------
+   3. RESPONSIVIDADE
+--------------------------------------------------------- */
+
+@media (max-width: 700px) {
+    .home-page .home-reviews-summary {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 24px 20px;
+        text-align: center;
+    }
+
+    .home-page .home-reviews-summary-copy .home-btn {
+        width: 100%;
+    }
+
+    .home-page .home-review-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .home-page .home-review-card {
+        padding: 22px 20px;
+    }
+}
