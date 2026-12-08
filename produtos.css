@@ -1630,3 +1630,88 @@
         background: rgba(255, 255, 255, 0.08) !important;
     }
 }
+
+
+/* =========================================================
+   AJUSTE DEFINITIVO — MENU MOBILE EM PAINEL INDEPENDENTE
+   O menu sai do fluxo do banner e não mistura os links
+   com o título ou os textos da página.
+========================================================= */
+@media (max-width: 850px) {
+    .products-page .site-header {
+        position: relative;
+        z-index: 500;
+    }
+
+    .products-page .site-header .header {
+        position: relative;
+        z-index: 501;
+        overflow: visible;
+    }
+
+    .products-page .site-header .header-navigation {
+        position: absolute !important;
+        top: calc(100% + 8px) !important;
+        right: 0 !important;
+        left: 0 !important;
+        z-index: 1000 !important;
+        display: none !important;
+        width: 100% !important;
+        max-height: calc(100vh - 150px);
+        overflow-y: auto;
+        flex: none !important;
+        margin: 0 !important;
+        padding: 10px 18px !important;
+        border: 1px solid rgba(255, 255, 255, 0.18) !important;
+        border-radius: 10px !important;
+        background: #35251f !important;
+        box-shadow: 0 14px 32px rgba(0, 0, 0, 0.38) !important;
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+    }
+
+    .products-page .site-header.menu-open .header-navigation {
+        display: block !important;
+    }
+
+    .products-page .site-header .header-navigation nav {
+        display: flex !important;
+        width: 100% !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: 0 !important;
+        background: transparent !important;
+    }
+
+    .products-page .site-header .header-navigation nav a {
+        display: block !important;
+        width: 100% !important;
+        min-height: 44px;
+        margin: 0 !important;
+        padding: 12px 8px !important;
+        border: 0 !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.14) !important;
+        border-radius: 0 !important;
+        color: #ffffff !important;
+        background: transparent !important;
+        font-size: 0.98rem !important;
+        line-height: 1.35 !important;
+        text-align: left !important;
+        text-shadow: none !important;
+        white-space: normal !important;
+    }
+
+    .products-page .site-header .header-navigation nav a:last-child {
+        border-bottom: 0 !important;
+    }
+
+    .products-page .site-header .header-navigation nav a:hover,
+    .products-page .site-header .header-navigation nav a:focus-visible,
+    .products-page .site-header .header-navigation nav a[aria-current="page"] {
+        color: #f1d9c2 !important;
+        background: rgba(255, 255, 255, 0.09) !important;
+    }
+}
