@@ -1,13 +1,13 @@
 
 /* =========================================================
    PADARIA LETÍCIA — PRODUTOS
-   Estilos exclusivos desta página
+   Estilos exclusivos da página de produtos
    Carregado depois de style.css
 
-   MENU MOBILE:
-   - Controlado por .site-header.menu-open
+   MENU:
+   - JavaScript controla .site-header.menu-open
    - Painel controlado por .header-navigation
-   - Compatível com o script.js atual
+   - Menu hambúrguer em tablets e celulares
 ========================================================= */
 
 
@@ -22,7 +22,7 @@
     --pl-text: #443b36;
     --pl-muted: #756b65;
     --pl-cream: #fbf8f3;
-    --pl-white: #ffffff;
+    --pl-white: #fff;
     --pl-blue: #c9dbea;
     --pl-blue-soft: #edf3f8;
     --pl-border: #e9e1d9;
@@ -59,8 +59,6 @@
 
 /* =========================================================
    2. BARRA SUPERIOR
-   Oculta nesta página porque o cabeçalho está integrado
-   diretamente ao banner principal.
 ========================================================= */
 
 .products-page .topbar {
@@ -74,7 +72,7 @@
 
 .products-page .site-header {
     position: absolute;
-    z-index: 100;
+    z-index: 1000;
     top: 0;
     left: 0;
 
@@ -88,12 +86,11 @@
 .products-page .site-header .header {
     position: relative;
 
-    min-height: 115px;
-
     display: flex;
     align-items: center;
     justify-content: space-between;
 
+    min-height: 115px;
     gap: 25px;
 
     padding-top: 0;
@@ -108,7 +105,6 @@
     justify-content: flex-start;
 
     flex: 0 0 auto;
-
     width: 185px;
     height: auto;
 
@@ -151,7 +147,7 @@
     object-position: left center;
 }
 
-/* Área que contém a navegação */
+/* Área da navegação */
 
 .products-page .header-navigation {
     display: flex;
@@ -160,11 +156,9 @@
 
     flex: 1 1 auto;
     min-width: 0;
-
-    gap: 0;
 }
 
-/* Navegação desktop */
+/* Menu desktop */
 
 .products-page .site-header nav {
     display: flex;
@@ -187,7 +181,6 @@
     font-weight: 600;
 
     white-space: nowrap;
-
     text-shadow: 0 1px 5px rgba(0, 0, 0, 0.5);
 
     transition: color 0.2s ease;
@@ -221,7 +214,7 @@
     transform: scaleX(1);
 }
 
-/* Botão do menu: oculto no computador */
+/* Botão hambúrguer: somente telas menores */
 
 .products-page .site-header .menu {
     display: none;
@@ -240,7 +233,6 @@
     align-items: center;
 
     min-height: 690px;
-
     overflow: hidden;
 
     color: #fff;
@@ -275,8 +267,6 @@
         rgba(29, 19, 15, 0.20) 100%
     );
 }
-
-/* Conteúdo do banner */
 
 .products-page .products-hero-content {
     position: relative;
@@ -325,7 +315,7 @@
     line-height: 1.8;
 }
 
-/* Horário de funcionamento */
+/* Horário */
 
 .products-page .products-hours {
     display: flex;
@@ -470,7 +460,7 @@
     line-height: 1.75;
 }
 
-/* Navegação das categorias */
+/* Links das categorias */
 
 .products-page .products-category-nav {
     display: flex;
@@ -765,7 +755,6 @@
     border-radius: 50%;
 
     color: #fff;
-
     font-size: 1.8rem;
 
     box-shadow: 0 5px 18px rgba(0, 0, 0, 0.22);
@@ -802,7 +791,7 @@
 
 
 /* =========================================================
-   11. TABLETS E TELAS INTERMEDIÁRIAS
+   11. TELAS INTERMEDIÁRIAS E TABLETS
 ========================================================= */
 
 @media (max-width: 1100px) {
@@ -833,22 +822,20 @@
 }
 
 
-
 /* =========================================================
-   12. MENU MOBILE E TABLETS
-   Compatível com o script.js atual.
-   O JavaScript adiciona/remove .menu-open em .site-header.
+   12. MENU HAMBÚRGUER — TABLETS E CELULARES
 ========================================================= */
 
 @media (max-width: 1000px) {
 
-    /* Cabeçalho sobre o banner */
     .products-page .site-header {
         position: absolute;
         top: 0;
         left: 0;
+
         width: 100%;
         z-index: 1000;
+
         background: transparent;
         border: 0;
         box-shadow: none;
@@ -856,63 +843,83 @@
 
     .products-page .site-header .header {
         position: relative;
+
         display: flex;
         align-items: center;
         justify-content: space-between;
         flex-wrap: nowrap;
+
         min-height: 82px;
         gap: 12px;
+
         padding-top: 10px;
         padding-bottom: 10px;
+
         overflow: visible;
     }
 
     /* Logo */
+
     .products-page .site-header .logo {
         display: flex;
         align-items: center;
         justify-content: flex-start;
+
         flex: 0 0 auto;
         width: 150px;
+
         margin: 0;
         order: 1;
     }
 
     .products-page .site-header .logo img {
         display: block;
+
         width: 100%;
         max-height: 62px;
+
         object-fit: contain;
     }
 
     /* Botão hambúrguer */
+
     .products-page .site-header .menu {
         display: inline-flex !important;
         align-items: center;
         justify-content: center;
+
         flex: 0 0 44px;
         width: 44px;
         height: 44px;
+
         margin-left: auto;
         padding: 0;
+
         order: 2;
+        position: relative;
+        z-index: 1002;
 
         color: #fff;
         background: var(--pl-red);
+
         border: 1px solid rgba(255, 255, 255, 0.4);
         border-radius: 8px;
 
         font-size: 1.25rem;
         cursor: pointer;
-        position: relative;
-        z-index: 1002;
     }
 
     .products-page .site-header .menu:hover {
         background: var(--pl-red-dark);
     }
 
+    .products-page .site-header .menu:focus-visible {
+        outline: 3px solid #fff;
+        outline-offset: 3px;
+    }
+
     /* Painel fechado */
+
     .products-page .site-header .header-navigation {
         display: none !important;
 
@@ -932,6 +939,7 @@
         overflow-y: auto;
 
         background: #35251f;
+
         border: 1px solid rgba(255, 255, 255, 0.16);
         border-radius: 8px;
 
@@ -940,12 +948,14 @@
         z-index: 1001;
     }
 
-    /* Painel aberto pelo JavaScript */
+    /* Painel aberto */
+
     .products-page .site-header.menu-open .header-navigation {
         display: block !important;
     }
 
     /* Navegação dentro do painel */
+
     .products-page .site-header .header-navigation nav {
         display: flex !important;
         flex-direction: column;
@@ -954,6 +964,7 @@
 
         width: 100%;
         gap: 0;
+
         margin: 0;
         padding: 0;
 
@@ -961,12 +972,14 @@
     }
 
     /* Links */
+
     .products-page .site-header .header-navigation nav a {
         display: flex;
         align-items: center;
 
         width: 100%;
         min-height: 46px;
+
         margin: 0;
         padding: 12px 8px;
 
@@ -979,6 +992,7 @@
         font-size: 0.93rem;
         font-weight: 600;
         line-height: 1.4;
+
         text-align: left;
         text-shadow: none;
         white-space: normal;
@@ -1000,6 +1014,7 @@
     }
 
     /* Banner */
+
     .products-page .products-hero {
         min-height: 650px;
     }
@@ -1013,51 +1028,10 @@
         font-size: clamp(2.4rem, 7vw, 3.5rem);
     }
 
-    /* Evita que o título fique atrás do menu aberto */
-    .products-page .site-header.menu-open + .products-hero-content {
-        padding-top: 470px;
-    }
-
     /* Produtos */
+
     .products-page .products-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-
-/* =========================================================
-   AJUSTES PARA CELULARES
-========================================================= */
-
-@media (max-width: 650px) {
-
-    .products-page .site-header .header {
-        min-height: 76px;
-    }
-
-    .products-page .site-header .logo {
-        width: 145px;
-    }
-
-    .products-page .site-header .logo img {
-        max-height: 58px;
-    }
-
-    .products-page .site-header .header-navigation {
-        max-width: 100%;
-    }
-
-    .products-page .products-hero {
-        min-height: 620px;
-    }
-
-    .products-page .products-hero-content {
-        padding-top: 140px;
-        padding-bottom: 55px;
-    }
-
-    .products-page .site-header.menu-open + .products-hero-content {
-        padding-top: 490px;
     }
 }
 
@@ -1069,13 +1043,13 @@
 @media (max-width: 650px) {
 
     .products-page .container {
-        width: min(100% - 30px, 1160px);
+        width: min(calc(100% - 30px), 1160px);
     }
 
     /* Cabeçalho */
 
     .products-page .site-header .header {
-        min-height: 82px;
+        min-height: 80px;
     }
 
     .products-page .site-header .logo {
@@ -1087,9 +1061,9 @@
     }
 
     .products-page .site-header .menu {
+        flex-basis: 43px;
         width: 43px;
         height: 43px;
-        flex-basis: 43px;
     }
 
     .products-page .site-header .header-navigation {
@@ -1136,12 +1110,6 @@
 
     .products-page .products-hours {
         font-size: 0.82rem;
-    }
-
-    /* Reserva mais espaço se o menu estiver aberto */
-
-    .products-page .site-header.menu-open + .products-hero-content {
-        padding-top: 490px;
     }
 
     /* Introdução e categorias */
@@ -1280,4 +1248,3 @@
         animation-iteration-count: 1 !important;
     }
 }
-
