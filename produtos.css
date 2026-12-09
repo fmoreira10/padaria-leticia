@@ -833,178 +833,154 @@
 }
 
 
+
 /* =========================================================
    12. MENU MOBILE E TABLETS
-   Um único sistema de abertura e fechamento.
-   O script.js adiciona/remove .menu-open em .site-header.
+   Compatível com o script.js atual.
+   O JavaScript adiciona/remove .menu-open em .site-header.
 ========================================================= */
 
 @media (max-width: 1000px) {
 
-    /* Cabeçalho */
-
+    /* Cabeçalho sobre o banner */
     .products-page .site-header {
-        z-index: 500;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        background: transparent;
+        border: 0;
+        box-shadow: none;
     }
 
     .products-page .site-header .header {
         position: relative;
-
-        min-height: 92px;
-
         display: flex;
-        flex-wrap: nowrap;
         align-items: center;
         justify-content: space-between;
-
-        gap: 0;
-
+        flex-wrap: nowrap;
+        min-height: 82px;
+        gap: 12px;
         padding-top: 10px;
         padding-bottom: 10px;
-
         overflow: visible;
     }
 
-    /* Logo à esquerda */
-
+    /* Logo */
     .products-page .site-header .logo {
-        order: 1;
-
+        display: flex;
+        align-items: center;
         justify-content: flex-start;
-
-        width: 155px;
+        flex: 0 0 auto;
+        width: 150px;
         margin: 0;
+        order: 1;
     }
 
     .products-page .site-header .logo img {
-        max-height: 68px;
+        display: block;
+        width: 100%;
+        max-height: 62px;
+        object-fit: contain;
     }
 
-    /* Botão à direita */
-
+    /* Botão hambúrguer */
     .products-page .site-header .menu {
-        display: inline-flex;
-        order: 2;
-
+        display: inline-flex !important;
         align-items: center;
         justify-content: center;
-
-        flex: 0 0 46px;
-
-        width: 46px;
-        height: 46px;
-
+        flex: 0 0 44px;
+        width: 44px;
+        height: 44px;
         margin-left: auto;
         padding: 0;
-
-        border: 1px solid rgba(255, 255, 255, 0.6);
-        border-radius: 7px;
+        order: 2;
 
         color: #fff;
-        background: rgba(53, 37, 31, 0.88);
+        background: var(--pl-red);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        border-radius: 8px;
 
         font-size: 1.25rem;
-
         cursor: pointer;
-
-        transition:
-            background-color 0.2s ease,
-            border-color 0.2s ease;
+        position: relative;
+        z-index: 1002;
     }
 
     .products-page .site-header .menu:hover {
-        background: var(--pl-red);
-        border-color: #fff;
+        background: var(--pl-red-dark);
     }
 
-    /* Painel fechado por padrão */
-
+    /* Painel fechado */
     .products-page .site-header .header-navigation {
+        display: none !important;
+
         position: absolute;
-
         top: calc(100% + 8px);
-        right: 0;
         left: 0;
-
-        z-index: 1000;
-
-        display: none;
+        right: 0;
 
         width: 100%;
-        max-height: calc(100vh - 125px);
+        max-width: 420px;
+        max-height: calc(100vh - 115px);
+
+        margin: 0 0 0 auto;
+        padding: 10px 16px;
 
         overflow-x: hidden;
         overflow-y: auto;
 
-        flex: none;
-
-        margin: 0;
-        padding: 10px 18px;
-
-        border: 1px solid rgba(255, 255, 255, 0.16);
-        border-radius: 9px;
-
         background: #35251f;
+        border: 1px solid rgba(255, 255, 255, 0.16);
+        border-radius: 8px;
 
-        box-shadow: 0 14px 32px rgba(0, 0, 0, 0.38);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
 
-        backdrop-filter: none;
-        -webkit-backdrop-filter: none;
+        z-index: 1001;
     }
 
-    /* Painel aberto */
-
+    /* Painel aberto pelo JavaScript */
     .products-page .site-header.menu-open .header-navigation {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
+        display: block !important;
     }
 
     /* Navegação dentro do painel */
-
     .products-page .site-header .header-navigation nav {
-        display: flex;
-
-        width: 100%;
-
+        display: flex !important;
         flex-direction: column;
         align-items: stretch;
         justify-content: flex-start;
 
+        width: 100%;
         gap: 0;
-
         margin: 0;
         padding: 0;
 
         border: 0;
-        background: transparent;
     }
 
     /* Links */
-
     .products-page .site-header .header-navigation nav a {
-        display: block;
+        display: flex;
+        align-items: center;
 
         width: 100%;
         min-height: 46px;
-
         margin: 0;
-        padding: 13px 8px;
+        padding: 12px 8px;
+
+        color: #fff !important;
+        background: transparent;
 
         border: 0;
         border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-        border-radius: 0;
 
-        color: #fff;
-        background: transparent;
-
-        font-size: 0.96rem;
+        font-size: 0.93rem;
         font-weight: 600;
         line-height: 1.4;
-
         text-align: left;
         text-shadow: none;
-
         white-space: normal;
     }
 
@@ -1012,29 +988,20 @@
         border-bottom: 0;
     }
 
-    .products-page .site-header .header-navigation nav a::after {
-        display: none;
-    }
-
     .products-page .site-header .header-navigation nav a:hover,
     .products-page .site-header .header-navigation nav a:focus-visible,
     .products-page .site-header .header-navigation nav a[aria-current="page"] {
-        color: #f1d9c2;
+        color: #f1d9c2 !important;
         background: rgba(255, 255, 255, 0.08);
     }
 
-    /* Banner em telas menores */
-
-    .products-page .products-hero {
-        min-height: 650px;
+    .products-page .site-header .header-navigation nav a::after {
+        display: none !important;
     }
 
-    .products-page .products-hero-overlay {
-        background: linear-gradient(
-            90deg,
-            rgba(29, 19, 15, 0.82),
-            rgba(29, 19, 15, 0.55)
-        );
+    /* Banner */
+    .products-page .products-hero {
+        min-height: 650px;
     }
 
     .products-page .products-hero-content {
@@ -1046,15 +1013,51 @@
         font-size: clamp(2.4rem, 7vw, 3.5rem);
     }
 
-    /* Reserva espaço para o painel quando estiver aberto.
-       Evita que o título fique por trás dos links. */
-
+    /* Evita que o título fique atrás do menu aberto */
     .products-page .site-header.menu-open + .products-hero-content {
         padding-top: 470px;
     }
 
+    /* Produtos */
     .products-page .products-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* =========================================================
+   AJUSTES PARA CELULARES
+========================================================= */
+
+@media (max-width: 650px) {
+
+    .products-page .site-header .header {
+        min-height: 76px;
+    }
+
+    .products-page .site-header .logo {
+        width: 145px;
+    }
+
+    .products-page .site-header .logo img {
+        max-height: 58px;
+    }
+
+    .products-page .site-header .header-navigation {
+        max-width: 100%;
+    }
+
+    .products-page .products-hero {
+        min-height: 620px;
+    }
+
+    .products-page .products-hero-content {
+        padding-top: 140px;
+        padding-bottom: 55px;
+    }
+
+    .products-page .site-header.menu-open + .products-hero-content {
+        padding-top: 490px;
     }
 }
 
@@ -1278,172 +1281,3 @@
     }
 }
 
-/* =========================================================
-   CORREÇÃO DO MENU MOBILE — PÁGINA PRODUTOS
-   Compatível com script.js:
-   header.site-header.menu-open
-   ========================================================= */
-
-@media (max-width: 900px) {
-
-    /* Cabeçalho */
-    .products-page .site-header {
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        z-index: 100;
-        background: transparent;
-        border: 0;
-        box-shadow: none;
-    }
-
-    .products-page .site-header .header {
-        position: relative;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        flex-wrap: nowrap;
-        min-height: 82px;
-        gap: 12px;
-        overflow: visible;
-    }
-
-    /* Logo */
-    .products-page .site-header .logo {
-        display: flex;
-        align-items: center;
-        justify-content: flex-start;
-        width: 150px;
-        min-width: 0;
-        margin: 0;
-        order: 1;
-    }
-
-    .products-page .site-header .logo img {
-        display: block;
-        width: 100%;
-        max-height: 62px;
-        object-fit: contain;
-    }
-
-    /* Botão do menu */
-    .products-page .site-header .menu {
-        display: inline-flex !important;
-        align-items: center;
-        justify-content: center;
-        flex: 0 0 44px;
-        width: 44px;
-        height: 44px;
-        margin-left: auto;
-        padding: 0;
-        order: 2;
-
-        color: #fff;
-        background: var(--pl-red);
-        border: 1px solid rgba(255, 255, 255, 0.35);
-        border-radius: 8px;
-
-        font-size: 1.25rem;
-        cursor: pointer;
-        position: relative;
-        z-index: 1002;
-    }
-
-    .products-page .site-header .menu:hover {
-        background: var(--pl-red-dark);
-    }
-
-    /* Painel que contém a navegação */
-    .products-page .site-header .header-navigation {
-        display: none !important;
-
-        position: absolute;
-        top: calc(100% + 8px);
-        left: 0;
-        right: 0;
-
-        width: 100%;
-        max-width: 420px;
-        margin-left: auto;
-
-        padding: 10px 16px;
-
-        background: #35251f;
-        border: 1px solid rgba(255, 255, 255, 0.14);
-        border-radius: 8px;
-        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
-
-        z-index: 1001;
-        max-height: calc(100vh - 115px);
-        overflow-y: auto;
-    }
-
-    /* Mostra o painel quando o JavaScript abre o menu */
-    .products-page .site-header.menu-open .header-navigation {
-        display: block !important;
-    }
-
-    /* Links do menu */
-    .products-page .site-header .header-navigation nav {
-        display: flex !important;
-        flex-direction: column;
-        align-items: stretch;
-        justify-content: flex-start;
-        gap: 0;
-        width: 100%;
-        padding: 0;
-        margin: 0;
-        border: 0;
-    }
-
-    .products-page .site-header .header-navigation nav a {
-        display: flex;
-        align-items: center;
-        width: 100%;
-        min-height: 46px;
-        padding: 12px 8px;
-
-        color: #fff !important;
-        background: transparent;
-
-        font-size: 0.92rem;
-        font-weight: 600;
-        white-space: normal;
-
-        border-bottom: 1px solid rgba(255, 255, 255, 0.13);
-    }
-
-    .products-page .site-header .header-navigation nav a:last-child {
-        border-bottom: 0;
-    }
-
-    .products-page .site-header .header-navigation nav a:hover,
-    .products-page .site-header .header-navigation nav a:focus-visible,
-    .products-page .site-header .header-navigation nav a[aria-current="page"] {
-        color: #f1d9c2 !important;
-    }
-
-    .products-page .site-header .header-navigation nav a::after {
-        display: none !important;
-    }
-}
-
-@media (max-width: 650px) {
-
-    .products-page .site-header .header {
-        min-height: 76px;
-    }
-
-    .products-page .site-header .logo {
-        width: 145px;
-    }
-
-    .products-page .site-header .logo img {
-        max-height: 58px;
-    }
-
-    .products-page .site-header .header-navigation {
-        max-width: 100%;
-    }
-}
