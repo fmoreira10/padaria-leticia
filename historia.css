@@ -3,7 +3,11 @@
    PADARIA LETÍCIA
    CSS EXCLUSIVO DA PÁGINA NOSSA HISTÓRIA
    Carregado depois de style.css
-   Não altera a página inicial nem as demais páginas.
+
+   MENU:
+   - JavaScript controla .site-header.menu-open
+   - Painel controlado por .header-navigation
+   - Menu mobile abre abaixo do cabeçalho
 ========================================================= */
 
 
@@ -24,7 +28,6 @@
 
     background: var(--history-cream);
     color: var(--history-text);
-
     font-family: "DM Sans", Arial, sans-serif;
 }
 
@@ -39,31 +42,29 @@
 }
 
 .history-page .container {
-    width: min(1200px, 92%);
-    margin-left: auto;
-    margin-right: auto;
+    width: min(1160px, calc(100% - 40px));
+    margin-inline: auto;
 }
 
 
 /* =========================================================
-   2. BARRA SUPERIOR — PADRÃO DA PÁGINA INICIAL
+   2. BARRA SUPERIOR
 ========================================================= */
 
 .history-page .topbar {
     position: relative;
-    z-index: 20;
+    z-index: 200;
     padding: 9px 0;
-    color: var(--home-brown);
+    color: var(--history-brown);
     background-color: #f8f5f0;
-    background-image:
-        repeating-linear-gradient(
-            90deg,
-            rgba(190, 213, 232, 0.42) 0,
-            rgba(190, 213, 232, 0.42) 7px,
-            transparent 7px,
-            transparent 17px
-        );
-    border-bottom: 1px solid rgba(75, 48, 40, 0.08);
+    background-image: repeating-linear-gradient(
+        90deg,
+        rgba(190, 213, 232, .42) 0,
+        rgba(190, 213, 232, .42) 7px,
+        transparent 7px,
+        transparent 17px
+    );
+    border-bottom: 1px solid rgba(75, 48, 40, .08);
 }
 
 .history-page .topbar-content {
@@ -71,7 +72,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 15px;
-    font-size: 0.82rem;
+    font-size: .82rem;
     font-weight: 600;
 }
 
@@ -82,191 +83,201 @@
 }
 
 .history-page .topbar-content i {
-    color: var(--home-red);
+    color: var(--history-red);
 }
 
 
 /* =========================================================
-   3. CABEÇALHO — LOGO ORIGINAL SEM FUNDO BRANCO
-========================================================= */
-
-.history-page .site-header {
-    position: relative;
-    z-index: 100;
-    background: #fff;
-    box-shadow: 0 5px 24px rgba(43, 9, 13, .07);
-}
-
-.history-page .header {
-    min-height: 108px;
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-    gap: 20px;
-}
-
-.history-page .logo {
-    grid-column: 2;
-    grid-row: 1;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    width: 145px;
-    height: 100px;
-    padding: 0;
-
-    background: transparent;
-    border: 0;
-    border-radius: 0;
-    box-shadow: none;
-
-    overflow: visible;
-
-    transition: transform .25s ease;
-}
-
-.history-page .logo:hover {
-    transform: translateY(-2px);
-    box-shadow: none;
-}
-
-.history-page .logo img {
-    display: block;
-
-    width: 100%;
-    height: 100%;
-
-    object-fit: contain;
-    object-position: center;
-
-    border: 0;
-    border-radius: 0;
-    background: transparent;
-}
-
-.history-page .nav-left,
-.history-page .nav-right {
-    display: flex;
-    align-items: center;
-    gap: 20px;
-}
-
-.history-page .nav-left {
-    grid-column: 1;
-    justify-content: flex-start;
-}
-
-.history-page .nav-right {
-    grid-column: 3;
-    justify-content: flex-end;
-}
-
-.history-page .nav-left a,
-.history-page .nav-right a {
-    position: relative;
-    color: var(--history-text);
-    font-size: 15px;
-    font-weight: 700;
-    white-space: nowrap;
-    transition: color .25s ease;
-}
-
-.history-page .nav-left a:hover,
-.history-page .nav-right a:hover,
-.history-page .nav-left a[aria-current="page"] {
-    color: var(--history-red);
-}
-
-.history-page .nav-left a::after,
-.history-page .nav-right a::after {
-    content: "";
-    position: absolute;
-    left: 0;
-    bottom: -7px;
-    width: 0;
-    height: 2px;
-    border-radius: 5px;
-    background: var(--history-red);
-    transition: width .25s ease;
-}
-
-.history-page .nav-left a:hover::after,
-.history-page .nav-right a:hover::after,
-.history-page .nav-left a[aria-current="page"]::after {
-    width: 100%;
-}
-
-.history-page .menu {
-    display: none;
-    border: 0;
-    background: transparent;
-    color: var(--history-red);
-    font-size: 26px;
-    cursor: pointer;
-}
-
-
-
-/* =========================================================
-   4. DESTAQUE PRINCIPAL
+   3. CABEÇALHO INTEGRADO À CAPA
 ========================================================= */
 
 .history-page .history-hero {
     position: relative;
     isolation: isolate;
-
-    min-height: 510px;
-
+    min-height: 690px;
     display: flex;
     align-items: center;
-
-    overflow: hidden;
-
+    overflow: visible;
+    padding-top: 0;
+    color: #fff;
     background:
         url("images/paes1.jpg") center 48% / cover no-repeat,
         var(--history-brown);
-
-    color: #fff;
 }
+
+.history-page .history-hero .site-header {
+    position: absolute;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+
+.history-page .history-hero .site-header .header {
+    position: relative;
+    min-height: 115px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.history-page .history-hero .site-header .logo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex: 0 0 auto;
+    width: 185px;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    overflow: visible;
+    transition: none;
+}
+
+.history-page .history-hero .site-header .logo img {
+    display: block;
+    width: 100%;
+    max-height: 90px;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    object-fit: contain;
+}
+
+.history-page .history-hero .site-header .logo:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* Área que contém os links */
+
+.history-page .history-hero .header-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: clamp(12px, 1.6vw, 25px);
+    margin-left: auto;
+}
+
+/* Navegação no computador */
+
+.history-page .history-hero .site-header nav {
+    position: static;
+    inset: auto;
+    transform: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(12px, 1.6vw, 25px);
+    width: auto;
+    max-width: none;
+    min-height: 0;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    flex-direction: row;
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+}
+
+.history-page .history-hero .site-header nav a {
+    position: relative;
+    display: inline-block;
+    width: auto;
+    padding: 10px 0;
+    border: 0;
+    color: #fff;
+    font-size: .95rem;
+    font-weight: 600;
+    line-height: normal;
+    white-space: nowrap;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, .5);
+    transition: color .2s ease;
+}
+
+.history-page .history-hero .site-header nav a:hover,
+.history-page .history-hero .site-header nav a[aria-current="page"] {
+    color: #f1d9c2;
+}
+
+.history-page .history-hero .site-header nav a::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 3px;
+    left: 0;
+    height: 2px;
+    background: #fff;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform .2s ease;
+}
+
+.history-page .history-hero .site-header nav a:hover::after,
+.history-page .history-hero .site-header nav a[aria-current="page"]::after {
+    transform: scaleX(1);
+}
+
+/* Botão hambúrguer */
+
+.history-page .history-hero .site-header .menu {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, .6);
+    border-radius: 6px;
+    color: #fff;
+    background: rgba(0, 0, 0, .25);
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   4. CAPA — CONTEÚDO E SOBREPOSIÇÃO
+========================================================= */
 
 .history-page .history-hero-overlay {
     position: absolute;
     inset: 0;
-    z-index: -1;
-
-    background:
-        linear-gradient(
-            90deg,
-            rgba(38, 20, 17, .86) 0%,
-            rgba(38, 20, 17, .65) 48%,
-            rgba(38, 20, 17, .22) 100%
-        ),
-        linear-gradient(
-            0deg,
-            rgba(30, 15, 12, .24),
-            transparent
-        );
+    z-index: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(29, 19, 15, .84) 0%,
+        rgba(29, 19, 15, .66) 45%,
+        rgba(29, 19, 15, .20) 100%
+    );
 }
 
 .history-page .history-hero-content {
     position: relative;
     z-index: 1;
-
-    padding-top: 85px;
-    padding-bottom: 85px;
+    padding-top: 155px;
+    padding-bottom: 75px;
 }
 
 .history-page .history-kicker {
     display: inline-flex;
     align-items: center;
     gap: 11px;
-
     margin-bottom: 19px;
-
     color: #f0d7bb;
-
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 2.5px;
@@ -282,11 +293,8 @@
 
 .history-page .history-hero h1 {
     max-width: 750px;
-
     margin: 0 0 20px;
-
     color: #fff;
-
     font-size: clamp(43px, 6vw, 68px);
     line-height: 1.08;
     letter-spacing: -.7px;
@@ -294,11 +302,8 @@
 
 .history-page .history-hero p {
     max-width: 610px;
-
     margin: 0;
-
-    color: rgba(255,255,255,.92);
-
+    color: rgba(255, 255, 255, .92);
     font-size: 17px;
     line-height: 1.8;
 }
@@ -307,29 +312,36 @@
     display: inline-flex;
     align-items: center;
     gap: 11px;
-
     margin-top: 30px;
     padding: 13px 20px;
-
-    border: 1px solid rgba(255,255,255,.75);
+    border: 1px solid rgba(255, 255, 255, .75);
     border-radius: 999px;
-
-    background: rgba(255,255,255,.09);
+    background: rgba(255, 255, 255, .09);
     color: #fff;
-
     font-size: 13px;
     font-weight: 700;
-
-    transition:
-        background .25s ease,
-        transform .25s ease,
-        gap .25s ease;
+    transition: background .25s ease, transform .25s ease, gap .25s ease;
 }
 
 .history-page .history-hero-link:hover {
     gap: 16px;
-    background: rgba(255,255,255,.18);
+    background: rgba(255, 255, 255, .18);
     transform: translateY(-2px);
+}
+
+.history-page .history-hours {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin: -12px 0 28px;
+    color: rgba(255, 255, 255, .95);
+    font-size: .95rem;
+    font-weight: 600;
+}
+
+.history-page .history-hours i {
+    color: #f1d9c2;
+    font-size: 1rem;
 }
 
 
@@ -340,12 +352,8 @@
 .history-page .history-anniversary {
     position: relative;
     z-index: 2;
-
     padding: 36px 0;
-
-    background:
-        linear-gradient(110deg, #65111a, #8f1822);
-
+    background: linear-gradient(110deg, #65111a, #8f1822);
     color: #fff;
 }
 
@@ -358,19 +366,15 @@
 
 .history-page .history-anniversary-number {
     flex: 0 0 122px;
-
     width: 122px;
     height: 122px;
-
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-
-    border: 2px solid rgba(255,255,255,.62);
+    border: 2px solid rgba(255, 255, 255, .62);
     border-radius: 50%;
-
-    background: rgba(255,255,255,.06);
+    background: rgba(255, 255, 255, .06);
 }
 
 .history-page .history-anniversary-number span {
@@ -400,24 +404,21 @@
 
 .history-page .history-anniversary-text h2 {
     margin: 8px 0;
-
     color: #fff;
-
     font-size: 28px;
     line-height: 1.25;
 }
 
 .history-page .history-anniversary-text p {
     margin: 0;
-
-    color: rgba(255,255,255,.88);
+    color: rgba(255, 255, 255, .88);
     font-size: 14px;
     line-height: 1.7;
 }
 
 .history-page .history-anniversary-icon {
     margin-left: auto;
-    color: rgba(255,255,255,.7);
+    color: rgba(255, 255, 255, .7);
     font-size: 57px;
 }
 
@@ -443,11 +444,8 @@
 
 .history-page .history-label {
     display: inline-block;
-
     margin-bottom: 13px;
-
     color: var(--history-red);
-
     font-size: 11px;
     font-weight: 800;
     letter-spacing: 2.1px;
@@ -458,18 +456,14 @@
 .history-page .history-highlight h2,
 .history-page .history-thanks h2 {
     margin: 0 0 17px;
-
     color: var(--history-brown);
-
     font-size: clamp(30px, 4vw, 41px);
     line-height: 1.23;
 }
 
 .history-page .history-intro p {
     margin: 0;
-
     color: var(--history-muted);
-
     font-size: 15px;
     line-height: 1.85;
 }
@@ -493,15 +487,11 @@
 
 .history-page .history-photo img {
     display: block;
-
     width: 100%;
     height: 485px;
-
     object-fit: cover;
     object-position: center;
-
     border-radius: 18px;
-
     box-shadow: 0 16px 40px rgba(48, 28, 22, .13);
 }
 
@@ -510,22 +500,16 @@
     right: 17px;
     bottom: 17px;
     left: 17px;
-
     display: flex;
     align-items: center;
     gap: 11px;
-
     padding: 15px 17px;
-
-    border: 1px solid rgba(255,255,255,.16);
+    border: 1px solid rgba(255, 255, 255, .16);
     border-radius: 12px;
-
     background: rgba(55, 37, 30, .87);
     color: #fff;
-
     font-size: 12px;
     font-weight: 700;
-
     backdrop-filter: blur(8px);
 }
 
@@ -536,18 +520,14 @@
 
 .history-page .history-text h3 {
     margin: 0 0 22px;
-
     color: var(--history-brown);
-
     font-size: 31px;
     line-height: 1.3;
 }
 
 .history-page .history-text p {
     margin: 0 0 17px;
-
     color: #69615b;
-
     font-size: 14px;
     line-height: 1.9;
 }
@@ -564,9 +544,7 @@
 
 .history-page .history-highlight {
     padding: 82px 0;
-
-    background:
-        linear-gradient(90deg, var(--history-blue-light), #f8f5ef);
+    background: linear-gradient(90deg, var(--history-blue-light), #f8f5ef);
 }
 
 .history-page .history-highlight::before {
@@ -575,9 +553,7 @@
     top: 0;
     left: 0;
     right: 0;
-
     height: 8px;
-
     background: repeating-linear-gradient(
         90deg,
         var(--history-blue) 0,
@@ -592,7 +568,6 @@
     grid-template-columns: 95px 1fr;
     align-items: start;
     gap: 34px;
-
     max-width: 940px;
     margin: 0 auto;
 }
@@ -601,17 +576,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
-
     width: 88px;
     height: 88px;
-
     border-radius: 50%;
-
     background: var(--history-red);
     color: #fff;
-
     font-size: 34px;
-
     box-shadow: 0 9px 22px rgba(143, 24, 34, .17);
 }
 
@@ -621,9 +591,7 @@
 
 .history-page .history-highlight p {
     margin: 0 0 15px;
-
     color: #69615b;
-
     font-size: 14px;
     line-height: 1.9;
 }
@@ -646,20 +614,13 @@
 .history-page .history-value-card {
     position: relative;
     overflow: hidden;
-
     padding: 36px 27px;
-
     border: 1px solid #eee5db;
     border-radius: 17px;
-
     background: #fff;
     text-align: center;
-
     box-shadow: 0 7px 24px rgba(54, 35, 26, .045);
-
-    transition:
-        transform .3s ease,
-        box-shadow .3s ease;
+    transition: transform .3s ease, box-shadow .3s ease;
 }
 
 .history-page .history-value-card::before {
@@ -668,9 +629,7 @@
     top: 0;
     left: 0;
     right: 0;
-
     height: 5px;
-
     background: var(--history-blue);
 }
 
@@ -683,787 +642,31 @@
     display: flex;
     align-items: center;
     justify-content: center;
-
     width: 70px;
     height: 70px;
-
     margin: 0 auto 21px;
-
     border-radius: 50%;
-
     background: #f8eeea;
     color: var(--history-red);
-
     font-size: 27px;
 }
 
 .history-page .history-value-card h3 {
     margin: 0 0 12px;
-
     color: var(--history-brown);
-
     font-size: 23px;
 }
 
 .history-page .history-value-card p {
     margin: 0;
-
     color: var(--history-muted);
-
     font-size: 13px;
     line-height: 1.8;
 }
 
 
 /* =========================================================
-   10. AGRADECIMENTO
-========================================================= */
-
-.history-page .history-thanks {
-    position: relative;
-    isolation: isolate;
-
-    overflow: hidden;
-
-    padding: 95px 0;
-
-    background:
-        url("images/historia.jpeg") center / cover no-repeat,
-        var(--history-brown);
-
-    color: #fff;
-    text-align: center;
-}
-
-.history-page .history-thanks-overlay {
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-
-    background: rgba(47, 29, 24, .91);
-}
-
-.history-page .history-thanks-content {
-    position: relative;
-    z-index: 1;
-
-    max-width: 780px;
-    margin: 0 auto;
-}
-
-.history-page .history-thanks-heart {
-    display: block;
-    margin-bottom: 20px;
-
-    color: #e8c39e;
-    font-size: 34px;
-}
-
-.history-page .history-thanks-content > span {
-    display: block;
-    margin-bottom: 13px;
-
-    color: #e8c9a5;
-
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 2.3px;
-    text-transform: uppercase;
-}
-
-.history-page .history-thanks h2 {
-    color: #fff;
-    font-size: clamp(33px, 4vw, 45px);
-}
-
-.history-page .history-thanks p {
-    margin: 0 0 17px;
-
-    color: rgba(255,255,255,.88);
-
-    font-size: 14px;
-    line-height: 1.9;
-}
-
-.history-page .history-thanks .history-thanks-final {
-    color: #f0d3b1;
-    font-weight: 700;
-}
-
-.history-page .history-thanks h3 {
-    margin: 29px 0;
-
-    color: #fff;
-
-    font-size: 21px;
-    line-height: 1.5;
-}
-
-.history-page .history-thanks .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-
-    min-height: 49px;
-    padding: 13px 23px;
-
-    border-radius: 999px;
-
-    background: var(--history-red);
-    color: #fff;
-
-    font-size: 13px;
-    font-weight: 800;
-
-    transition: background .25s ease, transform .25s ease;
-}
-
-.history-page .history-thanks .btn:hover {
-    background: var(--history-red-dark);
-    transform: translateY(-3px);
-}
-
-
-
-/* =========================================================
-   11. RODAPÉ — PADRÃO DA PÁGINA INICIAL
-========================================================= */
-
-.history-page .home-footer {
-    padding: 0;
-    color: rgba(255, 255, 255, 0.82);
-    background: #35251f;
-}
-
-.history-page .home-footer-grid {
-    display: grid;
-    grid-template-columns: 1.3fr 1fr 1.3fr 0.8fr;
-    gap: 35px;
-    padding-top: 60px;
-    padding-bottom: 50px;
-}
-
-.history-page .home-footer h3 {
-    margin: 0 0 18px;
-    color: #fff;
-    font-family: "DM Sans", sans-serif;
-    font-size: 1rem;
-}
-
-.history-page .home-footer p {
-    margin: 0 0 9px;
-    color: rgba(255, 255, 255, 0.82);
-    font-size: 0.88rem;
-    line-height: 1.65;
-}
-
-.history-page .home-footer-logo {
-    display: block;
-    width: 185px;
-    max-width: 100%;
-    max-height: 95px;
-    height: auto;
-    margin-bottom: 17px;
-    border: 0;
-    border-radius: 0;
-    background: transparent;
-    object-fit: contain;
-}
-
-.history-page .home-footer-brand > p {
-    max-width: 260px;
-}
-
-.history-page .home-footer-social {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0;
-    margin-top: 0;
-}
-
-.history-page .home-footer-social a {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
-    width: auto;
-    height: auto;
-    margin-bottom: 10px;
-    border: 0;
-    border-radius: 0;
-    color: rgba(255, 255, 255, 0.82);
-    font-size: 0.88rem;
-    transition: color 0.2s ease;
-}
-
-.history-page .home-footer-links ul {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-}
-
-.history-page .home-footer-links li {
-    margin-bottom: 10px;
-}
-
-.history-page .home-footer-links a,
-.history-page .home-footer-contact a {
-    color: rgba(255, 255, 255, 0.82);
-    font-size: 0.88rem;
-    transition: color 0.2s ease;
-}
-
-.history-page .home-footer-links a:hover,
-.history-page .home-footer-social a:hover,
-.history-page .home-footer-contact a:hover {
-    color: #f1d9c2;
-}
-
-.history-page .home-footer-social i {
-    font-size: 1.1rem;
-}
-
-.history-page .home-footer-contact p {
-    display: flex;
-    align-items: flex-start;
-    gap: 9px;
-}
-
-.history-page .home-footer-contact p i {
-    margin-top: 4px;
-    color: #f1d9c2;
-}
-
-.history-page .history-footer-location {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    margin-top: 10px;
-    padding: 11px 16px;
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    border-radius: 999px;
-    color: #fff !important;
-    font-size: 12px !important;
-    font-weight: 700;
-    transition: background 0.25s ease;
-}
-
-.history-page .history-footer-location:hover {
-    background: var(--history-red);
-}
-
-.history-page .home-footer-bottom {
-    padding: 18px 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.13);
-}
-
-.history-page .home-footer-bottom .container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-}
-
-.history-page .home-footer-bottom p {
-    margin: 0;
-    color: rgba(255, 255, 255, 0.65);
-    font-size: 0.78rem;
-}
-
-/* RESPONSIVIDADE DO RODAPÉ */
-
-@media (max-width: 1100px) {
-    .history-page .home-footer-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-@media (max-width: 760px) {
-    .history-page .home-footer-grid {
-        grid-template-columns: 1fr;
-        gap: 28px;
-        padding-top: 45px;
-        padding-bottom: 35px;
-    }
-
-    .history-page .home-footer-bottom .container {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 5px;
-    }
-}
-
-
-
-/* =========================================================
-   WHATSAPP FLUTUANTE — PADRÃO DEFINITIVO
-========================================================= */
-
-.history-page a.home-whatsapp-float {
-    position: fixed !important;
-    z-index: 9999 !important;
-
-    right: 21px !important;
-    bottom: 21px !important;
-
-    width: 57px !important;
-    height: 57px !important;
-
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-
-    padding: 0 !important;
-    margin: 0 !important;
-
-    background: #25d366 !important;
-    color: #ffffff !important;
-
-    border: none !important;
-    border-radius: 50% !important;
-
-    text-decoration: none !important;
-
-    box-shadow: 0 8px 24px rgba(0, 0, 0, .20) !important;
-
-    transition: transform .25s ease, box-shadow .25s ease !important;
-}
-
-.history-page a.home-whatsapp-float i {
-    display: block !important;
-
-    color: #ffffff !important;
-
-    font-family: "Font Awesome 6 Brands" !important;
-    font-weight: 400 !important;
-
-    font-size: 31px !important;
-    line-height: 1 !important;
-}
-
-.history-page a.home-whatsapp-float:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 28px rgba(0, 0, 0, .25) !important;
-}
-
-@media (max-width: 500px) {
-    .history-page a.home-whatsapp-float {
-        width: 52px !important;
-        height: 52px !important;
-        right: 15px !important;
-        bottom: 15px !important;
-    }
-
-    .history-page a.home-whatsapp-float i {
-        font-size: 28px !important;
-    }
-}
-
-/* =========================================================
-   13. TABLETS
-========================================================= */
-
-@media (max-width: 1100px) {
-
-    .history-page .header {
-        gap: 12px;
-    }
-
-    .history-page .nav-left,
-    .history-page .nav-right {
-        gap: 12px;
-    }
-
-    .history-page .nav-left a,
-    .history-page .nav-right a {
-        font-size: 13px;
-    }
-
-    .history-page .logo {
-        width: 135px;
-        height: 90px;
-    }
-
-    .history-page .history-story {
-        gap: 32px;
-    }
-
-    .history-page .home-footer-grid {
-        gap: 25px;
-    }
-}
-
-
-/* =========================================================
-   14. TABLETS PEQUENOS
-========================================================= */
-
-@media (max-width: 900px) {
-
-    .history-page .header {
-        min-height: 88px;
-        grid-template-columns: 1fr auto;
-    }
-
-    .history-page .logo {
-        grid-column: 1;
-        grid-row: 1;
-        justify-content: flex-start;
-        width: 110px;
-        height: 75px;
-    }
-
-    .history-page .nav-left,
-    .history-page .nav-right {
-        display: none;
-    }
-
-    .history-page .menu {
-        display: block;
-        grid-column: 2;
-        grid-row: 1;
-        justify-self: end;
-    }
-
-    .history-page .history-anniversary-icon {
-        display: none;
-    }
-
-    .history-page .home-footer-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-
-/* =========================================================
-   15. CELULARES
-========================================================= */
-
-@media (max-width: 760px) {
-
-    /* Cabeçalho */
-
-    .history-page .header {
-        min-height: 76px;
-    }
-
-    .history-page .logo {
-        width: 100px;
-        height: 68px;
-    }
-
-    .history-page .menu {
-        font-size: 25px;
-    }
-
-    /* Menu mobile */
-
-    .history-page .site-header nav {
-        display: none;
-
-        position: absolute;
-        top: 100%;
-        left: 0;
-
-        width: 100%;
-
-        flex-direction: column;
-        align-items: stretch;
-
-        gap: 0;
-        padding: 15px 24px 22px;
-
-        background: #fff;
-
-        box-shadow: 0 12px 22px rgba(0,0,0,.09);
-    }
-
-    .history-page .site-header nav.active {
-        display: flex;
-    }
-
-    .history-page .site-header nav a {
-        display: block;
-        padding: 13px 0;
-
-        border-bottom: 1px solid #f0e9e2;
-
-        color: var(--history-text);
-        font-size: 14px;
-    }
-
-    .history-page .site-header nav a:last-child {
-        border-bottom: 0;
-    }
-
-    .history-page .site-header nav a::after {
-        display: none;
-    }
-
-    /* Barra superior */
-
-    .history-page .topbar-content {
-        justify-content: center;
-        min-height: 34px;
-    }
-
-    .history-page .topbar-content .clock {
-        display: none;
-    }
-
-    /* Hero */
-
-    .history-page .history-hero {
-        min-height: 440px;
-        background-position: 58% center;
-    }
-
-    .history-page .history-hero-overlay {
-        background:
-            linear-gradient(
-                180deg,
-                rgba(35, 17, 14, .55),
-                rgba(35, 17, 14, .83)
-            );
-    }
-
-    .history-page .history-hero-content {
-        padding-top: 65px;
-        padding-bottom: 65px;
-    }
-
-    .history-page .history-kicker {
-        font-size: 10px;
-        letter-spacing: 1.8px;
-    }
-
-    .history-page .history-hero h1 {
-        font-size: clamp(39px, 10vw, 50px);
-    }
-
-    .history-page .history-hero p {
-        font-size: 14px;
-        line-height: 1.7;
-    }
-
-    /* Aniversário */
-
-    .history-page .history-anniversary {
-        padding: 26px 0;
-    }
-
-    .history-page .history-anniversary-content {
-        justify-content: flex-start;
-        gap: 18px;
-    }
-
-    .history-page .history-anniversary-number {
-        flex-basis: 88px;
-        width: 88px;
-        height: 88px;
-    }
-
-    .history-page .history-anniversary-number span {
-        font-size: 36px;
-    }
-
-    .history-page .history-anniversary-number small {
-        font-size: 9px;
-    }
-
-    .history-page .history-anniversary-text h2 {
-        font-size: 21px;
-    }
-
-    .history-page .history-anniversary-text p {
-        font-size: 12px;
-    }
-
-    /* Seções */
-
-    .history-page .history-section,
-    .history-page .history-moments {
-        padding: 62px 0;
-    }
-
-    .history-page .history-intro {
-        margin-bottom: 35px;
-    }
-
-    .history-page .history-intro h2,
-    .history-page .history-highlight h2 {
-        font-size: 29px;
-    }
-
-    .history-page .history-intro p {
-        font-size: 14px;
-    }
-
-    /* História */
-
-    .history-page .history-story {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .history-page .history-photo img {
-        height: 340px;
-    }
-
-    .history-page .history-text h3 {
-        font-size: 27px;
-    }
-
-    .history-page .history-text p {
-        font-size: 14px;
-    }
-
-    /* Destaque */
-
-    .history-page .history-highlight {
-        padding: 60px 0;
-    }
-
-    .history-page .history-highlight-content {
-        grid-template-columns: 1fr;
-        gap: 22px;
-    }
-
-    .history-page .history-highlight-icon {
-        width: 70px;
-        height: 70px;
-        font-size: 27px;
-    }
-
-    /* Valores */
-
-    .history-page .history-values {
-        grid-template-columns: 1fr;
-        gap: 17px;
-    }
-
-    .history-page .history-value-card {
-        padding: 30px 23px;
-    }
-
-    /* Agradecimento */
-
-    .history-page .history-thanks {
-        padding: 68px 0;
-    }
-
-    .history-page .history-thanks p {
-        font-size: 13px;
-    }
-
-    .history-page .history-thanks h3 {
-        font-size: 18px;
-    }
-
-    /* Rodapé */
-
-    .history-page .home-footer {
-        padding-top: 48px;
-    }
-
-    .history-page .home-footer-grid {
-        grid-template-columns: 1fr;
-        gap: 28px;
-        padding-bottom: 32px;
-    }
-
-    .history-page .home-footer-bottom {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 5px;
-    }
-
-}
-
-
-/* =========================================================
-   16. CELULARES PEQUENOS
-========================================================= */
-
-@media (max-width: 500px) {
-
-    .history-page .history-hero {
-        min-height: 410px;
-    }
-
-    .history-page .history-hero-content {
-        padding-top: 52px;
-        padding-bottom: 52px;
-    }
-
-    .history-page .history-hero h1 {
-        font-size: 39px;
-    }
-
-    .history-page .history-anniversary-content {
-        gap: 13px;
-    }
-
-    .history-page .history-anniversary-number {
-        flex-basis: 75px;
-        width: 75px;
-        height: 75px;
-    }
-
-    .history-page .history-anniversary-number span {
-        font-size: 30px;
-    }
-
-    .history-page .history-anniversary-text h2 {
-        font-size: 18px;
-    }
-
-    .history-page .history-anniversary-text > span {
-        font-size: 9px;
-    }
-
-    .history-page .history-photo img {
-        height: 280px;
-    }
-
-    .history-page .history-photo-caption {
-        right: 10px;
-        bottom: 10px;
-        left: 10px;
-        padding: 12px;
-        font-size: 10px;
-    }
-
-    .history-page .history-thanks h2 {
-        font-size: 32px;
-    }
-
-    
-
-}
-
-
-/* =========================================================
-   17. ACESSIBILIDADE
-========================================================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-    .history-page *,
-    .history-page *::before,
-    .history-page *::after {
-        scroll-behavior: auto !important;
-        transition-duration: .01ms !important;
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-    }
-
-}
-
-
-/* =========================================================
-   18. SEÇÃO — O CUIDADO EM CADA ETAPA
+   10. CUIDADO EM CADA ETAPA
 ========================================================= */
 
 .history-page .history-work {
@@ -1538,369 +741,99 @@
 
 
 /* =========================================================
-   19. INSTAGRAM FLUTUANTE
+   11. AGRADECIMENTO
 ========================================================= */
 
-.history-page .history-instagram-float {
-    position: fixed;
-    z-index: 999;
-    left: 21px;
-    bottom: 21px;
-    width: 57px;
-    height: 57px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 50%;
-    background: #c13584;
-    color: #fff;
-    font-size: 28px;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, .20);
-    transition: transform .25s ease, box-shadow .25s ease;
-}
-
-.history-page .history-instagram-float:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 28px rgba(0, 0, 0, .25);
-}
-
-
-/* =========================================================
-   20. RESPONSIVIDADE DOS NOVOS ELEMENTOS
-========================================================= */
-
-@media (max-width: 760px) {
-
-    .history-page .history-work {
-        padding: 62px 0;
-    }
-
-    .history-page .history-work-grid {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .history-page .history-work-image {
-        height: 270px;
-    }
-
-    .history-page .history-work-caption {
-        padding: 22px;
-    }
-
-    .history-page .history-work-caption h3 {
-        font-size: 22px;
-    }
-
-    .history-page .history-instagram-float {
-        left: 15px;
-        bottom: 15px;
-        width: 52px;
-        height: 52px;
-        font-size: 26px;
-    }
-}
-
-
-/* =========================================================
-   ÍCONES FLUTUANTES — INSTAGRAM E WHATSAPP
-   Mesmo padrão da página inicial
-========================================================= */
-
-/* WHATSAPP — CANTO INFERIOR DIREITO */
-
-.history-page a.home-whatsapp-float {
-    position: fixed;
-    z-index: 9999;
-    right: 22px;
-    bottom: 22px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    width: 58px;
-    height: 58px;
-
-    box-sizing: border-box;
-    padding: 0;
-
-    border: 3px solid rgba(255, 255, 255, 0.9);
-    border-radius: 50%;
-
-    color: #ffffff;
-    background: #20a45a;
-
-    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.22);
-
-    font-size: 28px;
-    line-height: 1;
-    text-decoration: none;
-
-    transition: transform 0.2s ease, background-color 0.2s ease;
-}
-
-.history-page a.home-whatsapp-float i {
-    display: block;
-    color: #ffffff;
-    font-size: 28px;
-    line-height: 1;
-}
-
-.history-page a.home-whatsapp-float:hover {
-    transform: translateY(-4px);
-    background: #168348;
-}
-
-/* INSTAGRAM — CANTO INFERIOR ESQUERDO */
-
-.history-page a.home-instagram-float {
-    position: fixed;
-    z-index: 9999;
-    left: 22px;
-    bottom: 22px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    width: 58px;
-    height: 58px;
-
-    box-sizing: border-box;
-    padding: 0;
-
-    border: 3px solid rgba(255, 255, 255, 0.9);
-    border-radius: 50%;
-
-    color: #ffffff;
-
-    background: linear-gradient(
-        45deg,
-        #feda75,
-        #fa7e1e,
-        #d62976,
-        #962fbf,
-        #4f5bd5
-    );
-
-    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.22);
-
-    font-size: 28px;
-    line-height: 1;
-    text-decoration: none;
-
-    transition: transform 0.2s ease;
-}
-
-.history-page a.home-instagram-float:hover {
-    transform: translateY(-4px);
-}
-
-/* CELULARES */
-
-@media (max-width: 480px) {
-
-    .history-page a.home-whatsapp-float {
-        right: 15px;
-        bottom: 15px;
-        width: 54px;
-        height: 54px;
-    }
-
-    .history-page a.home-whatsapp-float i {
-        font-size: 26px;
-    }
-
-    .history-page a.home-instagram-float {
-        left: 15px;
-        bottom: 15px;
-        width: 54px;
-        height: 54px;
-    }
-}
-
-
-
-/* =========================================================
-   21. PADRONIZAÇÃO FINAL — CABEÇALHO INTEGRADO À CAPA
-   Estrutura visual baseada na página inicial atual.
-========================================================= */
-
-.history-page .container {
-    width: min(1160px, calc(100% - 40px));
-    margin-inline: auto;
-}
-
-.history-page .history-hero {
-    min-height: 690px;
-    padding-top: 0;
-    background-position: center;
-}
-
-.history-page .history-hero .site-header {
-    position: absolute;
-    z-index: 100;
-    top: 0;
-    left: 0;
-    width: 100%;
-    background: transparent;
-    border: 0;
-    box-shadow: none;
-}
-
-.history-page .history-hero .site-header .header {
+.history-page .history-thanks {
     position: relative;
-    min-height: 115px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 25px;
-}
-
-.history-page .history-hero .site-header .logo {
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    flex: 0 0 auto;
-    width: 185px;
-    height: auto;
-    padding: 0;
-    margin: 0;
-    border: 0;
-    border-radius: 0;
-    background: transparent;
-    box-shadow: none;
-    overflow: visible;
-}
-
-.history-page .history-hero .site-header .logo img {
-    display: block;
-    width: 100%;
-    max-height: 90px;
-    height: auto;
-    padding: 0;
-    margin: 0;
-    border: 0;
-    border-radius: 0;
-    background: transparent;
-    box-shadow: none;
-    object-fit: contain;
-    filter: none;
-}
-
-.history-page .history-hero .site-header .logo:hover {
-    transform: none;
-    box-shadow: none;
-}
-
-.history-page .history-hero .header-navigation {
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: clamp(12px, 1.6vw, 25px);
-    margin-left: auto;
-}
-
-.history-page .history-hero .site-header nav {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: clamp(12px, 1.6vw, 25px);
-    width: auto;
-    flex-direction: row;
-}
-
-.history-page .history-hero .site-header nav a {
-    position: relative;
-    display: inline-block;
-    width: auto;
-    padding: 10px 0;
-    border: 0;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 95px 0;
+    background:
+        url("images/historia.jpeg") center / cover no-repeat,
+        var(--history-brown);
     color: #fff;
-    font-size: 0.95rem;
-    font-weight: 600;
-    line-height: normal;
-    white-space: nowrap;
-    text-shadow: 0 1px 5px rgba(0, 0, 0, .5);
-    transition: color .2s ease;
+    text-align: center;
 }
 
-.history-page .history-hero .site-header nav a:hover,
-.history-page .history-hero .site-header nav a[aria-current="page"] {
-    color: #f1d9c2;
-}
-
-.history-page .history-hero .site-header nav a::after {
-    content: "";
+.history-page .history-thanks-overlay {
     position: absolute;
-    right: 0;
-    bottom: 3px;
-    left: 0;
-    height: 2px;
-    background: #fff;
-    transform: scaleX(0);
-    transform-origin: left;
-    transition: transform .2s ease;
+    inset: 0;
+    z-index: -1;
+    background: rgba(47, 29, 24, .91);
 }
 
-.history-page .history-hero .site-header nav a:hover::after,
-.history-page .history-hero .site-header nav a[aria-current="page"]::after {
-    display: block;
-    transform: scaleX(1);
-}
-
-.history-page .history-hero .site-header .menu {
-    display: none;
-    align-items: center;
-    justify-content: center;
-    width: 44px;
-    height: 44px;
-    padding: 0;
-    border: 1px solid rgba(255, 255, 255, .6);
-    border-radius: 6px;
-    color: #fff;
-    background: rgba(0, 0, 0, .25);
-    font-size: 1.2rem;
-    cursor: pointer;
-}
-
-.history-page .history-hero-content {
+.history-page .history-thanks-content {
     position: relative;
     z-index: 1;
-    padding-top: 155px;
-    padding-bottom: 75px;
+    max-width: 780px;
+    margin: 0 auto;
 }
 
-.history-page .history-hero-overlay {
-    z-index: 0;
-    background:
-        linear-gradient(
-            90deg,
-            rgba(29, 19, 15, .84) 0%,
-            rgba(29, 19, 15, .66) 45%,
-            rgba(29, 19, 15, .20) 100%
-        );
+.history-page .history-thanks-heart {
+    display: block;
+    margin-bottom: 20px;
+    color: #e8c39e;
+    font-size: 34px;
 }
 
-.history-page .history-hours {
+.history-page .history-thanks-content > span {
+    display: block;
+    margin-bottom: 13px;
+    color: #e8c9a5;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2.3px;
+    text-transform: uppercase;
+}
+
+.history-page .history-thanks h2 {
+    color: #fff;
+    font-size: clamp(33px, 4vw, 45px);
+}
+
+.history-page .history-thanks p {
+    margin: 0 0 17px;
+    color: rgba(255, 255, 255, .88);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.history-page .history-thanks .history-thanks-final {
+    color: #f0d3b1;
+    font-weight: 700;
+}
+
+.history-page .history-thanks h3 {
+    margin: 29px 0;
+    color: #fff;
+    font-size: 21px;
+    line-height: 1.5;
+}
+
+.history-page .history-thanks .btn {
     display: inline-flex;
     align-items: center;
-    gap: 9px;
-    margin: -12px 0 28px;
-    color: rgba(255, 255, 255, .95);
-    font-size: .95rem;
-    font-weight: 600;
+    justify-content: center;
+    gap: 10px;
+    min-height: 49px;
+    padding: 13px 23px;
+    border-radius: 999px;
+    background: var(--history-red);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 800;
+    transition: background .25s ease, transform .25s ease;
 }
 
-.history-page .history-hours i {
-    color: #f1d9c2;
-    font-size: 1rem;
+.history-page .history-thanks .btn:hover {
+    background: var(--history-red-dark);
+    transform: translateY(-3px);
 }
 
 
 /* =========================================================
-   22. RODAPÉ — MESMAS COLUNAS, CORES E ESPAÇAMENTOS DA HOME
+   12. RODAPÉ
 ========================================================= */
 
 .history-page .home-footer {
@@ -1931,6 +864,7 @@
     line-height: 1.65;
 }
 
+.history-page .home-footer-logo,
 .history-page .home-footer-brand img {
     display: block;
     width: 185px;
@@ -1938,7 +872,14 @@
     max-height: 95px;
     height: auto;
     margin-bottom: 17px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
     object-fit: contain;
+}
+
+.history-page .home-footer-brand > p {
+    max-width: 260px;
 }
 
 .history-page .home-footer-links,
@@ -1946,6 +887,16 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+}
+
+.history-page .home-footer-links ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.history-page .home-footer-links li {
+    margin-bottom: 10px;
 }
 
 .history-page .home-footer-links a,
@@ -1971,6 +922,35 @@
     font-size: 1.1rem;
 }
 
+.history-page .home-footer-contact p {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+}
+
+.history-page .home-footer-contact p i {
+    margin-top: 4px;
+    color: #f1d9c2;
+}
+
+.history-page .history-footer-location {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 11px 16px;
+    border: 1px solid rgba(255, 255, 255, .3);
+    border-radius: 999px;
+    color: #fff !important;
+    font-size: 12px !important;
+    font-weight: 700;
+    transition: background .25s ease;
+}
+
+.history-page .history-footer-location:hover {
+    background: var(--history-red);
+}
+
 .history-page .home-footer-bottom {
     padding: 18px 0;
     border-top: 1px solid rgba(255, 255, 255, .13);
@@ -1991,35 +971,36 @@
 
 
 /* =========================================================
-   23. ÍCONES FLUTUANTES — MESMO PADRÃO DA PÁGINA INICIAL
+   13. ÍCONES FLUTUANTES
 ========================================================= */
 
 .history-page a.home-whatsapp-float {
-    position: fixed;
-    z-index: 9999;
-    right: 22px;
-    bottom: 22px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 58px;
-    height: 58px;
+    position: fixed !important;
+    z-index: 9999 !important;
+    right: 22px !important;
+    bottom: 22px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 58px !important;
+    height: 58px !important;
     box-sizing: border-box;
-    padding: 0;
-    border: 3px solid rgba(255, 255, 255, .9);
-    border-radius: 50%;
-    color: #fff;
-    background: #20a45a;
-    box-shadow: 0 5px 18px rgba(0, 0, 0, .22);
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 3px solid rgba(255, 255, 255, .9) !important;
+    border-radius: 50% !important;
+    color: #fff !important;
+    background: #20a45a !important;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .22) !important;
     font-size: 1.8rem;
     line-height: 1;
-    text-decoration: none;
+    text-decoration: none !important;
     transition: transform .2s ease, background-color .2s ease;
 }
 
 .history-page a.home-whatsapp-float i {
     display: block;
-    color: #fff;
+    color: #fff !important;
     font-family: "Font Awesome 6 Brands";
     font-weight: 400;
     font-size: 1.8rem;
@@ -2028,29 +1009,37 @@
 
 .history-page a.home-whatsapp-float:hover {
     transform: translateY(-4px);
-    background: #168348;
+    background: #168348 !important;
 }
 
 .history-page a.home-instagram-float {
-    position: fixed;
-    z-index: 9999;
-    left: 22px;
-    bottom: 22px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 58px;
-    height: 58px;
+    position: fixed !important;
+    z-index: 9999 !important;
+    left: 22px !important;
+    bottom: 22px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 58px !important;
+    height: 58px !important;
     box-sizing: border-box;
-    padding: 0;
-    border: 3px solid rgba(255, 255, 255, .9);
-    border-radius: 50%;
-    color: #fff;
-    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
-    box-shadow: 0 5px 18px rgba(0, 0, 0, .22);
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 3px solid rgba(255, 255, 255, .9) !important;
+    border-radius: 50% !important;
+    color: #fff !important;
+    background: linear-gradient(
+        45deg,
+        #feda75,
+        #fa7e1e,
+        #d62976,
+        #962fbf,
+        #4f5bd5
+    ) !important;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .22) !important;
     font-size: 1.8rem;
     line-height: 1;
-    text-decoration: none;
+    text-decoration: none !important;
     transition: transform .2s ease;
 }
 
@@ -2060,7 +1049,7 @@
 
 
 /* =========================================================
-   24. RESPONSIVIDADE — CABEÇALHO, HORÁRIO E RODAPÉ
+   14. TABLETS E TELAS MÉDIAS
 ========================================================= */
 
 @media (max-width: 1100px) {
@@ -2072,10 +1061,7 @@
         width: 150px;
     }
 
-    .history-page .history-hero .header-navigation {
-        gap: 13px;
-    }
-
+    .history-page .history-hero .header-navigation,
     .history-page .history-hero .site-header nav {
         gap: 13px;
     }
@@ -2084,23 +1070,45 @@
         font-size: .82rem;
     }
 
+    .history-page .history-story {
+        gap: 32px;
+    }
+
     .history-page .home-footer-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 25px;
     }
 }
 
+
+/* =========================================================
+   15. MENU MOBILE — REGRA ÚNICA E DEFINITIVA
+========================================================= */
+
 @media (max-width: 850px) {
+
+    .history-page .history-hero {
+        min-height: 650px;
+    }
+
+    .history-page .history-hero .site-header {
+        z-index: 1000;
+    }
+
     .history-page .history-hero .site-header .header {
         position: relative;
         min-height: 92px;
-        flex-wrap: wrap;
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: center;
         justify-content: space-between;
-        gap: 0;
+        gap: 12px;
         padding-top: 12px;
         padding-bottom: 12px;
     }
 
     .history-page .history-hero .site-header .logo {
+        flex: 0 0 auto;
         width: 155px;
     }
 
@@ -2109,68 +1117,169 @@
     }
 
     .history-page .history-hero .site-header .menu {
-        display: inline-flex;
+        display: inline-flex !important;
+        flex: 0 0 44px;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
         margin-left: auto;
     }
 
+    /* Painel fechado por padrão */
+
     .history-page .history-hero .header-navigation {
-        position: absolute;
-        top: calc(100% - 2px);
-        right: 0;
-        display: none;
-        width: min(100%, 380px);
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        margin: 0;
-        padding: 12px 20px;
-        border: 1px solid rgba(255, 255, 255, .12);
+        position: absolute !important;
+        top: calc(100% - 2px) !important;
+        right: 0 !important;
+        bottom: auto !important;
+        left: auto !important;
+        z-index: 1100 !important;
+
+        display: none !important;
+
+        width: min(100%, 380px) !important;
+        max-width: 380px !important;
+        max-height: calc(100vh - 120px);
+        overflow-y: auto;
+
+        flex: none !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        justify-content: flex-start !important;
+        gap: 0 !important;
+
+        margin: 0 !important;
+        padding: 12px 20px !important;
+
+        border: 1px solid rgba(255, 255, 255, .16);
         border-radius: 8px;
-        background: rgba(37, 25, 21, .97);
+        background: rgba(37, 25, 21, .98) !important;
         box-shadow: 0 12px 30px rgba(0, 0, 0, .25);
+
+        transform: none !important;
+        visibility: visible;
+        opacity: 1;
+
         backdrop-filter: blur(10px);
         -webkit-backdrop-filter: blur(10px);
     }
 
+    /* Painel aberto pelo JavaScript */
+
     .history-page .history-hero .site-header.menu-open .header-navigation {
-        display: flex;
+        display: flex !important;
     }
 
+    /* Corrige posicionamento herdado de regras globais de nav */
+
+    .history-page .history-hero .header-navigation nav,
     .history-page .history-hero .site-header nav {
-        display: flex;
-        width: 100%;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
+        position: static !important;
+        inset: auto !important;
+        top: auto !important;
+        right: auto !important;
+        bottom: auto !important;
+        left: auto !important;
+
+        display: flex !important;
+
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+        min-height: 0 !important;
+        height: auto !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        flex: none !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        justify-content: flex-start !important;
+        gap: 0 !important;
+
+        float: none !important;
+        transform: none !important;
+
+        background: transparent !important;
+        border: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
     }
 
-    .history-page .history-hero .site-header nav + nav {
-        margin-top: 5px;
-        padding-top: 5px;
-        border-top: 1px solid rgba(255, 255, 255, .16);
-    }
+    /* Links do menu */
 
+    .history-page .history-hero .header-navigation nav a,
     .history-page .history-hero .site-header nav a {
-        display: block;
-        width: 100%;
-        padding: 13px 5px;
-        border-bottom: 1px solid rgba(255, 255, 255, .10);
-        color: #fff;
-        font-size: .93rem;
-        text-shadow: none;
+        position: relative !important;
+        display: flex !important;
+        align-items: center !important;
+
+        width: 100% !important;
+        min-height: 46px;
+        padding: 12px 5px !important;
+        margin: 0 !important;
+
+        border: 0 !important;
+        border-bottom: 1px solid rgba(255, 255, 255, .12) !important;
+
+        color: #fff !important;
+        background: transparent !important;
+
+        font-size: .93rem !important;
+        font-weight: 600;
+        line-height: 1.4;
+        text-align: left;
+        text-decoration: none;
+        text-shadow: none !important;
+        white-space: normal;
+
+        opacity: 1 !important;
+        visibility: visible !important;
     }
 
+    .history-page .history-hero .header-navigation nav a:last-child,
+    .history-page .history-hero .site-header nav a:last-child {
+        border-bottom: 0 !important;
+    }
+
+    .history-page .history-hero .header-navigation nav a::after,
     .history-page .history-hero .site-header nav a::after {
-        display: none;
+        display: none !important;
+        content: none !important;
     }
 
-    .history-page .history-hero {
-        min-height: 650px;
+    .history-page .history-hero .header-navigation nav + nav {
+        margin-top: 5px !important;
+        padding-top: 5px !important;
+        border-top: 1px solid rgba(255, 255, 255, .16) !important;
     }
 
     .history-page .history-hero-content {
         padding-top: 155px;
         padding-bottom: 65px;
+    }
+
+    .history-page .history-anniversary-icon {
+        display: none;
+    }
+
+    .history-page .history-section,
+    .history-page .history-moments {
+        padding: 65px 0;
+    }
+
+    .history-page .history-story {
+        gap: 32px;
+    }
+
+    .history-page .history-values {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .history-page .history-work {
+        padding: 65px 0;
     }
 
     .history-page .home-footer-grid {
@@ -2187,9 +1296,24 @@
     }
 }
 
-@media (max-width: 480px) {
+
+/* =========================================================
+   16. CELULARES
+========================================================= */
+
+@media (max-width: 760px) {
+
     .history-page .container {
         width: min(100% - 30px, 1160px);
+    }
+
+    .history-page .topbar-content {
+        justify-content: center;
+        min-height: 34px;
+    }
+
+    .history-page .topbar-content .clock {
+        display: none;
     }
 
     .history-page .history-hero {
@@ -2197,15 +1321,236 @@
         background-position: 58% center;
     }
 
+    .history-page .history-hero-overlay {
+        background: linear-gradient(
+            180deg,
+            rgba(35, 17, 14, .55),
+            rgba(35, 17, 14, .83)
+        );
+    }
+
     .history-page .history-hero-content {
         padding-top: 145px;
         padding-bottom: 55px;
+    }
+
+    .history-page .history-kicker {
+        font-size: 10px;
+        letter-spacing: 1.8px;
+    }
+
+    .history-page .history-hero h1 {
+        font-size: clamp(39px, 10vw, 50px);
+    }
+
+    .history-page .history-hero p {
+        font-size: 14px;
+        line-height: 1.7;
     }
 
     .history-page .history-hours {
         margin-top: -10px;
         margin-bottom: 24px;
         font-size: .88rem;
+    }
+
+    .history-page .history-anniversary {
+        padding: 26px 0;
+    }
+
+    .history-page .history-anniversary-content {
+        justify-content: flex-start;
+        gap: 18px;
+    }
+
+    .history-page .history-anniversary-number {
+        flex-basis: 88px;
+        width: 88px;
+        height: 88px;
+    }
+
+    .history-page .history-anniversary-number span {
+        font-size: 36px;
+    }
+
+    .history-page .history-anniversary-number small {
+        font-size: 9px;
+    }
+
+    .history-page .history-anniversary-text h2 {
+        font-size: 21px;
+    }
+
+    .history-page .history-anniversary-text p {
+        font-size: 12px;
+    }
+
+    .history-page .history-section,
+    .history-page .history-moments {
+        padding: 62px 0;
+    }
+
+    .history-page .history-intro {
+        margin-bottom: 35px;
+    }
+
+    .history-page .history-intro h2,
+    .history-page .history-highlight h2 {
+        font-size: 29px;
+    }
+
+    .history-page .history-intro p {
+        font-size: 14px;
+    }
+
+    .history-page .history-story {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .history-page .history-photo img {
+        height: 340px;
+    }
+
+    .history-page .history-text h3 {
+        font-size: 27px;
+    }
+
+    .history-page .history-text p {
+        font-size: 14px;
+    }
+
+    .history-page .history-highlight {
+        padding: 60px 0;
+    }
+
+    .history-page .history-highlight-content {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .history-page .history-highlight-icon {
+        width: 70px;
+        height: 70px;
+        font-size: 27px;
+    }
+
+    .history-page .history-values {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .history-page .history-value-card {
+        padding: 30px 23px;
+    }
+
+    .history-page .history-work {
+        padding: 62px 0;
+    }
+
+    .history-page .history-work-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .history-page .history-work-image {
+        height: 270px;
+    }
+
+    .history-page .history-work-caption {
+        padding: 22px;
+    }
+
+    .history-page .history-work-caption h3 {
+        font-size: 22px;
+    }
+
+    .history-page .history-thanks {
+        padding: 68px 0;
+    }
+
+    .history-page .history-thanks p {
+        font-size: 13px;
+    }
+
+    .history-page .history-thanks h3 {
+        font-size: 18px;
+    }
+
+    .history-page .home-footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-bottom: 32px;
+    }
+
+    .history-page .home-footer-bottom .container {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .history-page .history-instagram-float {
+        left: 15px;
+        bottom: 15px;
+    }
+}
+
+
+/* =========================================================
+   17. CELULARES PEQUENOS
+========================================================= */
+
+@media (max-width: 500px) {
+
+    .history-page .history-hero {
+        min-height: 620px;
+    }
+
+    .history-page .history-hero-content {
+        padding-top: 140px;
+        padding-bottom: 52px;
+    }
+
+    .history-page .history-hero h1 {
+        font-size: 39px;
+    }
+
+    .history-page .history-anniversary-content {
+        gap: 13px;
+    }
+
+    .history-page .history-anniversary-number {
+        flex-basis: 75px;
+        width: 75px;
+        height: 75px;
+    }
+
+    .history-page .history-anniversary-number span {
+        font-size: 30px;
+    }
+
+    .history-page .history-anniversary-text h2 {
+        font-size: 18px;
+    }
+
+    .history-page .history-anniversary-text > span {
+        font-size: 9px;
+    }
+
+    .history-page .history-photo img {
+        height: 280px;
+    }
+
+    .history-page .history-photo-caption {
+        right: 10px;
+        bottom: 10px;
+        left: 10px;
+        padding: 12px;
+        font-size: 10px;
+    }
+
+    .history-page .history-thanks h2 {
+        font-size: 32px;
     }
 
     .history-page .history-hero .site-header .header {
@@ -2221,32 +1566,38 @@
         height: 43px;
     }
 
-    .history-page .home-whatsapp-float {
-        right: 15px;
-        bottom: 15px;
-        width: 54px;
-        height: 54px;
+    .history-page a.home-whatsapp-float {
+        right: 15px !important;
+        bottom: 15px !important;
+        width: 54px !important;
+        height: 54px !important;
     }
 
-    .history-page .home-whatsapp-float i {
+    .history-page a.home-whatsapp-float i {
         font-size: 1.65rem;
     }
 
-    .history-page .home-instagram-float {
-        left: 15px;
-        bottom: 15px;
-        width: 54px;
-        height: 54px;
+    .history-page a.home-instagram-float {
+        left: 15px !important;
+        bottom: 15px !important;
+        width: 54px !important;
+        height: 54px !important;
     }
 }
 
 
+/* =========================================================
+   18. ACESSIBILIDADE
+========================================================= */
+
 @media (prefers-reduced-motion: reduce) {
-    .history-page .history-hero .site-header *,
-    .history-page .home-footer *,
-    .history-page a.home-whatsapp-float,
-    .history-page a.home-instagram-float {
+
+    .history-page *,
+    .history-page *::before,
+    .history-page *::after {
+        scroll-behavior: auto !important;
         transition-duration: .01ms !important;
         animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
     }
 }

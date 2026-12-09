@@ -214,7 +214,7 @@
     transform: scaleX(1);
 }
 
-/* Botão hambúrguer: somente telas menores */
+/* Botão hambúrguer */
 
 .products-page .site-header .menu {
     display: none;
@@ -932,7 +932,6 @@
         max-width: 420px;
         max-height: calc(100vh - 115px);
 
-        /* Impede o painel de encolher como item flex */
         flex: none;
         height: auto;
         min-height: 0;
@@ -967,21 +966,42 @@
         min-height: 0;
     }
 
-    /* Navegação dentro do painel */
+    /* =====================================================
+       CORREÇÃO PRINCIPAL:
+       O NAV INTERNO PRECISA PERMANECER NO FLUXO DO PAINEL.
+       Isso anula o position:absolute do style.css global.
+    ===================================================== */
 
     .products-page .site-header .header-navigation nav {
         display: flex !important;
+
         flex-direction: column;
         align-items: stretch;
         justify-content: flex-start;
 
+        position: static;
+
+        top: auto;
+        right: auto;
+        bottom: auto;
+        left: auto;
+
         width: 100%;
+        height: auto;
+        min-height: 0;
+
+        flex: none;
         gap: 0;
 
         margin: 0;
         padding: 0;
 
+        background: transparent;
+
         border: 0;
+        box-shadow: none;
+
+        overflow: visible;
     }
 
     /* Links */
@@ -989,6 +1009,8 @@
     .products-page .site-header .header-navigation nav a {
         display: flex;
         align-items: center;
+
+        position: relative;
 
         width: 100%;
         min-height: 46px;
@@ -1105,7 +1127,7 @@
 
     .products-page .products-hero-content {
         padding-top: 140px;
-        padding-bottom: 55px;
+        padding-bottom: 95px;
     }
 
     .products-page .products-hero .home-section-tag {

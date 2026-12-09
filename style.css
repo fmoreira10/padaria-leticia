@@ -1,10 +1,15 @@
-# style.css — PADARIA LETÍCIA
 
-```css
 /* =========================================================
    PADARIA LETÍCIA
    CSS PRINCIPAL
    Identidade visual: vermelho, creme e branco
+
+   MENU:
+   - Cabeçalho desktop preservado
+   - Menu mobile controlado pelo script.js
+   - Painel externo: .header-navigation
+   - Lista interna: .header-navigation nav
+   - Não aplicar posicionamento absoluto ao nav interno
 ========================================================= */
 
 
@@ -218,12 +223,16 @@ header {
 
 
 /* =========================================================
-   5. MENU MOBILE
+   5. NAVEGAÇÃO
 ========================================================= */
 
-nav {
-    display: none;
-}
+/*
+   Não aplicar regras genéricas de posicionamento
+   ao elemento nav.
+
+   Cada página utiliza sua própria estrutura de navegação.
+   O painel mobile é controlado por .header-navigation.
+*/
 
 
 /* =========================================================
@@ -290,7 +299,6 @@ nav {
 
 /* =========================================================
    7. HERO PRINCIPAL — PÁGINA INICIAL
-   Fotografia em toda a área com texto sobreposto.
 ========================================================= */
 
 .hero {
@@ -309,8 +317,6 @@ nav {
 
     background: #3a1718;
 }
-
-/* Fotografia de fundo */
 
 .hero-image {
     position: absolute;
@@ -344,8 +350,6 @@ nav {
 .hero-image:hover img {
     transform: scale(1.035);
 }
-
-/* Sobreposição para leitura do texto */
 
 .hero::before {
     content: "";
@@ -624,7 +628,6 @@ nav {
 
 .card {
     min-width: 0;
-
     overflow: hidden;
 
     border: 1px solid rgba(100, 35, 39, .07);
@@ -649,7 +652,6 @@ nav {
     aspect-ratio: 4 / 3;
 
     overflow: hidden;
-
     background: #f2e8e2;
 }
 
@@ -723,7 +725,6 @@ nav {
     align-items: center;
 
     overflow: hidden;
-
     border-radius: 24px;
 
     background:
@@ -835,11 +836,9 @@ nav {
     min-height: 0;
 
     overflow: hidden;
-
     border-radius: 16px;
 
     background: #f2e8e2;
-
     box-shadow: 0 7px 20px rgba(47, 18, 21, .08);
 }
 
@@ -880,9 +879,7 @@ nav {
 
 .info {
     padding: 35px;
-
     background: #fff8f4;
-
     border: 1px solid #f0e1dc;
     border-radius: 20px;
 }
@@ -910,11 +907,8 @@ nav {
 .map {
     width: 100%;
     min-height: 400px;
-
     overflow: hidden;
-
     border-radius: 18px;
-
     box-shadow: 0 12px 32px rgba(47, 18, 21, .1);
 }
 
@@ -954,12 +948,9 @@ nav {
 
 .contact-form-box {
     padding: 35px;
-
     background: #fff;
-
     border: 1px solid #f0e1dc;
     border-radius: 20px;
-
     box-shadow: var(--shadow);
 }
 
@@ -982,10 +973,8 @@ nav {
 .field select {
     width: 100%;
     padding: 13px 15px;
-
     border: 1px solid #e8dcd7;
     border-radius: 10px;
-
     background: #fff;
     color: var(--text);
 }
@@ -1038,22 +1027,15 @@ nav {
 
 .footer-logo {
     display: block;
-
     width: 112px;
     height: 112px;
-
     padding: 5px;
-
     object-fit: cover;
     object-position: center;
-
     border-radius: 50%;
-
     background: #fff;
     border: 1px solid rgba(255, 255, 255, .35);
-
     box-shadow: 0 5px 18px rgba(0, 0, 0, .22);
-
     margin-bottom: 17px;
 }
 
@@ -1065,7 +1047,6 @@ nav {
 .whatsapp {
     position: fixed;
     z-index: 999;
-
     right: 20px;
     bottom: 20px;
 
@@ -1077,7 +1058,6 @@ nav {
     justify-content: center;
 
     border-radius: 50%;
-
     box-shadow: 0 8px 24px rgba(0,0,0,.2);
 
     transition: transform .25s ease, box-shadow .25s ease;
@@ -1095,10 +1075,8 @@ nav {
 
 .page-hero {
     min-height: 350px;
-
     display: flex;
     align-items: center;
-
     padding: 60px 20px;
 
     background:
@@ -1131,16 +1109,11 @@ nav {
     --history-gold: #c49a58;
 }
 
-/* Destaque principal */
-
 .history-page .history-hero {
     position: relative;
-
     min-height: 390px;
-
     display: flex;
     align-items: center;
-
     overflow: hidden;
 
     background:
@@ -1151,7 +1124,6 @@ nav {
 .history-page .history-hero-overlay {
     position: absolute;
     inset: 0;
-
     background: linear-gradient(
         0deg,
         rgba(30, 19, 16, .30),
@@ -1162,20 +1134,15 @@ nav {
 .history-page .history-hero-content {
     position: relative;
     z-index: 1;
-
     padding-top: 75px;
     padding-bottom: 75px;
-
     color: #fff;
 }
 
 .history-page .history-kicker {
     display: inline-block;
-
     margin-bottom: 16px;
-
     color: #f3d8ad;
-
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 2px;
@@ -1184,9 +1151,7 @@ nav {
 
 .history-page .history-hero h1 {
     margin: 0 0 15px;
-
     color: #fff;
-
     font-family: "Playfair Display", serif;
     font-size: clamp(42px, 6vw, 66px);
     line-height: 1.1;
@@ -1194,11 +1159,8 @@ nav {
 
 .history-page .history-hero p {
     max-width: 570px;
-
     margin: 0;
-
     color: rgba(255,255,255,.90);
-
     font-size: 17px;
     line-height: 1.8;
 }
@@ -1207,14 +1169,10 @@ nav {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-
     margin-top: 28px;
-
     color: #fff;
-
     font-size: 14px;
     font-weight: 700;
-
     transition: gap .25s ease;
 }
 
@@ -1222,14 +1180,10 @@ nav {
     gap: 16px;
 }
 
-/* Aniversário */
-
 .history-page .history-anniversary {
     position: relative;
     z-index: 2;
-
     padding: 35px 0;
-
     background: var(--history-red);
     color: #fff;
 }
@@ -1246,10 +1200,8 @@ nav {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-
     min-width: 120px;
     min-height: 120px;
-
     border: 2px solid rgba(255,255,255,.65);
     border-radius: 50%;
 }
@@ -1263,7 +1215,6 @@ nav {
 
 .history-page .history-anniversary-number small {
     margin-top: 5px;
-
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 3px;
@@ -1282,16 +1233,13 @@ nav {
 
 .history-page .history-anniversary-text h2 {
     margin: 7px 0;
-
     color: #fff;
-
     font-family: "Playfair Display", serif;
     font-size: 27px;
 }
 
 .history-page .history-anniversary-text p {
     margin: 0;
-
     color: rgba(255,255,255,.88);
     line-height: 1.7;
 }
@@ -1301,8 +1249,6 @@ nav {
     color: rgba(255,255,255,.75);
     font-size: 58px;
 }
-
-/* Seções */
 
 .history-page .history-section,
 .history-page .history-moments {
@@ -1321,11 +1267,8 @@ nav {
 
 .history-page .history-label {
     display: inline-block;
-
     margin-bottom: 12px;
-
     color: var(--history-red);
-
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 2px;
@@ -1336,9 +1279,7 @@ nav {
 .history-page .history-highlight h2,
 .history-page .history-thanks h2 {
     margin: 0 0 17px;
-
     color: var(--history-dark);
-
     font-family: "Playfair Display", serif;
     font-size: clamp(29px, 4vw, 40px);
     line-height: 1.25;
@@ -1346,14 +1287,10 @@ nav {
 
 .history-page .history-intro p {
     margin: 0;
-
     color: #706966;
-
     font-size: 16px;
     line-height: 1.8;
 }
-
-/* História e fotografia */
 
 .history-page .history-story {
     display: grid;
@@ -1369,36 +1306,26 @@ nav {
 
 .history-page .history-photo img {
     display: block;
-
     width: 100%;
     height: 490px;
-
     object-fit: cover;
     object-position: center;
-
     border-radius: 12px;
-
     box-shadow: 0 15px 40px rgba(0,0,0,.12);
 }
 
 .history-page .history-photo-caption {
     position: absolute;
-
     right: 18px;
     bottom: 18px;
     left: 18px;
-
     display: flex;
     align-items: center;
     gap: 10px;
-
     padding: 15px 18px;
-
     border-radius: 8px;
-
     background: rgba(38, 29, 25, .88);
     color: #fff;
-
     font-size: 13px;
     font-weight: 600;
 }
@@ -1409,9 +1336,7 @@ nav {
 
 .history-page .history-text h3 {
     margin: 0 0 20px;
-
     color: var(--history-dark);
-
     font-family: "Playfair Display", serif;
     font-size: 30px;
     line-height: 1.3;
@@ -1419,9 +1344,7 @@ nav {
 
 .history-page .history-text p {
     margin: 0 0 17px;
-
     color: #69625e;
-
     font-size: 15px;
     line-height: 1.9;
 }
@@ -1430,8 +1353,6 @@ nav {
     color: var(--history-red);
     font-weight: 700;
 }
-
-/* Destaque */
 
 .history-page .history-highlight {
     padding: 75px 0;
@@ -1443,7 +1364,6 @@ nav {
     grid-template-columns: 100px 1fr;
     align-items: start;
     gap: 35px;
-
     max-width: 920px;
     margin: 0 auto;
 }
@@ -1452,15 +1372,11 @@ nav {
     display: flex;
     align-items: center;
     justify-content: center;
-
     width: 90px;
     height: 90px;
-
     border-radius: 50%;
-
     background: var(--history-red);
     color: #fff;
-
     font-size: 35px;
 }
 
@@ -1470,14 +1386,10 @@ nav {
 
 .history-page .history-highlight p {
     margin: 0 0 15px;
-
     color: #69625e;
-
     font-size: 15px;
     line-height: 1.9;
 }
-
-/* Valores */
 
 .history-page .history-moments {
     background: #fff;
@@ -1491,13 +1403,10 @@ nav {
 
 .history-page .history-value-card {
     padding: 35px 25px;
-
     border: 1px solid #eee7df;
     border-radius: 12px;
-
     background: #fff;
     text-align: center;
-
     transition: transform .25s ease, box-shadow .25s ease;
 }
 
@@ -1510,47 +1419,34 @@ nav {
     display: flex;
     align-items: center;
     justify-content: center;
-
     width: 68px;
     height: 68px;
-
     margin: 0 auto 20px;
-
     border-radius: 50%;
-
     background: #fbefed;
     color: var(--history-red);
-
     font-size: 27px;
 }
 
 .history-page .history-value-card h3 {
     margin: 0 0 12px;
-
     color: var(--history-dark);
-
     font-family: "Playfair Display", serif;
     font-size: 23px;
 }
 
 .history-page .history-value-card p {
     margin: 0;
-
     color: #77706b;
-
     font-size: 14px;
     line-height: 1.8;
 }
 
-/* Agradecimento */
-
 .history-page .history-thanks {
     padding: 85px 0;
-
     background:
         linear-gradient(rgba(42, 25, 22, .91), rgba(42, 25, 22, .91)),
         url("images/historia.jpeg") center / cover no-repeat;
-
     color: #fff;
     text-align: center;
 }
@@ -1570,9 +1466,7 @@ nav {
 .history-page .history-thanks-content > span {
     display: block;
     margin-bottom: 12px;
-
     color: #e8c99e;
-
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 2px;
@@ -1586,9 +1480,7 @@ nav {
 
 .history-page .history-thanks p {
     margin: 0 0 17px;
-
     color: rgba(255,255,255,.85);
-
     font-size: 15px;
     line-height: 1.9;
 }
@@ -1600,9 +1492,7 @@ nav {
 
 .history-page .history-thanks h3 {
     margin: 28px 0;
-
     color: #fff;
-
     font-family: "Playfair Display", serif;
     font-size: 21px;
 }
@@ -1671,8 +1561,6 @@ nav {
 
 @media (max-width: 900px) {
 
-    /* Cabeçalho */
-
     .header {
         min-height: 88px;
         grid-template-columns: 1fr auto;
@@ -1681,9 +1569,7 @@ nav {
     .logo {
         grid-column: 1;
         grid-row: 1;
-
         justify-content: flex-start;
-
         width: 82px;
         height: 82px;
         padding: 4px;
@@ -1699,8 +1585,6 @@ nav {
         grid-column: 2;
         grid-row: 1;
     }
-
-    /* Hero */
 
     .hero {
         min-height: 540px;
@@ -1731,8 +1615,6 @@ nav {
         font-size: 13px;
     }
 
-    /* Seções */
-
     .section {
         padding: 68px 0;
     }
@@ -1752,8 +1634,6 @@ nav {
     .gallery {
         grid-auto-rows: 190px;
     }
-
-    /* História */
 
     .history-page .history-anniversary-icon {
         display: none;
@@ -1778,38 +1658,49 @@ nav {
         height: 70px;
     }
 
-    /* Menu */
+    /*
+       CORREÇÃO DO MENU MOBILE
 
-    nav {
-        display: none;
+       O painel externo .header-navigation controla
+       a posição, a abertura e o fundo do menu.
 
-        position: absolute;
-        top: 100%;
-        left: 0;
+       O nav interno permanece no fluxo normal,
+       permitindo que o painel cresça para acomodar
+       todos os links.
+    */
+
+    .header-navigation nav {
+        position: static;
+        top: auto;
+        right: auto;
+        bottom: auto;
+        left: auto;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: stretch;
+        justify-content: flex-start;
 
         width: 100%;
 
-        flex-direction: column;
-        align-items: stretch;
+        margin: 0;
+        padding: 0;
 
-        padding: 25px;
+        gap: 0;
 
-        gap: 20px;
-
-        background: #fff;
-
-        box-shadow: 0 10px 20px rgba(0, 0, 0, .08);
+        background: transparent;
+        border: 0;
+        box-shadow: none;
     }
 
-    nav.active {
-        display: flex;
-    }
-
-    nav a {
+    .header-navigation nav a {
         display: block;
-        padding: 8px 0;
-        color: var(--text);
+        width: 100%;
+        padding: 13px 18px;
+        color: #fff;
         font-weight: 700;
+        text-decoration: none;
     }
 
     /* Hero */
@@ -1856,7 +1747,6 @@ nav {
     .hero h1 {
         max-width: 560px;
         margin-bottom: 17px;
-
         font-size: clamp(36px, 9vw, 48px);
         line-height: 1.08;
     }
@@ -1864,18 +1754,15 @@ nav {
     .hero p {
         max-width: 470px;
         margin: 0 auto 25px;
-
         font-size: 15px;
         line-height: 1.65;
     }
 
     .hero .actions {
         width: 100%;
-
         flex-direction: column;
         align-items: center;
         justify-content: center;
-
         gap: 11px;
     }
 
@@ -1883,15 +1770,11 @@ nav {
     .hero .actions .btn-outline-white {
         width: 100%;
         max-width: 360px;
-
         min-height: 50px;
         padding: 13px 16px;
-
         font-size: 14px;
         text-align: center;
     }
-
-    /* Seções */
 
     .section {
         padding: 60px 0;
@@ -1904,8 +1787,6 @@ nav {
     .title h2 {
         font-size: clamp(29px, 7vw, 36px);
     }
-
-    /* Grids */
 
     .grid5 {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1941,8 +1822,6 @@ nav {
         padding: 28px 22px;
     }
 
-    /* Banner */
-
     .banner {
         border-radius: 19px;
     }
@@ -1963,21 +1842,15 @@ nav {
         font-size: 31px;
     }
 
-    /* Sobre */
-
     .about img {
         height: 330px;
     }
-
-    /* Galeria */
 
     .gallery {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-auto-rows: 160px;
         gap: 11px;
     }
-
-    /* Contato */
 
     .contact-grid {
         grid-template-columns: 1fr;
@@ -2000,8 +1873,6 @@ nav {
         padding: 23px;
     }
 
-    /* Barra superior */
-
     .topbar .container {
         justify-content: center;
     }
@@ -2009,8 +1880,6 @@ nav {
     .topbar .clock {
         display: none;
     }
-
-    /* Rodapé */
 
     .footer-grid {
         gap: 28px;
@@ -2229,4 +2098,3 @@ nav {
         animation-iteration-count: 1 !important;
     }
 }
-```
