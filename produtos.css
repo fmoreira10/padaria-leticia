@@ -1248,3 +1248,27 @@
         animation-iteration-count: 1 !important;
     }
 }
+
+/* CORREÇÃO DO MENU MOBILE */
+@media (max-width: 1000px) {
+
+    .products-page .site-header.menu-open .header-navigation {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+
+    .products-page .site-header.menu-open .header-navigation nav {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        width: 100% !important;
+    }
+
+    .products-page .site-header.menu-open .header-navigation nav a {
+        display: block !important;
+        width: 100% !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+    }
+}
