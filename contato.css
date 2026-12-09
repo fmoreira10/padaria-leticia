@@ -1,14 +1,21 @@
 
 /* =========================================================
-   PADARIA LETÍCIA
-   CSS EXCLUSIVO DA PÁGINA DE CONTATO
+   PADARIA LETÍCIA — PÁGINA DE CONTATO
+
+   Padrão visual:
+   - Cabeçalho integrado ao banner, como na página inicial.
+   - Logo à esquerda e navegação à direita.
+   - Menu mobile compatível com script.js.
+   - Horário visível no banner.
+   - Rodapé igual ao da página inicial.
+   - Instagram à esquerda e WhatsApp à direita.
+
    Carregado depois de style.css
-   Não altera a página inicial nem as demais páginas.
 ========================================================= */
 
 
 /* =========================================================
-   1. IDENTIDADE VISUAL
+   1. VARIÁVEIS E AJUSTES GERAIS
 ========================================================= */
 
 .contact-page {
@@ -23,9 +30,11 @@
     --contact-blue-light: #edf3f8;
     --contact-border: #e9e1d9;
 
-    background: var(--contact-white);
     color: var(--contact-text);
+    background: var(--contact-white);
     font-family: "DM Sans", sans-serif;
+
+    overflow-x: clip;
 }
 
 .contact-page *,
@@ -43,212 +52,49 @@
     text-decoration: none;
 }
 
-.contact-page .container {
-    width: min(1160px, calc(100% - 40px));
-    margin-inline: auto;
-}
-
-.contact-page h1,
-.contact-page h2,
-.contact-page h3 {
-    font-family: "Playfair Display", Georgia, serif;
+.contact-page button,
+.contact-page input,
+.contact-page select,
+.contact-page textarea {
+    font: inherit;
 }
 
 .contact-page p {
     line-height: 1.75;
 }
 
-
-/* =========================================================
-   2. BARRA SUPERIOR
-========================================================= */
-
-.contact-page .contact-topbar {
-    position: relative;
-    z-index: 20;
-    padding: 9px 0;
-
+.contact-page h1,
+.contact-page h2,
+.contact-page h3 {
+    font-family: "Playfair Display", Georgia, serif;
     color: var(--contact-brown);
-
-    background-color: #f8f5f0;
-
-    background-image:
-        repeating-linear-gradient(
-            90deg,
-            rgba(190, 213, 232, 0.42) 0,
-            rgba(190, 213, 232, 0.42) 7px,
-            transparent 7px,
-            transparent 17px
-        );
-
-    border-bottom: 1px solid rgba(75, 48, 40, 0.08);
 }
 
-.contact-page .contact-topbar .container {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
+.contact-page .container {
+    width: min(1160px, calc(100% - 40px));
+    margin-inline: auto;
 }
 
-.contact-page .topbar-content {
-    font-size: 0.82rem;
-    font-weight: 600;
+.contact-page .section-padding {
+    padding: 88px 0;
 }
 
-.contact-page .topbar-content span {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
+.contact-page section[id] {
+    scroll-margin-top: 110px;
 }
 
-.contact-page .topbar-content i {
-    color: var(--contact-red);
+.contact-page a:focus-visible,
+.contact-page button:focus-visible,
+.contact-page input:focus-visible,
+.contact-page select:focus-visible,
+.contact-page textarea:focus-visible {
+    outline: 3px solid #7ca9c8;
+    outline-offset: 4px;
 }
 
 
 /* =========================================================
-   3. CABEÇALHO E NAVEGAÇÃO
-========================================================= */
-
-.contact-page .site-header {
-    position: relative;
-    z-index: 100;
-
-    background: var(--contact-white);
-
-    border-bottom: 1px solid rgba(75, 48, 40, 0.08);
-
-    box-shadow: 0 4px 18px rgba(48, 32, 25, 0.045);
-}
-
-.contact-page .site-header .header {
-    min-height: 104px;
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-}
-
-.contact-page .site-header .logo {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    flex: 0 0 auto;
-    order: 2;
-
-    width: 190px;
-    height: auto;
-    padding: 0;
-
-    overflow: visible;
-
-    border: 0;
-    border-radius: 0;
-
-    background: transparent;
-    box-shadow: none;
-}
-
-.contact-page .site-header .logo:hover {
-    transform: none;
-    box-shadow: none;
-}
-
-.contact-page .site-header .logo img {
-    width: 100%;
-    max-height: 82px;
-
-    object-fit: contain;
-    border-radius: 0;
-}
-
-.contact-page .site-header nav {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    gap: clamp(12px, 1.6vw, 25px);
-}
-
-.contact-page .site-header .nav-left {
-    order: 1;
-    justify-content: flex-end;
-}
-
-.contact-page .site-header .nav-right {
-    order: 3;
-    justify-content: flex-start;
-}
-
-.contact-page .site-header nav a {
-    position: relative;
-
-    padding: 10px 0;
-
-    color: var(--contact-brown);
-
-    font-size: 0.88rem;
-    font-weight: 600;
-
-    transition: color 0.2s ease;
-}
-
-.contact-page .site-header nav a::after {
-    content: "";
-
-    position: absolute;
-    right: 0;
-    bottom: 3px;
-    left: 0;
-
-    height: 2px;
-
-    background: var(--contact-red);
-
-    transform: scaleX(0);
-    transform-origin: left;
-
-    transition: transform 0.2s ease;
-}
-
-.contact-page .site-header nav a:hover,
-.contact-page .site-header nav a[aria-current="page"] {
-    color: var(--contact-red);
-}
-
-.contact-page .site-header nav a:hover::after,
-.contact-page .site-header nav a[aria-current="page"]::after {
-    transform: scaleX(1);
-}
-
-.contact-page .site-header .menu {
-    display: none;
-
-    align-items: center;
-    justify-content: center;
-
-    width: 44px;
-    height: 44px;
-
-    padding: 0;
-
-    border: 0;
-    border-radius: 8px;
-
-    color: var(--contact-white);
-    background: var(--contact-red);
-
-    font-size: 1.2rem;
-
-    cursor: pointer;
-}
-
-
-/* =========================================================
-   4. DESTAQUE DA PÁGINA
+   2. BANNER PRINCIPAL
 ========================================================= */
 
 .contact-page .contact-hero {
@@ -258,87 +104,340 @@
     display: flex;
     align-items: center;
 
-    min-height: 420px;
+    min-height: 690px;
 
     overflow: hidden;
 
     color: var(--contact-white);
 
-    background-color: #38231d;
-
     background-image: url("images/interno.jpeg");
-    background-position: center 48%;
+    background-position: center;
     background-size: cover;
-    background-repeat: no-repeat;
 }
+
+/* Sobreposição para leitura do texto */
 
 .contact-page .contact-hero-overlay {
     position: absolute;
-    z-index: -1;
+    z-index: 0;
     inset: 0;
 
     background:
         linear-gradient(
             90deg,
-            rgba(29, 19, 15, 0.84) 0%,
-            rgba(29, 19, 15, 0.65) 52%,
+            rgba(29, 19, 15, 0.86) 0%,
+            rgba(29, 19, 15, 0.67) 48%,
             rgba(29, 19, 15, 0.25) 100%
         );
+
+    pointer-events: none;
 }
+
+
+/* =========================================================
+   3. CABEÇALHO INTEGRADO AO BANNER
+
+   Estrutura igual à página inicial:
+   .site-header
+      .header
+         .logo
+         .header-navigation
+            .nav-left
+            .nav-right
+         .menu
+========================================================= */
+
+.contact-page .site-header {
+    position: absolute;
+    z-index: 100;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.contact-page .site-header .header {
+    min-height: 115px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+/* LOGO */
+
+.contact-page .site-header .logo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    flex: 0 0 auto;
+    width: 185px;
+
+    padding: 0;
+    margin: 0;
+
+    border: none;
+    border-radius: 0;
+
+    background: transparent;
+    box-shadow: none;
+}
+
+.contact-page .site-header .logo img {
+    display: block;
+
+    width: 100%;
+    max-height: 90px;
+
+    padding: 0;
+    margin: 0;
+
+    border: none;
+    border-radius: 0;
+
+    background: transparent;
+    box-shadow: none;
+
+    object-fit: contain;
+}
+
+/* ÁREA DE NAVEGAÇÃO */
+
+.contact-page .header-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    flex: 1 1 auto;
+    gap: clamp(12px, 1.6vw, 25px);
+
+    min-width: 0;
+}
+
+/* NAVEGAÇÃO */
+
+.contact-page .site-header nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: clamp(12px, 1.6vw, 25px);
+
+    position: static;
+    inset: auto;
+
+    width: auto;
+    height: auto;
+
+    padding: 0;
+    margin: 0;
+
+    border: 0;
+    border-radius: 0;
+
+    background: transparent;
+    box-shadow: none;
+
+    transform: none;
+}
+
+.contact-page .site-header nav a {
+    position: relative;
+
+    display: inline-block;
+
+    padding: 10px 0;
+
+    color: #ffffff;
+
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.5);
+
+    transition: color 0.2s ease;
+}
+
+.contact-page .site-header nav a::after {
+    content: "";
+
+    position: absolute;
+
+    right: 0;
+    bottom: 3px;
+    left: 0;
+
+    height: 2px;
+
+    background: #ffffff;
+
+    transform: scaleX(0);
+    transform-origin: left;
+
+    transition: transform 0.2s ease;
+}
+
+.contact-page .site-header nav a:hover,
+.contact-page .site-header nav a[aria-current="page"] {
+    color: #f1d9c2;
+}
+
+.contact-page .site-header nav a:hover::after,
+.contact-page .site-header nav a[aria-current="page"]::after {
+    transform: scaleX(1);
+}
+
+/* BOTÃO HAMBÚRGUER */
+
+.contact-page .site-header .menu {
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 44px;
+
+    width: 44px;
+    height: 44px;
+
+    padding: 0;
+
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 6px;
+
+    color: #ffffff;
+    background: rgba(0, 0, 0, 0.25);
+
+    font-size: 1.2rem;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   4. CONTEÚDO DO BANNER
+========================================================= */
 
 .contact-page .contact-hero-content {
     position: relative;
     z-index: 1;
 
-    padding-top: 80px;
-    padding-bottom: 80px;
+    padding-top: 165px;
+    padding-bottom: 75px;
 }
 
 .contact-page .contact-eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 9px;
+    display: inline-block;
 
-    margin-bottom: 18px;
+    margin-bottom: 20px;
 
     color: #f1d9c2;
 
     font-size: 0.82rem;
     font-weight: 700;
-    letter-spacing: 0.14em;
+
+    letter-spacing: 0.15em;
     text-transform: uppercase;
 }
 
-.contact-page .contact-eyebrow i {
-    color: #f1d9c2;
-}
-
 .contact-page .contact-hero h1 {
-    max-width: 750px;
+    max-width: 720px;
 
-    margin: 0 0 18px;
+    margin: 0 0 22px;
 
     color: var(--contact-white);
 
-    font-size: clamp(2.7rem, 5.5vw, 4.5rem);
+    font-size: clamp(2.7rem, 5.5vw, 4.8rem);
     line-height: 1.08;
 }
 
-.contact-page .contact-hero p {
+.contact-page .contact-hero-content > p {
     max-width: 590px;
 
-    margin: 0 0 28px;
+    margin: 0 0 25px;
 
     color: rgba(255, 255, 255, 0.92);
+
+    font-size: 1.08rem;
+}
+
+/* HORÁRIO VISÍVEL NO BANNER */
+
+.contact-page .contact-hero-hours {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 13px;
+
+    margin: 0 0 28px;
+    padding: 12px 17px;
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 7px;
+
+    color: #ffffff;
+    background: rgba(35, 24, 20, 0.55);
+
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+.contact-page .contact-hero-hours > i {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 38px;
+    height: 38px;
+
+    border-radius: 50%;
+
+    color: var(--contact-red);
+    background: #ffffff;
 
     font-size: 1.05rem;
 }
 
-.contact-page .contact-hero-button {
+.contact-page .contact-hero-hours span {
+    display: flex;
+    flex-direction: column;
+
+    gap: 2px;
+
+    color: rgba(255, 255, 255, 0.95);
+
+    font-size: 0.88rem;
+}
+
+.contact-page .contact-hero-hours strong {
+    color: #ffffff;
+    font-size: 0.91rem;
+}
+
+/* BOTÕES DO BANNER */
+
+.contact-page .contact-hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.contact-page .contact-btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
+
+    gap: 9px;
 
     min-height: 48px;
     padding: 13px 23px;
@@ -346,20 +445,40 @@
     border: 1px solid transparent;
     border-radius: 5px;
 
-    color: var(--contact-white);
-    background: var(--contact-red);
-
-    font-size: 0.9rem;
+    font-size: 0.91rem;
     font-weight: 700;
+    text-align: center;
 
     transition:
         background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease,
         transform 0.2s ease;
 }
 
-.contact-page .contact-hero-button:hover {
-    background: var(--contact-red-dark);
+.contact-page .contact-btn:hover {
     transform: translateY(-2px);
+}
+
+.contact-page .contact-btn-primary {
+    color: #ffffff;
+    background: var(--contact-red);
+}
+
+.contact-page .contact-btn-primary:hover {
+    background: var(--contact-red-dark);
+}
+
+.contact-page .contact-btn-outline {
+    color: #ffffff;
+
+    border-color: rgba(255, 255, 255, 0.8);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.contact-page .contact-btn-outline:hover {
+    color: var(--contact-brown);
+    background: #ffffff;
 }
 
 
@@ -370,12 +489,11 @@
 .contact-page .contact-intro {
     position: relative;
 
-    padding: 76px 0 72px;
-
     overflow: hidden;
 
-    background: var(--contact-cream);
     text-align: center;
+
+    background: var(--contact-cream);
 }
 
 .contact-page .contact-intro::before {
@@ -410,14 +528,13 @@
 
     font-size: 0.78rem;
     font-weight: 700;
+
     letter-spacing: 0.14em;
     text-transform: uppercase;
 }
 
 .contact-page .contact-intro h2 {
     margin: 0 0 17px;
-
-    color: var(--contact-brown);
 
     font-size: clamp(2rem, 3.5vw, 2.8rem);
     line-height: 1.2;
@@ -427,40 +544,40 @@
     margin: 0;
 
     color: var(--contact-muted);
-    font-size: 1.02rem;
+    font-size: 1.03rem;
 }
 
 
 /* =========================================================
-   6. SEÇÃO DE CONTATO
+   6. ÁREA DE CONTATO
 ========================================================= */
 
 .contact-page .contact-section {
-    padding: 88px 0;
-
-    background: var(--contact-white);
+    background: #ffffff;
 }
 
 .contact-page .contact-grid {
     display: grid;
+
     grid-template-columns: 0.92fr 1.08fr;
+
     align-items: start;
-    gap: 48px;
+    gap: 42px;
 }
+
+/* COLUNA DE INFORMAÇÕES */
 
 .contact-page .contact-info {
     min-width: 0;
 }
 
 .contact-page .contact-heading {
-    margin-bottom: 28px;
+    margin-bottom: 25px;
 }
 
 .contact-page .contact-heading h2,
 .contact-page .contact-form-heading h2 {
-    margin: 0 0 14px;
-
-    color: var(--contact-brown);
+    margin: 0 0 13px;
 
     font-size: clamp(1.8rem, 3vw, 2.35rem);
     line-height: 1.2;
@@ -471,18 +588,19 @@
     margin: 0;
 
     color: var(--contact-muted);
-    font-size: 0.95rem;
+    font-size: 0.96rem;
 }
 
 
 /* =========================================================
-   7. CARDS DE INFORMAÇÃO
+   7. CARTÕES DE CONTATO
 ========================================================= */
 
 .contact-page .contact-info-list {
     display: flex;
     flex-direction: column;
-    gap: 14px;
+
+    gap: 13px;
 }
 
 .contact-page .contact-info-card {
@@ -490,23 +608,24 @@
 
     display: flex;
     align-items: center;
+
     gap: 15px;
 
     min-width: 0;
-    min-height: 104px;
+    min-height: 105px;
 
-    padding: 19px;
+    padding: 18px;
 
     border: 1px solid var(--contact-border);
-    border-radius: 9px;
+    border-radius: 8px;
 
     color: var(--contact-text);
     background: var(--contact-cream);
 
     transition:
-        transform 0.22s ease,
-        border-color 0.22s ease,
-        box-shadow 0.22s ease;
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
 }
 
 .contact-page a.contact-info-card:hover {
@@ -514,12 +633,13 @@
 
     border-color: var(--contact-blue);
 
-    box-shadow: 0 10px 24px rgba(57, 45, 38, 0.08);
+    box-shadow: 0 9px 23px rgba(57, 45, 38, 0.08);
 }
 
 .contact-page .contact-icon {
     display: flex;
     flex: 0 0 48px;
+
     align-items: center;
     justify-content: center;
 
@@ -536,7 +656,8 @@
 
 .contact-page .contact-info-text {
     display: flex;
-    flex: 1;
+    flex: 1 1 auto;
+
     flex-direction: column;
     align-items: flex-start;
 
@@ -551,15 +672,15 @@
 
 .contact-page .contact-info-text small {
     color: var(--contact-muted);
-    font-size: 0.78rem;
+    font-size: 0.79rem;
     line-height: 1.5;
 }
 
 .contact-page .contact-info-text b {
     color: var(--contact-red);
-    font-size: 0.86rem;
-    font-weight: 700;
+    font-size: 0.88rem;
     line-height: 1.5;
+    overflow-wrap: anywhere;
 }
 
 .contact-page .contact-card-arrow {
@@ -567,45 +688,56 @@
 
     margin-left: auto;
 
-    color: #a99d94;
-    font-size: 0.8rem;
+    color: #9b8c82;
+    font-size: 0.85rem;
 }
 
 .contact-page .contact-hours-card {
     cursor: default;
 }
 
+.contact-page .contact-hours-card .contact-info-text b {
+    color: var(--contact-brown);
+}
+
+
+/* =========================================================
+   8. MENSAGEM DE CARINHO
+========================================================= */
+
 .contact-page .contact-note {
     display: flex;
     align-items: flex-start;
+
     gap: 12px;
 
-    margin-top: 25px;
-    padding: 18px 20px;
+    margin-top: 22px;
+    padding: 18px;
 
-    border-left: 3px solid var(--contact-blue);
+    border-left: 4px solid var(--contact-blue);
 
-    background: #f5f8fa;
+    background: var(--contact-blue-light);
 }
 
 .contact-page .contact-note > i {
     margin-top: 4px;
 
     color: var(--contact-red);
+    font-size: 1.1rem;
 }
 
 .contact-page .contact-note p {
     margin: 0;
 
-    color: var(--contact-muted);
+    color: var(--contact-brown);
 
-    font-size: 0.85rem;
+    font-size: 0.88rem;
     line-height: 1.65;
 }
 
 
 /* =========================================================
-   8. FORMULÁRIO
+   9. FORMULÁRIO
 ========================================================= */
 
 .contact-page .contact-form-column {
@@ -613,34 +745,34 @@
 }
 
 .contact-page .contact-form-box {
-    padding: 36px;
+    padding: 32px;
 
     border: 1px solid var(--contact-border);
-    border-radius: 10px;
+    border-radius: 9px;
 
-    background: var(--contact-white);
+    background: #ffffff;
 
-    box-shadow: 0 12px 34px rgba(57, 45, 38, 0.075);
+    box-shadow: 0 10px 30px rgba(57, 45, 38, 0.06);
 }
 
 .contact-page .contact-form-heading {
     margin-bottom: 27px;
 }
 
-.contact-page .contact-form-heading h2 {
-    font-size: clamp(1.8rem, 3vw, 2.25rem);
-}
-
 .contact-page .contact-form-grid {
     display: grid;
+
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
+
+    gap: 19px;
 }
 
 .contact-page .contact-field {
     display: flex;
     flex-direction: column;
+
     min-width: 0;
+    gap: 8px;
 }
 
 .contact-page .contact-field-full {
@@ -648,31 +780,28 @@
 }
 
 .contact-page .contact-field label {
-    margin-bottom: 8px;
-
     color: var(--contact-brown);
 
-    font-size: 0.86rem;
+    font-size: 0.87rem;
     font-weight: 700;
 }
 
 .contact-page .contact-field input,
-.contact-page .contact-field textarea,
-.contact-page .contact-field select {
+.contact-page .contact-field select,
+.contact-page .contact-field textarea {
+    display: block;
+
     width: 100%;
     min-width: 0;
 
     padding: 13px 14px;
 
-    border: 1px solid #e4ddd6;
-    border-radius: 6px;
-
-    outline: none;
+    border: 1px solid #ded6ce;
+    border-radius: 5px;
 
     color: var(--contact-text);
-    background: #fff;
+    background: #ffffff;
 
-    font-family: "DM Sans", sans-serif;
     font-size: 0.9rem;
 
     transition:
@@ -680,61 +809,73 @@
         box-shadow 0.2s ease;
 }
 
-.contact-page .contact-field input {
-    min-height: 48px;
-}
-
+.contact-page .contact-field input,
 .contact-page .contact-field select {
     min-height: 48px;
-    cursor: pointer;
 }
 
 .contact-page .contact-field textarea {
     min-height: 150px;
+
     resize: vertical;
     line-height: 1.6;
 }
 
 .contact-page .contact-field input::placeholder,
 .contact-page .contact-field textarea::placeholder {
-    color: #a69b93;
+    color: #a49a92;
 }
 
 .contact-page .contact-field input:focus,
-.contact-page .contact-field textarea:focus,
-.contact-page .contact-field select:focus {
+.contact-page .contact-field select:focus,
+.contact-page .contact-field textarea:focus {
     border-color: var(--contact-red);
+    outline: none;
 
-    box-shadow: 0 0 0 3px rgba(143, 24, 34, 0.09);
+    box-shadow: 0 0 0 3px rgba(143, 24, 34, 0.10);
+}
+
+.contact-page .contact-field select {
+    cursor: pointer;
 }
 
 .contact-page .contact-field-hint {
-    margin-top: 7px;
-
     color: var(--contact-muted);
-    font-size: 0.75rem;
+    font-size: 0.77rem;
 }
+
+.contact-page .contact-botcheck {
+    position: absolute;
+
+    width: 1px;
+    height: 1px;
+
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* BOTÃO DE ENVIO */
 
 .contact-page .contact-submit {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+
     gap: 10px;
 
     width: 100%;
     min-height: 51px;
 
-    margin-top: 25px;
+    margin-top: 23px;
     padding: 13px 22px;
 
-    border: 0;
+    border: 1px solid transparent;
     border-radius: 5px;
 
-    color: var(--contact-white);
+    color: #ffffff;
     background: var(--contact-red);
 
-    font-family: "DM Sans", sans-serif;
-    font-size: 0.92rem;
+    font-size: 0.94rem;
     font-weight: 700;
 
     cursor: pointer;
@@ -745,53 +886,42 @@
 }
 
 .contact-page .contact-submit:hover {
-    background: var(--contact-red-dark);
     transform: translateY(-2px);
+    background: var(--contact-red-dark);
 }
 
 .contact-page .contact-form-privacy {
     display: flex;
     align-items: flex-start;
-    justify-content: center;
+
     gap: 8px;
 
     margin: 15px 0 0;
 
     color: var(--contact-muted);
 
-    font-size: 0.74rem;
-    line-height: 1.5;
-    text-align: center;
+    font-size: 0.77rem;
+    line-height: 1.55;
 }
 
 .contact-page .contact-form-privacy i {
-    margin-top: 2px;
-    color: #6c8c75;
-}
-
-.contact-page .contact-botcheck {
-    position: absolute !important;
-
-    width: 1px !important;
-    height: 1px !important;
-
-    overflow: hidden !important;
-    clip: rect(0, 0, 0, 0) !important;
+    margin-top: 3px;
+    color: #65836d;
 }
 
 
 /* =========================================================
-   9. CHAMADA FINAL
+   10. CHAMADA FINAL
 ========================================================= */
 
 .contact-page .contact-final {
     position: relative;
 
-    padding: 58px 0;
+    padding: 62px 0;
 
     overflow: hidden;
 
-    color: var(--contact-white);
+    color: #ffffff;
     background: var(--contact-red-dark);
 }
 
@@ -802,7 +932,7 @@
     top: 0;
     right: 0;
 
-    width: 28%;
+    width: 30%;
     height: 100%;
 
     opacity: 0.13;
@@ -825,32 +955,34 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 30px;
+
+    gap: 35px;
 }
 
 .contact-page .contact-final-content > div {
-    max-width: 700px;
+    max-width: 720px;
 }
 
 .contact-page .contact-final-content > div > span {
     display: inline-block;
 
-    margin-bottom: 9px;
+    margin-bottom: 10px;
 
     color: #f1d9c2;
 
-    font-size: 0.77rem;
+    font-size: 0.78rem;
     font-weight: 700;
-    letter-spacing: 0.13em;
+
+    letter-spacing: 0.14em;
     text-transform: uppercase;
 }
 
 .contact-page .contact-final h2 {
-    margin: 0 0 10px;
+    margin: 0 0 12px;
 
-    color: var(--contact-white);
+    color: #ffffff;
 
-    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
     line-height: 1.2;
 }
 
@@ -858,43 +990,50 @@
     margin: 0;
 
     color: rgba(255, 255, 255, 0.88);
-    font-size: 0.94rem;
 }
 
 .contact-page .contact-final-button {
     display: inline-flex;
     flex: 0 0 auto;
+
     align-items: center;
     justify-content: center;
+
     gap: 10px;
 
     min-height: 49px;
     padding: 13px 22px;
 
-    border: 1px solid rgba(255, 255, 255, 0.8);
+    border: 1px solid #ffffff;
     border-radius: 5px;
 
-    color: var(--contact-white);
-    background: rgba(255, 255, 255, 0.08);
+    color: var(--contact-brown);
+    background: #ffffff;
 
     font-size: 0.9rem;
     font-weight: 700;
 
     transition:
-        background-color 0.2s ease,
         color 0.2s ease,
+        background-color 0.2s ease,
         transform 0.2s ease;
 }
 
 .contact-page .contact-final-button:hover {
-    color: var(--contact-brown);
-    background: var(--contact-white);
     transform: translateY(-2px);
+
+    color: #ffffff;
+    background: transparent;
+}
+
+.contact-page .contact-final-button i {
+    font-size: 1.15rem;
 }
 
 
 /* =========================================================
-   10. RODAPÉ — PADRÃO DA PÁGINA INICIAL
+   11. RODAPÉ
+   Mesma aparência e organização da página inicial.
 ========================================================= */
 
 .contact-page .home-footer {
@@ -904,7 +1043,9 @@
 
 .contact-page .home-footer-grid {
     display: grid;
+
     grid-template-columns: 1.3fr 1fr 1.3fr 0.8fr;
+
     gap: 35px;
 
     padding-top: 60px;
@@ -914,7 +1055,7 @@
 .contact-page .home-footer h3 {
     margin: 0 0 18px;
 
-    color: var(--contact-white);
+    color: #ffffff;
 
     font-family: "DM Sans", sans-serif;
     font-size: 1rem;
@@ -933,6 +1074,8 @@
 .contact-page .home-footer-contact p {
     margin: 0 0 9px;
 
+    color: rgba(255, 255, 255, 0.82);
+
     font-size: 0.88rem;
     line-height: 1.65;
 }
@@ -947,6 +1090,8 @@
 .contact-page .home-footer-links a,
 .contact-page .home-footer-social a,
 .contact-page .home-footer-contact a {
+    display: inline-block;
+
     margin-bottom: 10px;
 
     color: rgba(255, 255, 255, 0.82);
@@ -972,12 +1117,6 @@
     font-size: 1.1rem;
 }
 
-.contact-page .home-footer-contact p i {
-    width: 18px;
-    margin-right: 5px;
-    color: #e6c6a5;
-}
-
 .contact-page .home-footer-bottom {
     padding: 18px 0;
 
@@ -988,6 +1127,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
+
     gap: 15px;
 }
 
@@ -997,18 +1137,21 @@
     color: rgba(255, 255, 255, 0.65);
 
     font-size: 0.78rem;
+    line-height: 1.5;
 }
 
 
 /* =========================================================
-   11. BOTÕES FLUTUANTES
+   12. BOTÕES FLUTUANTES
 ========================================================= */
 
-.contact-page .home-whatsapp-float,
-.contact-page .home-instagram-float {
+/* WHATSAPP — DIREITA */
+
+.contact-page .home-whatsapp-float {
     position: fixed;
     z-index: 90;
 
+    right: 22px;
     bottom: 22px;
 
     display: flex;
@@ -1021,18 +1164,16 @@
     border: 3px solid rgba(255, 255, 255, 0.9);
     border-radius: 50%;
 
-    color: #fff;
+    color: #ffffff;
+    background: #20a45a;
 
     box-shadow: 0 5px 18px rgba(0, 0, 0, 0.22);
 
     font-size: 1.8rem;
 
-    transition: transform 0.2s ease;
-}
-
-.contact-page .home-whatsapp-float {
-    right: 22px;
-    background: #20a45a;
+    transition:
+        transform 0.2s ease,
+        background-color 0.2s ease;
 }
 
 .contact-page .home-whatsapp-float:hover {
@@ -1040,8 +1181,26 @@
     background: #168348;
 }
 
+/* INSTAGRAM — ESQUERDA */
+
 .contact-page .home-instagram-float {
+    position: fixed;
+    z-index: 90;
+
     left: 22px;
+    bottom: 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 58px;
+    height: 58px;
+
+    border: 3px solid rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+
+    color: #ffffff;
 
     background: linear-gradient(
         45deg,
@@ -1051,6 +1210,12 @@
         #962fbf,
         #4f5bd5
     );
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.22);
+
+    font-size: 1.8rem;
+
+    transition: transform 0.2s ease;
 }
 
 .contact-page .home-instagram-float:hover {
@@ -1059,17 +1224,21 @@
 
 
 /* =========================================================
-   12. TABLETS
+   13. TABLETS E TELAS MÉDIAS
 ========================================================= */
 
 @media (max-width: 1100px) {
 
     .contact-page .site-header .header {
-        gap: 15px;
+        gap: 18px;
     }
 
     .contact-page .site-header .logo {
-        width: 155px;
+        width: 150px;
+    }
+
+    .contact-page .header-navigation {
+        gap: 13px;
     }
 
     .contact-page .site-header nav {
@@ -1077,36 +1246,49 @@
     }
 
     .contact-page .site-header nav a {
-        font-size: 0.78rem;
+        font-size: 0.82rem;
     }
 
     .contact-page .contact-grid {
-        gap: 30px;
+        gap: 25px;
+    }
+
+    .contact-page .contact-form-box {
+        padding: 25px;
     }
 
     .contact-page .home-footer-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-
 }
 
 
 /* =========================================================
-   13. MENU MOBILE
+   14. MENU MOBILE
+   Compatível com script.js:
+   header.classList.toggle("menu-open")
+
+   IMPORTANTE:
+   O painel é .header-navigation.
+   As duas nav ficam dentro dele.
 ========================================================= */
 
-@media (max-width: 900px) {
+@media (max-width: 850px) {
+
+    /* CABEÇALHO */
 
     .contact-page .site-header .header {
         position: relative;
 
-        min-height: 88px;
+        min-height: 92px;
 
+        flex-wrap: wrap;
         justify-content: space-between;
-        gap: 12px;
 
-        padding-top: 8px;
-        padding-bottom: 8px;
+        gap: 0;
+
+        padding-top: 12px;
+        padding-bottom: 12px;
     }
 
     .contact-page .site-header .logo {
@@ -1114,193 +1296,250 @@
 
         justify-content: flex-start;
 
-        width: 145px;
+        width: 155px;
     }
 
     .contact-page .site-header .logo img {
         max-height: 68px;
     }
 
+    /* BOTÃO HAMBÚRGUER */
+
     .contact-page .site-header .menu {
         display: inline-flex;
+
         order: 2;
 
         margin-left: auto;
     }
 
-    .contact-page .site-header nav {
+    /* PAINEL */
+
+    .contact-page .header-navigation {
+        position: absolute !important;
+
+        top: calc(100% - 2px) !important;
+        right: 0 !important;
+        bottom: auto !important;
+        left: auto !important;
+
         display: none;
 
-        order: 3;
+        width: min(100%, 380px);
+        max-width: 100%;
+        height: auto;
 
-        width: 100%;
+        flex: 0 0 100%;
 
         flex-direction: column;
         align-items: stretch;
+        justify-content: flex-start;
 
         gap: 0;
 
-        padding: 5px 0;
+        margin: 0;
+        padding: 12px 20px;
 
-        border-top: 1px solid var(--contact-border);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 8px;
+
+        background: rgba(37, 25, 21, 0.97);
+
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+
+        transform: none !important;
+
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
     }
 
-    .contact-page .site-header.menu-open nav,
-    .contact-page .site-header nav.active {
-        display: flex;
+    .contact-page .site-header.menu-open .header-navigation {
+        display: flex !important;
     }
+
+    /* REDEFINIÇÃO DAS NAVIGAÇÕES
+       Evita conflitos com regras globais de nav do style.css. */
+
+    .contact-page .header-navigation nav,
+    .contact-page .site-header nav {
+        position: static !important;
+
+        inset: auto !important;
+        top: auto !important;
+        right: auto !important;
+        bottom: auto !important;
+        left: auto !important;
+
+        display: flex !important;
+
+        width: 100% !important;
+        max-width: none !important;
+        height: auto !important;
+
+        flex: 0 0 auto;
+
+        flex-direction: column !important;
+        align-items: stretch !important;
+        justify-content: flex-start !important;
+
+        gap: 0 !important;
+
+        margin: 0 !important;
+        padding: 0 !important;
+
+        border: 0 !important;
+        border-radius: 0 !important;
+
+        background: transparent !important;
+        box-shadow: none !important;
+
+        transform: none !important;
+    }
+
+    .contact-page .site-header nav + nav {
+        margin-top: 5px !important;
+        padding-top: 5px !important;
+
+        border-top: 1px solid rgba(255, 255, 255, 0.16) !important;
+    }
+
+    /* LINKS */
 
     .contact-page .site-header nav a {
-        display: block;
+        display: block !important;
 
-        width: 100%;
+        width: 100% !important;
 
-        padding: 13px 8px;
+        padding: 13px 5px !important;
+        margin: 0 !important;
 
-        border-bottom: 1px solid rgba(75, 48, 40, 0.08);
+        border: 0 !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.10) !important;
 
-        font-size: 0.92rem;
+        color: #ffffff !important;
+
+        font-size: 0.93rem !important;
+        font-weight: 600;
+
+        text-align: left;
+
+        text-shadow: none !important;
+
+        white-space: normal;
+    }
+
+    .contact-page .site-header nav a:hover,
+    .contact-page .site-header nav a[aria-current="page"] {
+        color: #f1d9c2 !important;
     }
 
     .contact-page .site-header nav a::after {
-        display: none;
+        display: none !important;
     }
 
+    /* BANNER */
+
     .contact-page .contact-hero {
-        min-height: 390px;
+        min-height: 650px;
         background-position: 58% center;
     }
 
     .contact-page .contact-hero-overlay {
-        background: rgba(29, 19, 15, 0.66);
+        background:
+            linear-gradient(
+                90deg,
+                rgba(29, 19, 15, 0.84),
+                rgba(29, 19, 15, 0.57)
+            );
     }
 
     .contact-page .contact-hero-content {
-        padding-top: 65px;
+        padding-top: 155px;
         padding-bottom: 65px;
     }
 
+    .contact-page .contact-hero h1 {
+        font-size: clamp(2.4rem, 7vw, 3.5rem);
+    }
+
+    /* CONTEÚDO */
+
     .contact-page .contact-grid {
         grid-template-columns: 1fr;
-        gap: 45px;
+        gap: 38px;
     }
 
-    .contact-page .contact-info {
-        max-width: 760px;
-        width: 100%;
-        margin-inline: auto;
-    }
-
-    .contact-page .contact-form-column {
-        max-width: 760px;
-        width: 100%;
-        margin-inline: auto;
+    .contact-page .contact-form-box {
+        padding: 30px;
     }
 
     .contact-page .contact-final-content {
         align-items: flex-start;
         flex-direction: column;
     }
-
 }
 
 
 /* =========================================================
-   14. CELULARES
+   15. CELULARES
 ========================================================= */
 
-@media (max-width: 760px) {
+@media (max-width: 600px) {
 
     .contact-page .container {
-        width: min(100% - 36px, 560px);
+        width: min(100% - 30px, 1160px);
     }
 
-    .contact-page .contact-topbar .container {
-        justify-content: center;
-        flex-wrap: wrap;
-        gap: 5px 18px;
+    .contact-page .section-padding {
+        padding: 65px 0;
     }
 
-    .contact-page .topbar-content {
-        font-size: 0.75rem;
-    }
+    /* BANNER */
 
     .contact-page .contact-hero {
-        min-height: 430px;
+        min-height: 640px;
+        background-position: 58% center;
     }
 
     .contact-page .contact-hero-content {
-        padding-top: 65px;
-        padding-bottom: 65px;
-        text-align: center;
+        padding-top: 145px;
+        padding-bottom: 55px;
     }
 
     .contact-page .contact-eyebrow {
-        justify-content: center;
         font-size: 0.72rem;
-        letter-spacing: 0.1em;
     }
 
     .contact-page .contact-hero h1 {
-        font-size: clamp(2.35rem, 9vw, 3.35rem);
+        font-size: 2.45rem;
     }
 
-    .contact-page .contact-hero p {
-        margin-inline: auto;
+    .contact-page .contact-hero-content > p {
         font-size: 0.96rem;
     }
 
-    .contact-page .contact-intro {
-        padding: 65px 0;
+    .contact-page .contact-hero-hours {
+        width: 100%;
+        max-width: 340px;
+
+        padding: 11px 13px;
     }
 
-    .contact-page .contact-intro h2 {
-        font-size: clamp(1.9rem, 7vw, 2.35rem);
+    .contact-page .contact-hero-buttons {
+        align-items: stretch;
+        flex-direction: column;
+
+        max-width: 340px;
     }
 
-    .contact-page .contact-intro p {
-        font-size: 0.94rem;
+    .contact-page .contact-hero-buttons .contact-btn {
+        width: 100%;
     }
 
-    .contact-page .contact-section {
-        padding: 65px 0;
-    }
-
-    .contact-page .contact-heading {
-        text-align: center;
-    }
-
-    .contact-page .contact-heading h2,
-    .contact-page .contact-form-heading h2 {
-        font-size: 1.9rem;
-    }
-
-    .contact-page .contact-info-card {
-        gap: 12px;
-        padding: 16px 14px;
-    }
-
-    .contact-page .contact-icon {
-        flex-basis: 43px;
-        width: 43px;
-        height: 43px;
-        font-size: 1.1rem;
-    }
-
-    .contact-page .contact-info-text strong {
-        font-size: 0.91rem;
-    }
-
-    .contact-page .contact-info-text small {
-        font-size: 0.74rem;
-    }
-
-    .contact-page .contact-info-text b {
-        font-size: 0.81rem;
-    }
+    /* FORMULÁRIO */
 
     .contact-page .contact-form-box {
-        padding: 25px 21px;
+        padding: 23px 18px;
     }
 
     .contact-page .contact-form-grid {
@@ -1312,20 +1551,49 @@
         grid-column: auto;
     }
 
-    .contact-page .contact-final {
-        padding: 48px 0;
+    /* CARTÕES */
+
+    .contact-page .contact-info-card {
+        gap: 12px;
+        padding: 15px 13px;
     }
 
-    .contact-page .contact-final h2 {
-        font-size: 1.9rem;
+    .contact-page .contact-icon {
+        flex-basis: 43px;
+
+        width: 43px;
+        height: 43px;
+
+        font-size: 1.1rem;
+    }
+
+    .contact-page .contact-info-text strong {
+        font-size: 0.92rem;
+    }
+
+    .contact-page .contact-info-text small {
+        font-size: 0.75rem;
+    }
+
+    .contact-page .contact-info-text b {
+        font-size: 0.82rem;
+    }
+
+    /* CHAMADA FINAL */
+
+    .contact-page .contact-final {
+        padding: 48px 0;
     }
 
     .contact-page .contact-final-button {
         width: 100%;
     }
 
+    /* RODAPÉ */
+
     .contact-page .home-footer-grid {
         grid-template-columns: 1fr;
+
         gap: 28px;
 
         padding-top: 45px;
@@ -1335,8 +1603,11 @@
     .contact-page .home-footer-bottom .container {
         align-items: flex-start;
         flex-direction: column;
+
         gap: 5px;
     }
+
+    /* BOTÕES FLUTUANTES */
 
     .contact-page .home-whatsapp-float {
         right: 15px;
@@ -1353,65 +1624,43 @@
         width: 54px;
         height: 54px;
     }
-
 }
 
 
 /* =========================================================
-   15. CELULARES PEQUENOS
+   16. CELULARES MUITO PEQUENOS
 ========================================================= */
 
-@media (max-width: 480px) {
-
-    .contact-page .container {
-        width: calc(100% - 30px);
-    }
-
-    .contact-page .site-header .header {
-        min-height: 78px;
-    }
+@media (max-width: 380px) {
 
     .contact-page .site-header .logo {
-        width: 135px;
+        width: 125px;
     }
 
     .contact-page .site-header .logo img {
-        max-height: 60px;
-    }
-
-    .contact-page .contact-hero {
-        min-height: 410px;
+        max-height: 56px;
     }
 
     .contact-page .contact-hero h1 {
-        font-size: 2.4rem;
-    }
-
-    .contact-page .contact-hero p {
-        font-size: 0.91rem;
-    }
-
-    .contact-page .contact-form-box {
-        padding: 22px 17px;
+        font-size: 2.15rem;
     }
 
     .contact-page .contact-info-card {
-        padding: 14px 12px;
+        align-items: flex-start;
     }
 
-    .contact-page .contact-note {
-        padding: 15px;
+    .contact-page .contact-card-arrow {
+        display: none;
     }
 
-    .contact-page .contact-final h2 {
-        font-size: 1.75rem;
+    .contact-page .contact-form-box {
+        padding: 20px 14px;
     }
-
 }
 
 
 /* =========================================================
-   16. ACESSIBILIDADE
+   17. ACESSIBILIDADE
 ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
@@ -1424,5 +1673,4 @@
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
     }
-
 }
