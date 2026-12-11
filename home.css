@@ -116,9 +116,8 @@
 
 /* História */
 .home-page .home-story-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 65px; }
-.home-page .home-story-image { position: relative; padding: 0 18px 18px 0; }
-.home-page .home-story-image::before { content: ""; position: absolute; z-index: 0; right: 0; bottom: 0; width: 75%; height: 75%; border-radius: 8px; background: repeating-linear-gradient(90deg, var(--blue) 0 9px, var(--paper) 9px 19px); }
-.home-page .home-story-image img { position: relative; z-index: 1; width: 100%; min-height: 430px; max-height: 510px; border-radius: 8px; object-fit: cover; }
+.home-page .home-story-image { position: relative; overflow: hidden; border-radius: 8px; }
+.home-page .home-story-image img { width: 100%; min-height: 430px; max-height: 510px; border-radius: 8px; object-fit: cover; }
 .home-page .home-story-badge { position: absolute; z-index: 2; left: 16px; top: 16px; padding: 9px 15px; border-radius: 5px; background: var(--paper); color: var(--brown); font-weight: 700; font-size: .88rem; box-shadow: 0 4px 14px rgba(0,0,0,.15); }
 .home-page .home-story-content h2 { margin: 0 0 20px; font-size: clamp(2rem, 3.5vw, 2.8rem); line-height: 1.2; }
 .home-page .home-story-content p { margin: 0 0 15px; color: var(--muted); }
