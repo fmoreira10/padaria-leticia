@@ -1,628 +1,255 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-        content="Conheça a história da Padaria Letícia. São 30 anos de tradição familiar, trabalho, dedicação e carinho em Belo Horizonte.">
-
-    <meta name="theme-color" content="#fbf8f3">
-
     <title>Nossa história | Padaria Letícia</title>
+    <meta name="description" content="Conheça a história da Padaria Letícia. São 30 anos de tradição familiar, trabalho, dedicação e carinho em Belo Horizonte.">
+    <meta name="theme-color" content="#6b1820">
+    <link rel="canonical" href="https://padarialeticia.com/historia.html">
 
-    <!-- GOOGLE FONTS -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Nossa história | Padaria Letícia">
+    <meta property="og:description" content="30 anos de tradição familiar, trabalho e carinho em Belo Horizonte.">
+    <meta property="og:url" content="https://padarialeticia.com/historia.html">
+    <meta property="og:image" content="https://padarialeticia.com/images/paes.jpeg">
+
+    <link rel="icon" href="images/Favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link
-        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"
-        rel="stylesheet">
-
-    <!-- FONT AWESOME -->
-    <link rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-    <!-- CSS PRINCIPAL -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-
-    <!-- CSS EXCLUSIVO DA HISTÓRIA -->
+    <link rel="stylesheet" href="home.css">
     <link rel="stylesheet" href="historia.css">
 </head>
 
-<body class="history-page">
+<body class="home-page history-page">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-    <main>
+    <main id="conteudo">
 
-        <!-- DESTAQUE PRINCIPAL -->
-        <section class="history-hero">
+        <!-- CAPA -->
+        <section class="home-hero">
+            <div class="home-hero-overlay"></div>
 
-            <!-- CABEÇALHO INTEGRADO AO BANNER — PADRÃO DA PÁGINA INICIAL -->
             <header class="site-header">
                 <div class="container header">
-
-                    <!-- LOGO À ESQUERDA -->
-                    <a class="logo" href="index.html"
-                        aria-label="Padaria Letícia - Página inicial">
-                        <img src="images/Logo.png"
-                            alt="Padaria Letícia desde 1996">
+                    <a class="logo" href="index.html" aria-label="Padaria Letícia - Página inicial">
+                        <img src="images/Logo.png" alt="Padaria Letícia desde 1996">
                     </a>
 
-                    <!-- NAVEGAÇÃO À DIREITA -->
                     <div class="header-navigation" id="menu-mobile">
-
                         <nav class="nav-left" aria-label="Navegação principal">
                             <a href="index.html">Início</a>
                             <a href="historia.html" aria-current="page">Nossa história</a>
                             <a href="produtos.html">Produtos</a>
                         </nav>
-
                         <nav class="nav-right" aria-label="Navegação complementar">
-                            <a href="index.html#galeria">Galeria</a>
                             <a href="index.html#avaliacoes">Avaliações</a>
                             <a href="index.html#localizacao">Visite-nos</a>
                             <a href="contato.html">Contato</a>
-                            <a href="https://pages.padarialeticia.com/"
-                                target="_blank" rel="noopener noreferrer">
-                                Para empresas
-                            </a>
+                            <a class="nav-cta" href="https://pages.padarialeticia.com/" target="_blank" rel="noopener noreferrer">Para empresas</a>
                         </nav>
-
                     </div>
 
-                    <!-- BOTÃO DO MENU MOBILE -->
-                    <button class="menu" type="button"
-                        aria-label="Abrir menu"
-                        aria-expanded="false"
-                        aria-controls="menu-mobile">
+                    <button class="menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">
                         <i class="fa-solid fa-bars" aria-hidden="true"></i>
                     </button>
-
                 </div>
             </header>
 
-            <div class="history-hero-overlay"></div>
-
-            <div class="container history-hero-content">
-
-                <span class="history-kicker">
-                    Uma história construída com dedicação
-                </span>
-
-                <h1>
-                    Nossa história
-                </h1>
-
-                <p>
-                    Três décadas de trabalho, tradição e carinho,
-                    fazendo parte da vida de Belo Horizonte.
-                </p>
-
-                <p class="history-hours">
-                    <i class="fa-regular fa-clock" aria-hidden="true"></i>
-                    Todos os dias, das 06h às 21h
-                </p>
-
-                <a href="#nossa-trajetoria"
-                    class="history-hero-link">
-
-                    Conheça nossa trajetória
-
-                    <i class="fa-solid fa-arrow-down"></i>
-
-                </a>
-
-            </div>
-
-        </section>
-
-        <!-- ANIVERSÁRIO DE 30 ANOS -->
-        <section class="history-anniversary">
-
-            <div class="container">
-
-                <div class="history-anniversary-content">
-
-                    <div class="history-anniversary-number">
-                        <span>30</span>
-                        <small>ANOS</small>
-                    </div>
-
-                    <div class="history-anniversary-text">
-
-                        <span>1996 — 2026</span>
-
-                        <h2>
-                            Uma história que merece ser celebrada!
-                        </h2>
-
-                        <p>
-                            São 30 anos de portas abertas, dedicação
-                            e momentos compartilhados com nossos clientes.
-                        </p>
-
-                    </div>
-
-                    <div class="history-anniversary-icon">
-                        <i class="fa-solid fa-cake-candles"></i>
-                    </div>
-
+            <div class="container home-hero-content">
+                <span class="home-eyebrow">Uma história construída com dedicação</span>
+                <h1>Nossa história</h1>
+                <p>Três décadas de trabalho, tradição e carinho, fazendo parte da vida de Belo Horizonte.</p>
+                <p class="history-hours"><i class="fa-regular fa-clock" aria-hidden="true"></i> Todos os dias, das 06h às 21h</p>
+                <div class="home-hero-buttons">
+                    <a href="#nossa-trajetoria" class="home-btn home-btn-outline">Conheça nossa trajetória <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
                 </div>
-
             </div>
-
         </section>
 
-        <!-- NOSSA TRAJETÓRIA -->
-        <section class="history-section" id="nossa-trajetoria">
+        <!-- 30 ANOS -->
+        <section class="history-anniversary">
+            <div class="container history-anniversary-content">
+                <div class="history-anniversary-number"><span>30</span><small>ANOS</small></div>
+                <div class="history-anniversary-text">
+                    <span>1996 — 2026</span>
+                    <h2>Uma história que merece ser celebrada!</h2>
+                    <p>São 30 anos de portas abertas, dedicação e momentos compartilhados com nossos clientes.</p>
+                </div>
+            </div>
+        </section>
 
+        <!-- TRAJETÓRIA -->
+        <section class="history-section section-padding" id="nossa-trajetoria">
             <div class="container">
-
-                <div class="history-intro">
-
-                    <span class="history-label">
-                        De geração em geração
-                    </span>
-
-                    <h2>
-                        Uma história de família, trabalho e dedicação
-                    </h2>
-
-                    <p>
-                        Tudo começou com um sonho. Com coragem,
-                        determinação e muito trabalho, esse sonho
-                        se transformou em uma história de 30 anos.
-                    </p>
-
+                <div class="home-section-heading">
+                    <span class="home-section-tag">De geração em geração</span>
+                    <h2>Uma história de família, trabalho e dedicação</h2>
+                    <p>Tudo começou com um sonho. Com coragem, determinação e muito trabalho, esse sonho se transformou em uma história de 30 anos.</p>
                 </div>
 
                 <div class="history-story">
-
                     <div class="history-photo">
-
-                        <img
-                            src="images/historia.jpeg"
-                            alt="Imagem da história da Padaria Letícia"
-                            loading="lazy">
-
+                        <img src="images/historia.jpeg" alt="Fachada da Padaria Letícia em Belo Horizonte" loading="lazy" decoding="async">
                         <div class="history-photo-caption">
-
-                            <i class="fa-solid fa-heart"></i>
-
-                            <span>
-                                30 anos fazendo parte de Belo Horizonte
-                            </span>
-
+                            <i class="fa-solid fa-heart" aria-hidden="true"></i>
+                            <span>30 anos fazendo parte de Belo Horizonte</span>
                         </div>
-
                     </div>
 
                     <div class="history-text">
-
-                        <span class="history-label">
-                            Nossa origem
-                        </span>
-
-                        <h3>
-                            Um sonho que se tornou realidade
-                        </h3>
-
-                        <p class="history-opening">
-                            Em 2026, a Padaria Letícia celebra
-                            30 anos de história!
-                        </p>
-
-                        <p>
-                            Nossa trajetória começou em Belo Horizonte,
-                            a partir do sonho de dois irmãos, João Moreira
-                            e José Moreira, que vieram de São Paulo
-                            trazendo na bagagem coragem, determinação
-                            e vontade de vencer.
-                        </p>
-
-                        <p>
-                            Foram anos de luta, dedicação e trabalho
-                            para transformar esse sonho em realidade.
-                            Assim nasceu uma história construída com
-                            esforço, perseverança e amor pelo que fazemos.
-                        </p>
-
-                        <p>
-                            Ao longo dessas três décadas, nossa padaria
-                            passou por transformações, cresceu e conquistou
-                            seu espaço, mantendo o compromisso com a
-                            tradição e o carinho de sempre.
-                        </p>
-
+                        <span class="home-section-tag">Nossa origem</span>
+                        <h3>Um sonho que se tornou realidade</h3>
+                        <p class="history-opening">Em 2026, a Padaria Letícia celebra 30 anos de história!</p>
+                        <p>Nossa trajetória começou em Belo Horizonte, a partir do sonho de dois irmãos, João Moreira e José Moreira, que vieram de São Paulo trazendo na bagagem coragem, determinação e vontade de vencer.</p>
+                        <p>Foram anos de luta, dedicação e trabalho para transformar esse sonho em realidade. Assim nasceu uma história construída com esforço, perseverança e amor pelo que fazemos.</p>
+                        <p>Ao longo dessas três décadas, nossa padaria passou por transformações, cresceu e conquistou seu espaço, mantendo o compromisso com a tradição e o carinho de sempre.</p>
                     </div>
-
                 </div>
-
             </div>
-
         </section>
 
-        <!-- O CUIDADO EM CADA ETAPA -->
-        <section class="history-work">
-
+        <!-- CUIDADO EM CADA ETAPA -->
+        <section class="history-work section-padding">
             <div class="container">
-
-                <div class="history-intro">
-
-                    <span class="history-label">
-                        Por trás de cada produto
-                    </span>
-
-                    <h2>
-                        O cuidado que faz parte da nossa história
-                    </h2>
-
-                    <p>
-                        Nossa trajetória também é feita de dedicação diária,
-                        atenção aos detalhes e trabalho em cada etapa do preparo.
-                    </p>
-
+                <div class="home-section-heading">
+                    <span class="home-section-tag">Por trás de cada produto</span>
+                    <h2>O cuidado que faz parte da nossa história</h2>
+                    <p>Nossa trajetória também é feita de dedicação diária, atenção aos detalhes e trabalho em cada etapa do preparo.</p>
                 </div>
 
                 <div class="history-work-grid">
-
                     <article class="history-work-card">
-
-                        <div class="history-work-image">
-
-                            <img
-                                src="images/massa.jfif"
-                                alt="Mãos preparando a massa dos pães"
-                                loading="lazy">
-
-                        </div>
-
+                        <img src="images/massa.jfif" alt="Mãos preparando a massa dos pães" loading="lazy" decoding="async">
                         <div class="history-work-caption">
-
                             <span>Dedicação no preparo</span>
-
-                            <h3>
-                                O cuidado começa na massa
-                            </h3>
-
-                            <p>
-                                Cada etapa do preparo merece atenção e carinho.
-                            </p>
-
+                            <h3>O cuidado começa na massa</h3>
+                            <p>Cada etapa do preparo merece atenção e carinho.</p>
                         </div>
-
                     </article>
-
                     <article class="history-work-card">
-
-                        <div class="history-work-image">
-
-                            <img
-                                src="images/preparando.jfif"
-                                alt="Preparação dos pães antes de irem ao forno"
-                                loading="lazy">
-
-                        </div>
-
+                        <img src="images/preparando.jfif" alt="Preparação dos pães antes de irem ao forno" loading="lazy" decoding="async">
                         <div class="history-work-caption">
-
                             <span>Trabalho diário</span>
-
-                            <h3>
-                                Uma rotina feita de dedicação
-                            </h3>
-
-                            <p>
-                                O trabalho de cada dia ajuda a manter viva
-                                a tradição da Padaria Letícia.
-                            </p>
-
+                            <h3>Uma rotina feita de dedicação</h3>
+                            <p>O trabalho de cada dia ajuda a manter viva a tradição da Padaria Letícia.</p>
                         </div>
-
                     </article>
-
                 </div>
-
             </div>
-
         </section>
 
-        <!-- PARTICIPAÇÃO DO AMARILDO -->
+        <!-- AMARILDO -->
         <section class="history-highlight">
-
-            <div class="container">
-
-                <div class="history-highlight-content">
-
-                    <div class="history-highlight-icon">
-                        <i class="fa-solid fa-handshake"></i>
-                    </div>
-
-                    <div class="history-highlight-text">
-
-                        <span class="history-label">
-                            Pessoas que fazem a diferença
-                        </span>
-
-                        <h2>
-                            Uma história construída por muitas mãos
-                        </h2>
-
-                        <p>
-                            É impossível contar essa história sem destacar
-                            o sobrinho Amarildo Marques, que, com anos
-                            de dedicação à frente da administração,
-                            foi fundamental para levar a Padaria Letícia
-                            a um novo patamar.
-                        </p>
-
-                        <p>
-                            Seu compromisso, sua responsabilidade e seu
-                            cuidado com os clientes e colaboradores
-                            também fazem parte dessa construção.
-                        </p>
-
-                    </div>
-
+            <div class="container history-highlight-content">
+                <div class="history-highlight-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+                <div>
+                    <span class="home-section-tag">Pessoas que fazem a diferença</span>
+                    <h2>Uma história construída por muitas mãos</h2>
+                    <p>É impossível contar essa história sem destacar o sobrinho Amarildo Marques, que, com anos de dedicação à frente da administração, foi fundamental para levar a Padaria Letícia a um novo patamar.</p>
+                    <p>Seu compromisso, sua responsabilidade e seu cuidado com os clientes e colaboradores também fazem parte dessa construção.</p>
                 </div>
-
             </div>
-
         </section>
 
-        <!-- NOSSA ESSÊNCIA -->
-        <section class="history-moments">
-
+        <!-- ESSÊNCIA -->
+        <section class="history-moments section-padding">
             <div class="container">
-
-                <div class="history-intro">
-
-                    <span class="history-label">
-                        Nossa essência
-                    </span>
-
-                    <h2>
-                        Muito mais que uma padaria
-                    </h2>
-
-                    <p>
-                        São pequenos momentos que, juntos,
-                        constroem uma grande história.
-                    </p>
-
+                <div class="home-section-heading">
+                    <span class="home-section-tag">Nossa essência</span>
+                    <h2>Muito mais que uma padaria</h2>
+                    <p>São pequenos momentos que, juntos, constroem uma grande história.</p>
                 </div>
 
                 <div class="history-values">
-
                     <article class="history-value-card">
-
-                        <div class="history-value-icon">
-                            <i class="fa-solid fa-bread-slice"></i>
-                        </div>
-
+                        <div class="history-value-icon"><i class="fa-solid fa-bread-slice" aria-hidden="true"></i></div>
                         <h3>Tradição</h3>
-
-                        <p>
-                            O carinho de sempre e o compromisso
-                            com a nossa história.
-                        </p>
-
+                        <p>O carinho de sempre e o compromisso com a nossa história.</p>
                     </article>
-
                     <article class="history-value-card">
-
-                        <div class="history-value-icon">
-                            <i class="fa-solid fa-medal"></i>
-                        </div>
-
+                        <div class="history-value-icon"><i class="fa-solid fa-medal" aria-hidden="true"></i></div>
                         <h3>Qualidade</h3>
-
-                        <p>
-                            Dedicação diária e cuidado em cada
-                            detalhe do nosso trabalho.
-                        </p>
-
+                        <p>Dedicação diária e cuidado em cada detalhe do nosso trabalho.</p>
                     </article>
-
                     <article class="history-value-card">
-
-                        <div class="history-value-icon">
-                            <i class="fa-solid fa-heart"></i>
-                        </div>
-
+                        <div class="history-value-icon"><i class="fa-solid fa-heart" aria-hidden="true"></i></div>
                         <h3>Carinho</h3>
-
-                        <p>
-                            Atenção e cuidado em cada atendimento,
-                            todos os dias.
-                        </p>
-
+                        <p>Atenção e cuidado em cada atendimento, todos os dias.</p>
                     </article>
-
                 </div>
-
             </div>
-
         </section>
 
         <!-- AGRADECIMENTO -->
         <section class="history-thanks">
-
-            <div class="history-thanks-overlay"></div>
-
             <div class="container history-thanks-content">
-
-                <i class="fa-solid fa-heart history-thanks-heart"></i>
-
+                <i class="fa-solid fa-heart history-thanks-heart" aria-hidden="true"></i>
                 <span>Nosso muito obrigado!</span>
-
-                <h2>
-                    Essa história também é sua.
-                </h2>
-
-                <p>
-                    São 30 anos de portas abertas, de pão quentinho
-                    saindo do forno, de bolo com gostinho de casa,
-                    de encontros, carinho e relacionamentos
-                    construídos diariamente com nossos clientes.
-                </p>
-
-                <p>
-                    Mais do que uma padaria, somos uma história
-                    de família, trabalho e dedicação que se renova
-                    a cada dia.
-                </p>
-
-                <p class="history-thanks-final">
-                    Obrigado, Belo Horizonte, por fazer parte
-                    da nossa história e por caminhar conosco
-                    ao longo desses 30 anos!
-                </p>
-
-                <h3>
-                    Padaria Letícia — 30 anos de tradição familiar.
-                </h3>
-
-                <a href="produtos.html" class="btn btn-red">
-
-                    Conheça nossos produtos
-
-                    <i class="fa-solid fa-arrow-right"></i>
-
-                </a>
-
+                <h2>Essa história também é sua.</h2>
+                <p>São 30 anos de portas abertas, de pão quentinho saindo do forno, de bolo com gostinho de casa, de encontros, carinho e relacionamentos construídos diariamente com nossos clientes.</p>
+                <p>Mais do que uma padaria, somos uma história de família, trabalho e dedicação que se renova a cada dia.</p>
+                <p class="history-thanks-final">Obrigado, Belo Horizonte, por fazer parte da nossa história e por caminhar conosco ao longo desses 30 anos!</p>
+                <h3>Padaria Letícia — 30 anos de tradição familiar.</h3>
+                <a href="produtos.html" class="home-btn home-btn-primary">Conheça nossos produtos <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
             </div>
-
         </section>
-
     </main>
 
-    <!-- RODAPÉ — MESMA ESTRUTURA E INFORMAÇÕES DA PÁGINA INICIAL -->
+    <!-- RODAPÉ -->
     <footer class="home-footer">
-
         <div class="container home-footer-grid">
-
             <div class="home-footer-brand">
-
-                <a href="index.html" aria-label="Voltar ao início">
-                    <img src="images/Logo.png" alt="Padaria Letícia">
-                </a>
-
-                <p>
-                    Mais de 30 anos de tradição, carinho e sabor
-                    em Belo Horizonte.
-                </p>
-
+                <a href="index.html" aria-label="Voltar ao início"><img src="images/Logo.png" alt="Padaria Letícia"></a>
+                <p>Mais de 30 anos de tradição, carinho e sabor em Belo Horizonte.</p>
             </div>
 
             <div class="home-footer-links">
-
                 <h3>Navegação</h3>
-
                 <a href="index.html">Início</a>
                 <a href="historia.html" aria-current="page">Nossa história</a>
                 <a href="produtos.html">Produtos</a>
                 <a href="index.html#galeria">Galeria</a>
                 <a href="contato.html">Contato</a>
-
-                <a href="https://pages.padarialeticia.com/"
-                    target="_blank" rel="noopener noreferrer">
-                    Para empresas
-                </a>
-
+                <a href="https://pages.padarialeticia.com/" target="_blank" rel="noopener noreferrer">Para empresas</a>
             </div>
 
             <div class="home-footer-contact">
-
                 <h3>Fale conosco</h3>
-
                 <p>Avenida Elias Antônio Issa, 1048</p>
                 <p>Bairro Letícia - Belo Horizonte - MG</p>
                 <p>Todos os dias, das 06h às 21h</p>
-
-                <a href="tel:+553134583666">
-                    (31) 3458-3666
-                </a>
-
+                <a href="tel:+553134583666">(31) 3458-3666</a>
             </div>
 
             <div class="home-footer-social">
-
                 <h3>Acompanhe</h3>
-
-                <a href="https://www.instagram.com/padaria_leticia_/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Instagram da Padaria Letícia">
-
-                    <i class="fa-brands fa-instagram"
-                        aria-hidden="true"></i>
-
-                    Instagram
-
-                </a>
-
-                <a href="https://wa.me/553134583666"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="WhatsApp da Padaria Letícia">
-
-                    <i class="fa-brands fa-whatsapp"
-                        aria-hidden="true"></i>
-
-                    WhatsApp
-
-                </a>
-
+                <a href="https://www.instagram.com/padaria_leticia_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Padaria Letícia"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</a>
+                <a href="https://wa.me/553134583666" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Padaria Letícia"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
             </div>
-
         </div>
 
         <div class="home-footer-bottom">
-
             <div class="container">
-
-                <p>
-                    © <span id="current-year">2026</span> Padaria Letícia.
-                    Todos os direitos reservados.
-                </p>
-
+                <p>© <span id="current-year">2026</span> Padaria Letícia. Todos os direitos reservados.</p>
                 <p>Tradição familiar desde 1996.</p>
-
             </div>
-
         </div>
-
     </footer>
 
-    <!-- INSTAGRAM FLUTUANTE -->
-    <a href="https://www.instagram.com/padaria_leticia_/"
-        class="home-instagram-float"
-        target="_blank" rel="noopener noreferrer"
-        aria-label="Acompanhe a Padaria Letícia no Instagram">
-            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+    <!-- WHATSAPP FLUTUANTE -->
+    <a href="https://wa.me/553134583666?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Padaria%20Let%C3%ADcia." class="home-whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
     </a>
 
-    <!-- WHATSAPP FLUTUANTE: PADRÃO DA PÁGINA INICIAL -->
-    <a href="https://wa.me/553134583666"
-        class="home-whatsapp-float"
-        target="_blank" rel="noopener noreferrer"
-        aria-label="Entre em contato pelo WhatsApp">
-            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
-    </a>
-
-    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
-
     <script>
-        const yearElement = document.getElementById("current-year");
-
-        if (yearElement) {
-            yearElement.textContent = new Date().getFullYear();
-        }
+        var y = document.getElementById("current-year");
+        if (y) y.textContent = new Date().getFullYear();
     </script>
-
 </body>
 </html>
