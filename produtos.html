@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Produtos | Padaria Letícia</title>
+    <title>Produtos: pães, bolos, doces e salgados | Padaria Letícia</title>
     <meta name="description" content="Conheça os produtos da Padaria Letícia: pães, bolos, doces, roscas, salgados e bebidas. Tradição familiar em Belo Horizonte desde 1996.">
     <meta name="theme-color" content="#6b1820">
     <meta name="author" content="Padaria Letícia">
@@ -11,10 +11,17 @@
 
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
-    <meta property="og:title" content="Produtos | Padaria Letícia">
+    <meta property="og:site_name" content="Padaria Letícia">
+    <meta property="og:title" content="Produtos: pães, bolos, doces e salgados | Padaria Letícia">
     <meta property="og:description" content="Conheça um pouco dos sabores e produtos da Padaria Letícia.">
     <meta property="og:url" content="https://padarialeticia.com/produtos.html">
+    <!-- CONFIRMAR: o arquivo é paes.jpeg ou paes.jpg? Use o mesmo nome em todas as páginas e nos arquivos .css -->
     <meta property="og:image" content="https://padarialeticia.com/images/paes.jpeg">
+    <meta property="og:image:alt" content="Pães da Padaria Letícia">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Produtos: pães, bolos, doces e salgados | Padaria Letícia">
+    <meta name="twitter:description" content="Conheça um pouco dos sabores e produtos da Padaria Letícia.">
+    <meta name="twitter:image" content="https://padarialeticia.com/images/paes.jpeg">
 
     <link rel="icon" href="images/Favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,6 +31,17 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="home.css">
     <link rel="stylesheet" href="produtos.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://padarialeticia.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Produtos", "item": "https://padarialeticia.com/produtos.html" }
+        ]
+    }
+    </script>
 </head>
 
 <body class="home-page products-page">
@@ -37,19 +55,19 @@
 
             <header class="site-header">
                 <div class="container header">
-                    <a class="logo" href="index.html" aria-label="Padaria Letícia - Página inicial">
+                    <a class="logo" href="/" aria-label="Padaria Letícia - Página inicial">
                         <img src="images/Logo.png" alt="Padaria Letícia desde 1996">
                     </a>
 
                     <div class="header-navigation" id="menu-mobile">
                         <nav class="nav-left" aria-label="Navegação principal">
-                            <a href="index.html">Início</a>
+                            <a href="/">Início</a>
                             <a href="historia.html">Nossa história</a>
                             <a href="produtos.html" aria-current="page">Produtos</a>
                         </nav>
                         <nav class="nav-right" aria-label="Navegação complementar">
-                            <a href="index.html#avaliacoes">Avaliações</a>
-                            <a href="index.html#localizacao">Visite-nos</a>
+                            <a href="/#avaliacoes">Avaliações</a>
+                            <a href="/#localizacao">Visite-nos</a>
                             <a href="contato.html">Contato</a>
                             <a class="nav-cta" href="https://pages.padarialeticia.com/" target="_blank" rel="noopener noreferrer">Para empresas</a>
                         </nav>
@@ -66,7 +84,8 @@
                 <h1 id="products-title">Sabores que fazem parte da sua história.</h1>
                 <p>Tradição, cuidado e variedade para acompanhar os momentos simples e especiais do seu dia.</p>
                 <div class="home-hero-buttons">
-                    <a href="#categorias" class="home-btn home-btn-primary">Conheça nossos produtos</a>
+                    <a href="#categorias" class="home-btn home-btn-primary">Ver categorias</a>
+                    <a href="/#localizacao" class="home-btn home-btn-outline">Como chegar</a>
                 </div>
                 <p class="products-hours"><i class="fa-regular fa-clock" aria-hidden="true"></i> Todos os dias, das 06h às 21h</p>
             </div>
@@ -107,7 +126,7 @@
                         <div class="products-card-caption"><h3>Pães fresquinhos</h3><p>Clássicos que fazem parte da rotina.</p></div>
                     </article>
                     <article class="products-card">
-                        <img src="images/paes1.jpg" alt="Pães especiais da Padaria Letícia" loading="lazy" decoding="async">
+                        <img src="images/paes1.jpg" alt="Pães especiais da Padaria Letícia" loading="lazy" decoding="async" width="1500" height="1000">
                         <div class="products-card-caption"><h3>Pães especiais</h3><p>Variedade e sabor para diferentes momentos.</p></div>
                     </article>
                     <article class="products-card">
@@ -255,7 +274,7 @@
                 <h2>O carinho de sempre, em cada detalhe.</h2>
                 <p>Há mais de 30 anos fazendo parte dos momentos de Belo Horizonte. Venha nos visitar ou fale com a gente pelo WhatsApp.</p>
                 <div class="products-closing-buttons">
-                    <a href="index.html#localizacao" class="home-btn home-btn-primary">Visite-nos</a>
+                    <a href="/#localizacao" class="home-btn home-btn-primary">Visite-nos</a>
                     <a href="https://wa.me/553134583666?text=Ol%C3%A1!%20Vi%20os%20produtos%20no%20site%20da%20Padaria%20Let%C3%ADcia." target="_blank" rel="noopener noreferrer" class="home-btn home-btn-whatsapp">
                         <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Fale pelo WhatsApp
                     </a>
@@ -268,16 +287,16 @@
     <footer class="home-footer">
         <div class="container home-footer-grid">
             <div class="home-footer-brand">
-                <a href="index.html" aria-label="Voltar ao início"><img src="images/Logo.png" alt="Padaria Letícia"></a>
+                <a href="/" aria-label="Voltar ao início"><img src="images/Logo.png" alt="Padaria Letícia" loading="lazy" decoding="async"></a>
                 <p>Mais de 30 anos de tradição, carinho e sabor em Belo Horizonte.</p>
             </div>
 
             <div class="home-footer-links">
                 <h3>Navegação</h3>
-                <a href="index.html">Início</a>
+                <a href="/">Início</a>
                 <a href="historia.html">Nossa história</a>
                 <a href="produtos.html" aria-current="page">Produtos</a>
-                <a href="index.html#galeria">Galeria</a>
+                <a href="/#galeria">Galeria</a>
                 <a href="contato.html">Contato</a>
                 <a href="https://pages.padarialeticia.com/" target="_blank" rel="noopener noreferrer">Para empresas</a>
             </div>
