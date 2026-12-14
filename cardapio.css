@@ -11,29 +11,32 @@
 /* Texto só para leitores de tela */
 .cardapio-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
-/* Barra de busca e categorias (fica fixa ao rolar) */
-.cardapio-toolbar { position: sticky; top: 0; z-index: 90; padding: 14px 0 12px; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--border); box-shadow: 0 4px 14px rgba(57,45,38,.06); }
-.cardapio-toolbar .container { display: flex; flex-direction: column; gap: 12px; }
-.cardapio-busca { position: relative; }
+/* Busca (rola junto com a página) */
+.cardapio-toolbar { padding: 18px 0 14px; background: #fff; }
+.cardapio-busca { position: relative; max-width: 640px; margin-inline: auto; }
 .cardapio-busca i { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
-.cardapio-busca input { width: 100%; min-height: 48px; padding: 12px 16px 12px 44px; border: 1px solid var(--border); border-radius: 6px; background: #fff; color: var(--text); font: 500 .95rem "DM Sans", sans-serif; }
-.cardapio-busca input:focus { outline: 3px solid var(--blue-ink); outline-offset: 1px; border-color: var(--blue-ink); }
-.cardapio-chips { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
-.cardapio-chips a { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; padding: 9px 15px; border: 1px solid var(--border); border-radius: 999px; background: #fff; color: var(--brown); font-size: .86rem; font-weight: 700; white-space: nowrap; transition: background-color .2s, color .2s, border-color .2s; }
+.cardapio-busca input { width: 100%; min-height: 52px; padding: 12px 16px 12px 46px; border: 1px solid var(--border); border-radius: 999px; background: var(--paper); color: var(--text); font: 500 1rem "DM Sans", sans-serif; }
+.cardapio-busca input:focus { outline: 3px solid var(--blue-ink); outline-offset: 1px; border-color: var(--blue-ink); background: #fff; }
+
+/* Categorias (barra fixa ao rolar) */
+.cardapio-chipsbar { position: sticky; top: 0; z-index: 90; padding: 10px 0; background: rgba(255,255,255,.97); border-bottom: 1px solid var(--border); box-shadow: 0 4px 14px rgba(57,45,38,.06); }
+.cardapio-chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.cardapio-chips::-webkit-scrollbar { display: none; }
+.cardapio-chips a { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 10px 16px; border: 1px solid var(--border); border-radius: 999px; background: #fff; color: var(--brown); font-size: .9rem; font-weight: 700; white-space: nowrap; transition: background-color .2s, color .2s, border-color .2s; }
 .cardapio-chips a i { color: var(--blue-ink); transition: color .2s; }
-.cardapio-chips a:hover { background: var(--red); border-color: var(--red); color: #fff; }
-.cardapio-chips a:hover i { color: #fff; }
+.cardapio-chips a:hover, .cardapio-chips a.ativo { background: var(--red); border-color: var(--red); color: #fff; }
+.cardapio-chips a:hover i, .cardapio-chips a.ativo i { color: #fff; }
 
 /* Aviso */
 .cardapio-aviso { background: var(--paper); border-bottom: 1px solid var(--border); }
-.cardapio-aviso p { margin: 0; padding: 14px 0; color: var(--muted); font-size: .9rem; line-height: 1.55; }
+.cardapio-aviso p { margin: 0; padding: 14px 0; color: var(--muted); font-size: .92rem; line-height: 1.55; }
 .cardapio-aviso i { margin-right: 6px; color: var(--blue-ink); }
 .cardapio-aviso a { color: var(--red); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
 
 .cardapio-vazio { margin: 0; padding: 60px 20px; text-align: center; color: var(--muted); }
 
 /* Categorias */
-.home-page .cardapio-categoria[id] { scroll-margin-top: 150px; }
+.home-page .cardapio-categoria[id] { scroll-margin-top: 78px; }
 .cardapio-page .cardapio-categoria.section-padding { padding: 56px 0; background: #fff; }
 .cardapio-page .cardapio-categoria-alt.section-padding { background: var(--paper); }
 .cardapio-titulo { display: flex; align-items: center; gap: 18px; margin-bottom: 26px; }
@@ -42,12 +45,30 @@
 .cardapio-titulo p { margin: 0; color: var(--muted); font-size: .95rem; line-height: 1.5; }
 .cardapio-titulo .home-section-tag { margin-bottom: 4px; }
 
-/* Itens */
-.cardapio-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-.cardapio-item { display: flex; align-items: center; gap: 14px; min-width: 0; padding: 10px; border: 1px solid var(--border); border-radius: 10px; background: #fff; transition: transform .2s, box-shadow .2s, border-color .2s; }
-.cardapio-item:hover { transform: translateY(-2px); border-color: var(--blue); box-shadow: 0 8px 20px rgba(57,45,38,.08); }
-.cardapio-item img { flex: 0 0 78px; width: 78px; height: 78px; border-radius: 8px; object-fit: cover; background: var(--paper); }
-.cardapio-item span { color: var(--brown); font-weight: 700; font-size: .98rem; line-height: 1.35; }
+/* Itens: cartões com foto grande (como nos aplicativos de pedido) */
+.cardapio-lista { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.cardapio-lista > li { min-width: 0; display: flex; }
+.cardapio-item { position: relative; display: flex; flex-direction: column; width: 100%; padding: 0; overflow: hidden; border: 1px solid var(--border); border-radius: 12px; background: #fff; color: inherit; font: inherit; text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: transform .2s, box-shadow .2s, border-color .2s; }
+.cardapio-item img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; background: var(--paper); transition: transform .35s; }
+.cardapio-item span { flex: 1; display: flex; align-items: center; padding: 12px 14px 14px; color: var(--brown); font-weight: 700; font-size: 1rem; line-height: 1.35; border-top: 4px solid var(--blue); }
+.cardapio-item::after { content: "\f002"; font-family: "Font Awesome 6 Free"; font-weight: 900; position: absolute; top: 10px; right: 10px; display: flex; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; background: rgba(255,255,255,.92); color: var(--red); font-size: .85rem; box-shadow: 0 2px 8px rgba(0,0,0,.18); }
+.cardapio-item:hover { transform: translateY(-3px); border-color: var(--blue); box-shadow: 0 12px 26px rgba(57,45,38,.12); }
+.cardapio-item:hover img { transform: scale(1.04); }
+.cardapio-item:focus-visible { outline: 3px solid var(--blue-ink); outline-offset: 3px; }
+
+/* Foto ampliada */
+.cardapio-modal { width: min(92vw, 560px); max-height: 94vh; padding: 0; overflow: hidden; border: 0; border-radius: 16px; background: #fff; color: var(--text); }
+.cardapio-modal::backdrop { background: rgba(20,14,12,.82); }
+.cardapio-modal-foto { position: relative; background: var(--paper); }
+.cardapio-modal-foto img { display: block; width: 100%; max-height: 66vh; aspect-ratio: 1 / 1; object-fit: cover; }
+.cardapio-modal-fechar { position: absolute; z-index: 3; top: 10px; right: 10px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #fff; color: #222; font-size: 1.6rem; line-height: 1; cursor: pointer; box-shadow: 0 2px 10px rgba(0,0,0,.25); }
+.cardapio-modal-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(255,255,255,.92); color: var(--brown); font-size: 1rem; cursor: pointer; box-shadow: 0 2px 10px rgba(0,0,0,.25); }
+.cardapio-modal-ant { left: 10px; }
+.cardapio-modal-prox { right: 10px; }
+.cardapio-modal-fechar:focus-visible, .cardapio-modal-nav:focus-visible { outline: 3px solid var(--blue-ink); outline-offset: 2px; }
+.cardapio-modal-info { display: flex; flex-direction: column; gap: 14px; padding: 18px 20px 22px; }
+.cardapio-modal-info h3 { margin: 0; font-size: 1.5rem; line-height: 1.2; }
+.cardapio-modal-info .home-btn { width: 100%; }
 
 /* Chamada final */
 .cardapio-closing { position: relative; padding: 90px 0 80px; background: var(--paper); text-align: center; overflow: hidden; }
@@ -56,15 +77,28 @@
 .cardapio-closing p { margin: 0 auto 26px; max-width: 540px; color: var(--muted); }
 .cardapio-closing-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
-@media (max-width: 850px) {
-    .cardapio-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .cardapio-page .home-hero { min-height: 500px; }
+@media (max-width: 1000px) {
+    .cardapio-lista { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
-@media (max-width: 560px) {
-    .cardapio-lista { grid-template-columns: 1fr; gap: 10px; }
-    .cardapio-item img { flex-basis: 68px; width: 68px; height: 68px; }
-    .cardapio-titulo { gap: 14px; }
+@media (max-width: 850px) {
+    .cardapio-page .home-hero { min-height: 440px; }
+    .cardapio-page .home-hero-content { padding-bottom: 45px; }
+}
+@media (max-width: 680px) {
+    .cardapio-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .cardapio-page .cardapio-categoria.section-padding { padding: 40px 0; }
+    .cardapio-titulo { gap: 14px; margin-bottom: 20px; }
     .cardapio-icone { flex-basis: 52px; width: 52px; height: 52px; font-size: 1.25rem; }
+    .cardapio-item span { padding: 10px 11px 12px; font-size: .95rem; }
+    .cardapio-item::after { top: 8px; right: 8px; width: 32px; height: 32px; }
     .cardapio-closing-buttons .home-btn { width: 100%; }
-    .home-page .cardapio-categoria[id] { scroll-margin-top: 140px; }
+    .cardapio-modal { width: 94vw; }
+    .cardapio-modal-foto img { max-height: 56vh; }
+}
+@media (max-width: 340px) {
+    .cardapio-item span { font-size: .88rem; padding: 8px 9px 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .cardapio-item, .cardapio-item img { transition: none; }
+    .cardapio-item:hover { transform: none; }
 }

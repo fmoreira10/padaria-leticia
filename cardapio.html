@@ -93,7 +93,7 @@
             </div>
         </section>
 
-        <!-- BUSCA E CATEGORIAS -->
+        <!-- BUSCA -->
         <div class="cardapio-toolbar" id="itens">
             <div class="container">
                 <div class="cardapio-busca">
@@ -101,6 +101,12 @@
                     <label for="busca" class="cardapio-sr">Buscar no cardápio</label>
                     <input type="search" id="busca" placeholder="Buscar no cardápio (ex.: pão de queijo)" autocomplete="off">
                 </div>
+            </div>
+        </div>
+
+        <!-- CATEGORIAS (barra fixa ao rolar) -->
+        <div class="cardapio-chipsbar">
+            <div class="container">
                 <nav class="cardapio-chips" aria-label="Categorias do cardápio">
                     <a href="#paes"><i class="fa-solid fa-bread-slice" aria-hidden="true"></i> Pães</a>
                     <a href="#bolos"><i class="fa-solid fa-cake-candles" aria-hidden="true"></i> Bolos e tortas</a>
@@ -134,19 +140,19 @@
                     </div>
                 </div>
                 <ul class="cardapio-lista">
-                        <li class="cardapio-item"><img src="images/cardapio/pao-frances.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão francês</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-de-forma.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de forma</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-de-queijo.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de queijo</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-doce.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão doce</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-sovado.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão sovado</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-integral.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão integral</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-de-milho.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de milho</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-de-batata.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de batata</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-de-hamburguer.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de hambúrguer</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-de-cachorro-quente.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de cachorro-quente</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/baguete.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Baguete</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/broa-de-fuba.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Broa de fubá</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/bisnaguinha.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bisnaguinha</span></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão francês" data-img="images/cardapio/pao-frances.jpg"><img src="images/cardapio/pao-frances.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão francês</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão de forma" data-img="images/cardapio/pao-de-forma.jpg"><img src="images/cardapio/pao-de-forma.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão de forma</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão de queijo" data-img="images/cardapio/pao-de-queijo.jpg"><img src="images/cardapio/pao-de-queijo.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão de queijo</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão doce" data-img="images/cardapio/pao-doce.jpg"><img src="images/cardapio/pao-doce.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão doce</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão sovado" data-img="images/cardapio/pao-sovado.jpg"><img src="images/cardapio/pao-sovado.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão sovado</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão integral" data-img="images/cardapio/pao-integral.jpg"><img src="images/cardapio/pao-integral.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão integral</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão de milho" data-img="images/cardapio/pao-de-milho.jpg"><img src="images/cardapio/pao-de-milho.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão de milho</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão de batata" data-img="images/cardapio/pao-de-batata.jpg"><img src="images/cardapio/pao-de-batata.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão de batata</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão de hambúrguer" data-img="images/cardapio/pao-de-hamburguer.jpg"><img src="images/cardapio/pao-de-hamburguer.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão de hambúrguer</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão de cachorro-quente" data-img="images/cardapio/pao-de-cachorro-quente.jpg"><img src="images/cardapio/pao-de-cachorro-quente.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão de cachorro-quente</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Baguete" data-img="images/cardapio/baguete.jpg"><img src="images/cardapio/baguete.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Baguete</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Broa de fubá" data-img="images/cardapio/broa-de-fuba.jpg"><img src="images/cardapio/broa-de-fuba.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Broa de fubá</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Bisnaguinha" data-img="images/cardapio/bisnaguinha.jpg"><img src="images/cardapio/bisnaguinha.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Bisnaguinha</span></button></li>
                 </ul>
             </div>
         </section>
@@ -162,14 +168,14 @@
                     </div>
                 </div>
                 <ul class="cardapio-lista">
-                        <li class="cardapio-item"><img src="images/cardapio/bolo-de-cenoura.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo de cenoura</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/bolo-de-chocolate.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo de chocolate</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/bolo-de-fuba.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo de fubá</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/bolo-de-milho.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo de milho</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/bolo-de-laranja.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo de laranja</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/bolo-de-coco.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo de coco</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/bolo-formigueiro.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo formigueiro</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/tortas-doces.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Tortas doces</span></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Bolo de cenoura" data-img="images/cardapio/bolo-de-cenoura.jpg"><img src="images/cardapio/bolo-de-cenoura.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Bolo de cenoura</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Bolo de chocolate" data-img="images/cardapio/bolo-de-chocolate.jpg"><img src="images/cardapio/bolo-de-chocolate.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Bolo de chocolate</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Bolo de fubá" data-img="images/cardapio/bolo-de-fuba.jpg"><img src="images/cardapio/bolo-de-fuba.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Bolo de fubá</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Bolo de milho" data-img="images/cardapio/bolo-de-milho.jpg"><img src="images/cardapio/bolo-de-milho.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Bolo de milho</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Bolo de laranja" data-img="images/cardapio/bolo-de-laranja.jpg"><img src="images/cardapio/bolo-de-laranja.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Bolo de laranja</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Bolo de coco" data-img="images/cardapio/bolo-de-coco.jpg"><img src="images/cardapio/bolo-de-coco.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Bolo de coco</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Bolo formigueiro" data-img="images/cardapio/bolo-formigueiro.jpg"><img src="images/cardapio/bolo-formigueiro.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Bolo formigueiro</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Tortas doces" data-img="images/cardapio/tortas-doces.jpg"><img src="images/cardapio/tortas-doces.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Tortas doces</span></button></li>
                 </ul>
             </div>
         </section>
@@ -185,14 +191,14 @@
                     </div>
                 </div>
                 <ul class="cardapio-lista">
-                        <li class="cardapio-item"><img src="images/cardapio/sonho.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Sonho</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/rosquinha-doce.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Rosquinha doce</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/roscas.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Roscas</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/donuts.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Donuts</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/brigadeiro.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Brigadeiro</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/beijinho.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Beijinho</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pudim.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pudim</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/panetone.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Panetone</span></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Sonho" data-img="images/cardapio/sonho.jpg"><img src="images/cardapio/sonho.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Sonho</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Rosquinha doce" data-img="images/cardapio/rosquinha-doce.jpg"><img src="images/cardapio/rosquinha-doce.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Rosquinha doce</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Roscas" data-img="images/cardapio/roscas.jpg"><img src="images/cardapio/roscas.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Roscas</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Donuts" data-img="images/cardapio/donuts.jpg"><img src="images/cardapio/donuts.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Donuts</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Brigadeiro" data-img="images/cardapio/brigadeiro.jpg"><img src="images/cardapio/brigadeiro.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Brigadeiro</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Beijinho" data-img="images/cardapio/beijinho.jpg"><img src="images/cardapio/beijinho.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Beijinho</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pudim" data-img="images/cardapio/pudim.jpg"><img src="images/cardapio/pudim.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pudim</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Panetone" data-img="images/cardapio/panetone.jpg"><img src="images/cardapio/panetone.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Panetone</span></button></li>
                 </ul>
             </div>
         </section>
@@ -208,17 +214,17 @@
                     </div>
                 </div>
                 <ul class="cardapio-lista">
-                        <li class="cardapio-item"><img src="images/cardapio/coxinha.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Coxinha</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/empada.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Empada</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/esfirra.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Esfirra</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pastel-assado.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pastel assado</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pastel-frito.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pastel frito</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/enroladinho-de-salsicha.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Enroladinho de salsicha</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/quibe.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Quibe</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/risole.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Risole</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-de-batata-recheado.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de batata recheado</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/mini-pizza.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Mini pizza</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/torta-salgada.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Torta salgada</span></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Coxinha" data-img="images/cardapio/coxinha.jpg"><img src="images/cardapio/coxinha.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Coxinha</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Empada" data-img="images/cardapio/empada.jpg"><img src="images/cardapio/empada.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Empada</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Esfirra" data-img="images/cardapio/esfirra.jpg"><img src="images/cardapio/esfirra.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Esfirra</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pastel assado" data-img="images/cardapio/pastel-assado.jpg"><img src="images/cardapio/pastel-assado.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pastel assado</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pastel frito" data-img="images/cardapio/pastel-frito.jpg"><img src="images/cardapio/pastel-frito.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pastel frito</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Enroladinho de salsicha" data-img="images/cardapio/enroladinho-de-salsicha.jpg"><img src="images/cardapio/enroladinho-de-salsicha.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Enroladinho de salsicha</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Quibe" data-img="images/cardapio/quibe.jpg"><img src="images/cardapio/quibe.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Quibe</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Risole" data-img="images/cardapio/risole.jpg"><img src="images/cardapio/risole.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Risole</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão de batata recheado" data-img="images/cardapio/pao-de-batata-recheado.jpg"><img src="images/cardapio/pao-de-batata-recheado.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão de batata recheado</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Mini pizza" data-img="images/cardapio/mini-pizza.jpg"><img src="images/cardapio/mini-pizza.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Mini pizza</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Torta salgada" data-img="images/cardapio/torta-salgada.jpg"><img src="images/cardapio/torta-salgada.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Torta salgada</span></button></li>
                 </ul>
             </div>
         </section>
@@ -234,15 +240,15 @@
                     </div>
                 </div>
                 <ul class="cardapio-lista">
-                        <li class="cardapio-item"><img src="images/cardapio/misto-quente.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Misto-quente</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/misto-com-ovo.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Misto com ovo</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/sanduiche-natural.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Sanduíche natural</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-na-chapa.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão na chapa</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-com-manteiga.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão com manteiga</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-com-queijo.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão com queijo</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/pao-com-ovo.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão com ovo</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/queijo-quente.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Queijo quente</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/bauru.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bauru</span></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Misto-quente" data-img="images/cardapio/misto-quente.jpg"><img src="images/cardapio/misto-quente.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Misto-quente</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Misto com ovo" data-img="images/cardapio/misto-com-ovo.jpg"><img src="images/cardapio/misto-com-ovo.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Misto com ovo</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Sanduíche natural" data-img="images/cardapio/sanduiche-natural.jpg"><img src="images/cardapio/sanduiche-natural.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Sanduíche natural</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão na chapa" data-img="images/cardapio/pao-na-chapa.jpg"><img src="images/cardapio/pao-na-chapa.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão na chapa</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão com manteiga" data-img="images/cardapio/pao-com-manteiga.jpg"><img src="images/cardapio/pao-com-manteiga.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão com manteiga</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão com queijo" data-img="images/cardapio/pao-com-queijo.jpg"><img src="images/cardapio/pao-com-queijo.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão com queijo</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Pão com ovo" data-img="images/cardapio/pao-com-ovo.jpg"><img src="images/cardapio/pao-com-ovo.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Pão com ovo</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Queijo quente" data-img="images/cardapio/queijo-quente.jpg"><img src="images/cardapio/queijo-quente.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Queijo quente</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Bauru" data-img="images/cardapio/bauru.jpg"><img src="images/cardapio/bauru.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Bauru</span></button></li>
                 </ul>
             </div>
         </section>
@@ -258,13 +264,13 @@
                     </div>
                 </div>
                 <ul class="cardapio-lista">
-                        <li class="cardapio-item"><img src="images/cardapio/biscoito-de-polvilho.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Biscoito de polvilho</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/sequilhos.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Sequilhos</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/biscoito-amanteigado.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Biscoito amanteigado</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/bolacha-de-maisena.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolacha de maisena</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/bolacha-cream-cracker.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolacha cream cracker</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/cookies.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Cookies</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/biscoito-de-queijo.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Biscoito de queijo</span></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Biscoito de polvilho" data-img="images/cardapio/biscoito-de-polvilho.jpg"><img src="images/cardapio/biscoito-de-polvilho.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Biscoito de polvilho</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Sequilhos" data-img="images/cardapio/sequilhos.jpg"><img src="images/cardapio/sequilhos.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Sequilhos</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Biscoito amanteigado" data-img="images/cardapio/biscoito-amanteigado.jpg"><img src="images/cardapio/biscoito-amanteigado.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Biscoito amanteigado</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Bolacha de maisena" data-img="images/cardapio/bolacha-de-maisena.jpg"><img src="images/cardapio/bolacha-de-maisena.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Bolacha de maisena</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Bolacha cream cracker" data-img="images/cardapio/bolacha-cream-cracker.jpg"><img src="images/cardapio/bolacha-cream-cracker.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Bolacha cream cracker</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Cookies" data-img="images/cardapio/cookies.jpg"><img src="images/cardapio/cookies.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Cookies</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Biscoito de queijo" data-img="images/cardapio/biscoito-de-queijo.jpg"><img src="images/cardapio/biscoito-de-queijo.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Biscoito de queijo</span></button></li>
                 </ul>
             </div>
         </section>
@@ -280,15 +286,15 @@
                     </div>
                 </div>
                 <ul class="cardapio-lista">
-                        <li class="cardapio-item"><img src="images/cardapio/presunto.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Presunto</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/mucarela.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Muçarela</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/queijo-prato.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Queijo prato</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/mortadela.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Mortadela</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/peito-de-peru.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Peito de peru</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/requeijao.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Requeijão</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/manteiga.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Manteiga</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/margarina.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Margarina</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/cream-cheese.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Cream cheese</span></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Presunto" data-img="images/cardapio/presunto.jpg"><img src="images/cardapio/presunto.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Presunto</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Muçarela" data-img="images/cardapio/mucarela.jpg"><img src="images/cardapio/mucarela.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Muçarela</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Queijo prato" data-img="images/cardapio/queijo-prato.jpg"><img src="images/cardapio/queijo-prato.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Queijo prato</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Mortadela" data-img="images/cardapio/mortadela.jpg"><img src="images/cardapio/mortadela.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Mortadela</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Peito de peru" data-img="images/cardapio/peito-de-peru.jpg"><img src="images/cardapio/peito-de-peru.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Peito de peru</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Requeijão" data-img="images/cardapio/requeijao.jpg"><img src="images/cardapio/requeijao.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Requeijão</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Manteiga" data-img="images/cardapio/manteiga.jpg"><img src="images/cardapio/manteiga.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Manteiga</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Margarina" data-img="images/cardapio/margarina.jpg"><img src="images/cardapio/margarina.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Margarina</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Cream cheese" data-img="images/cardapio/cream-cheese.jpg"><img src="images/cardapio/cream-cheese.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Cream cheese</span></button></li>
                 </ul>
             </div>
         </section>
@@ -304,17 +310,17 @@
                     </div>
                 </div>
                 <ul class="cardapio-lista">
-                        <li class="cardapio-item"><img src="images/cardapio/cafe-expresso.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Café expresso</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/cafe-com-leite.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Café com leite</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/cappuccino.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Cappuccino</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/chocolate-quente.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Chocolate quente</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/achocolatado.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Achocolatado</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/leite.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Leite</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/suco-natural.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Suco natural</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/refrigerante.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Refrigerante</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/agua-mineral.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Água mineral</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/cha.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Chá</span></li>
-                        <li class="cardapio-item"><img src="images/cardapio/agua-de-coco.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Água de coco</span></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Café expresso" data-img="images/cardapio/cafe-expresso.jpg"><img src="images/cardapio/cafe-expresso.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Café expresso</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Café com leite" data-img="images/cardapio/cafe-com-leite.jpg"><img src="images/cardapio/cafe-com-leite.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Café com leite</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Cappuccino" data-img="images/cardapio/cappuccino.jpg"><img src="images/cardapio/cappuccino.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Cappuccino</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Chocolate quente" data-img="images/cardapio/chocolate-quente.jpg"><img src="images/cardapio/chocolate-quente.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Chocolate quente</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Achocolatado" data-img="images/cardapio/achocolatado.jpg"><img src="images/cardapio/achocolatado.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Achocolatado</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Leite" data-img="images/cardapio/leite.jpg"><img src="images/cardapio/leite.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Leite</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Suco natural" data-img="images/cardapio/suco-natural.jpg"><img src="images/cardapio/suco-natural.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Suco natural</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Refrigerante" data-img="images/cardapio/refrigerante.jpg"><img src="images/cardapio/refrigerante.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Refrigerante</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Água mineral" data-img="images/cardapio/agua-mineral.jpg"><img src="images/cardapio/agua-mineral.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Água mineral</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Chá" data-img="images/cardapio/cha.jpg"><img src="images/cardapio/cha.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Chá</span></button></li>
+                    <li><button type="button" class="cardapio-item" data-nome="Água de coco" data-img="images/cardapio/agua-de-coco.jpg"><img src="images/cardapio/agua-de-coco.jpg" alt="" width="600" height="600" loading="lazy" decoding="async"><span>Água de coco</span></button></li>
                 </ul>
             </div>
         </section>
@@ -334,6 +340,20 @@
             </div>
         </section>
     </main>
+
+    <!-- FOTO AMPLIADA -->
+    <dialog class="cardapio-modal" id="modal" aria-labelledby="modal-nome">
+        <button type="button" class="cardapio-modal-fechar" aria-label="Fechar">&times;</button>
+        <div class="cardapio-modal-foto">
+            <img id="modal-img" src="" alt="">
+            <button type="button" class="cardapio-modal-nav cardapio-modal-ant" aria-label="Item anterior"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+            <button type="button" class="cardapio-modal-nav cardapio-modal-prox" aria-label="Próximo item"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+        </div>
+        <div class="cardapio-modal-info">
+            <h3 id="modal-nome"></h3>
+            <a id="modal-wa" class="home-btn home-btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Perguntar pelo WhatsApp</a>
+        </div>
+    </dialog>
 
     <!-- RODAPÉ -->
     <footer class="home-footer">
@@ -402,7 +422,7 @@
                 var total = 0;
                 secoes.forEach(function (sec) {
                     var visiveis = 0;
-                    sec.querySelectorAll(".cardapio-item").forEach(function (li) {
+                    sec.querySelectorAll("li").forEach(function (li) {
                         var ok = !q || limpa(li.textContent).indexOf(q) !== -1;
                         li.hidden = !ok;
                         if (ok) visiveis++;
@@ -412,6 +432,69 @@
                 });
                 aviso.hidden = total !== 0;
             });
+        })();
+
+        // Foto ampliada ao tocar no item
+        (function () {
+            var modal = document.getElementById("modal");
+            if (!modal || typeof modal.showModal !== "function") return;
+            var img = document.getElementById("modal-img");
+            var nome = document.getElementById("modal-nome");
+            var wa = document.getElementById("modal-wa");
+            var lista = [], pos = 0;
+
+            function mostra(i) {
+                pos = (i + lista.length) % lista.length;
+                var b = lista[pos];
+                img.src = b.getAttribute("data-img");
+                img.alt = b.getAttribute("data-nome");
+                nome.textContent = b.getAttribute("data-nome");
+                wa.href = "https://wa.me/553134583666?text=" + encodeURIComponent("Olá! Gostaria de saber sobre: " + b.getAttribute("data-nome") + ".");
+            }
+            document.querySelectorAll(".cardapio-item").forEach(function (b) {
+                b.addEventListener("click", function () {
+                    lista = Array.prototype.filter.call(document.querySelectorAll(".cardapio-item"), function (x) { return !x.closest("[hidden]"); });
+                    mostra(lista.indexOf(b));
+                    modal.showModal();
+                });
+            });
+            modal.querySelector(".cardapio-modal-fechar").addEventListener("click", function () { modal.close(); });
+            modal.querySelector(".cardapio-modal-ant").addEventListener("click", function () { mostra(pos - 1); });
+            modal.querySelector(".cardapio-modal-prox").addEventListener("click", function () { mostra(pos + 1); });
+            modal.addEventListener("click", function (e) { if (e.target === modal) modal.close(); });
+            document.addEventListener("keydown", function (e) {
+                if (!modal.open) return;
+                if (e.key === "ArrowLeft") mostra(pos - 1);
+                if (e.key === "ArrowRight") mostra(pos + 1);
+            });
+            var x0 = null;
+            modal.addEventListener("touchstart", function (e) { x0 = e.changedTouches[0].clientX; }, { passive: true });
+            modal.addEventListener("touchend", function (e) {
+                if (x0 === null) return;
+                var dx = e.changedTouches[0].clientX - x0;
+                if (Math.abs(dx) > 50) mostra(pos + (dx < 0 ? 1 : -1));
+                x0 = null;
+            }, { passive: true });
+        })();
+
+        // Destaca a categoria que está na tela
+        (function () {
+            if (!("IntersectionObserver" in window)) return;
+            var barra = document.querySelector(".cardapio-chips");
+            var chips = {};
+            barra.querySelectorAll("a").forEach(function (a) { chips[a.getAttribute("href").slice(1)] = a; });
+            var obs = new IntersectionObserver(function (entradas) {
+                entradas.forEach(function (en) {
+                    if (!en.isIntersecting) return;
+                    Object.keys(chips).forEach(function (k) { chips[k].classList.remove("ativo"); chips[k].removeAttribute("aria-current"); });
+                    var c = chips[en.target.id];
+                    if (!c) return;
+                    c.classList.add("ativo");
+                    c.setAttribute("aria-current", "true");
+                    barra.scrollTo({ left: c.offsetLeft - barra.clientWidth / 2 + c.clientWidth / 2, behavior: "smooth" });
+                });
+            }, { rootMargin: "-40% 0px -55% 0px" });
+            document.querySelectorAll(".cardapio-categoria").forEach(function (s) { obs.observe(s); });
         })();
     </script>
 </body>
