@@ -1,0 +1,61 @@
+/* PADARIA LETÍCIA — CSS DA PÁGINA TRABALHE CONOSCO
+   Carregar depois de style.css e home.css. Cores e fontes vêm das variáveis do home.css. */
+
+.work-page [hidden] { display: none !important; }
+
+/* Capa */
+.work-page .home-hero { min-height: 560px; background-image: url("images/interno.jpeg"); background-position: center; }
+.work-page .work-hours { display: flex; align-items: center; gap: 9px; width: fit-content; margin: 24px 0 0; padding: 9px 14px; border: 1px solid rgba(255,255,255,.38); border-radius: 5px; background: rgba(20,15,12,.28); color: #fff; font-size: .9rem; font-weight: 600; line-height: 1.4; }
+.work-page .work-hours i { color: #f1d9c2; }
+
+/* Seção principal */
+.work-section { position: relative; background: var(--paper); }
+.work-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(28px, 5vw, 56px); align-items: start; }
+
+/* Coluna de informações */
+.work-info h2, .work-form-box h2 { margin: 0 0 14px; font-size: clamp(1.8rem, 3.2vw, 2.5rem); line-height: 1.2; }
+.work-info > p { margin: 0 0 26px; color: var(--muted); }
+.work-steps { list-style: none; margin: 0 0 26px; padding: 0; display: grid; gap: 14px; counter-reset: passo; }
+.work-steps li { position: relative; display: flex; gap: 16px; align-items: flex-start; padding: 18px; border: 1px solid var(--border); border-radius: 10px; background: #fff; counter-increment: passo; }
+.work-steps li::before { content: counter(passo); flex: 0 0 38px; display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; background: var(--blue-soft); color: var(--blue-ink); font: 700 1.05rem "Playfair Display", Georgia, serif; }
+.work-steps strong { display: block; margin-bottom: 2px; color: var(--brown); font-size: 1rem; }
+.work-steps span { color: var(--muted); font-size: .92rem; line-height: 1.55; }
+.work-direto { padding: 20px; border-radius: 10px; background: #fff; border: 1px solid var(--border); border-left: 5px solid var(--blue); }
+.work-direto h3 { margin: 0 0 6px; font: 700 1rem "DM Sans", sans-serif; color: var(--brown); }
+.work-direto p { margin: 0 0 14px; color: var(--muted); font-size: .92rem; line-height: 1.6; }
+.work-direto .home-btn { min-height: 44px; padding: 10px 18px; }
+
+/* Formulário */
+.work-form-box { padding: clamp(24px, 4vw, 40px); border: 1px solid var(--border); border-radius: 12px; background: #fff; box-shadow: 0 12px 34px rgba(57,45,38,.08); }
+.work-form-box > p { margin: 0 0 24px; color: var(--muted); font-size: .95rem; }
+.work-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 18px; }
+.work-field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.work-field-full { grid-column: 1 / -1; }
+.work-field label { color: var(--brown); font-size: .88rem; font-weight: 700; }
+.work-field input, .work-field select, .work-field textarea { width: 100%; min-height: 48px; padding: 12px 14px; border: 1px solid var(--border); border-radius: 6px; background: #fff; color: var(--text); font: 500 .95rem "DM Sans", sans-serif; }
+.work-field textarea { min-height: 150px; resize: vertical; line-height: 1.6; }
+.work-field input:focus, .work-field select:focus, .work-field textarea:focus { outline: 3px solid var(--blue-ink); outline-offset: 1px; border-color: var(--blue-ink); }
+.work-hint { color: var(--muted); font-size: .8rem; }
+.work-botcheck { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+.work-consent { display: flex; align-items: flex-start; gap: 12px; margin: 0 0 20px; padding: 14px; border-radius: 8px; background: var(--paper); }
+.work-consent input[type="checkbox"] { flex: 0 0 20px; width: 20px; height: 20px; min-height: 0; margin: 2px 0 0; padding: 0; accent-color: var(--red); }
+.work-consent label { color: var(--text); font-size: .88rem; line-height: 1.55; }
+
+.work-form .home-btn { width: 100%; }
+.work-privacy { display: flex; align-items: flex-start; gap: 8px; margin: 14px 0 0; color: var(--muted); font-size: .8rem; line-height: 1.5; }
+.work-privacy i { margin-top: 3px; color: var(--blue-ink); }
+
+/* Chamada final */
+.work-closing { position: relative; padding: 80px 0; background: var(--red-dark); color: #fff; text-align: center; overflow: hidden; }
+.work-closing .home-section-tag { color: #f1d9c2; }
+.work-page .work-closing h2 { margin: 6px 0 12px; color: #fff; font-size: clamp(1.8rem, 3vw, 2.5rem); line-height: 1.2; }
+.work-closing p { margin: 0 auto 24px; max-width: 560px; color: rgba(255,255,255,.88); }
+
+@media (max-width: 850px) {
+    .work-grid { grid-template-columns: 1fr; }
+    .work-page .home-hero { min-height: 520px; }
+}
+@media (max-width: 560px) {
+    .work-form-grid { grid-template-columns: 1fr; }
+}

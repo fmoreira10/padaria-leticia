@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio: pães, bolos, salgados e bebidas | Padaria Letícia</title>
+    <meta name="description" content="Veja o cardápio da Padaria Letícia: pães, bolos, doces, salgados, lanches, biscoitos, frios e bebidas. Tradição familiar em Belo Horizonte desde 1996.">
+    <meta name="theme-color" content="#6b1820">
+    <meta name="author" content="Padaria Letícia">
+    <link rel="canonical" href="https://padarialeticia.com/cardapio.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Padaria Letícia">
+    <meta property="og:title" content="Cardápio: pães, bolos, salgados e bebidas | Padaria Letícia">
+    <meta property="og:description" content="Conheça os pães, bolos, doces, salgados, lanches e bebidas da Padaria Letícia.">
+    <meta property="og:url" content="https://padarialeticia.com/cardapio.html">
+    <meta property="og:image" content="https://padarialeticia.com/images/interno.jpeg">
+    <meta property="og:image:alt" content="Ambiente interno da Padaria Letícia">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cardápio: pães, bolos, salgados e bebidas | Padaria Letícia">
+    <meta name="twitter:description" content="Conheça os pães, bolos, doces, salgados, lanches e bebidas da Padaria Letícia.">
+    <meta name="twitter:image" content="https://padarialeticia.com/images/interno.jpeg">
+
+    <link rel="icon" href="images/Favicon.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="cardapio.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://padarialeticia.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Cardápio", "item": "https://padarialeticia.com/cardapio.html" }
+        ]
+    }
+    </script>
+</head>
+
+<body class="home-page cardapio-page">
+    <a class="skip-link" href="#itens">Pular para o cardápio</a>
+
+    <main id="conteudo">
+
+        <!-- CAPA -->
+        <section class="home-hero" aria-labelledby="cardapio-titulo">
+            <div class="home-hero-overlay"></div>
+
+            <header class="site-header">
+                <div class="container header">
+                    <a class="logo" href="/" aria-label="Padaria Letícia - Página inicial">
+                        <img src="images/Logo.png" alt="Padaria Letícia desde 1996">
+                    </a>
+
+                    <div class="header-navigation" id="menu-mobile">
+                        <nav class="nav-left" aria-label="Navegação principal">
+                            <a href="/">Início</a>
+                            <a href="historia.html">Nossa história</a>
+                            <a href="produtos.html">Produtos</a>
+                            <a href="cardapio.html" aria-current="page">Cardápio</a>
+                        </nav>
+                        <nav class="nav-right" aria-label="Navegação complementar">
+                            <a href="/#avaliacoes">Avaliações</a>
+                            <a href="/#localizacao">Visite-nos</a>
+                            <a href="contato.html">Contato</a>
+                            <a class="nav-cta" href="https://pages.padarialeticia.com/" target="_blank" rel="noopener noreferrer">Para empresas</a>
+                        </nav>
+                    </div>
+
+                    <button class="menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">
+                        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </header>
+
+            <div class="container home-hero-content">
+                <span class="home-eyebrow">Padaria Letícia · Desde 1996</span>
+                <h1 id="cardapio-titulo">Nosso cardápio</h1>
+                <p>Pães, bolos, doces, salgados, lanches e bebidas para todos os momentos do seu dia.</p>
+                <div class="home-hero-buttons">
+                    <a href="#itens" class="home-btn home-btn-primary">Ver o cardápio</a>
+                    <a href="https://wa.me/553134583666?text=Ol%C3%A1!%20Vi%20o%20card%C3%A1pio%20no%20site%20da%20Padaria%20Let%C3%ADcia." class="home-btn home-btn-outline" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Fale pelo WhatsApp
+                    </a>
+                </div>
+                <p class="cardapio-hours"><i class="fa-regular fa-clock" aria-hidden="true"></i> Todos os dias, das 06h às 21h</p>
+            </div>
+        </section>
+
+        <!-- BUSCA E CATEGORIAS -->
+        <div class="cardapio-toolbar" id="itens">
+            <div class="container">
+                <div class="cardapio-busca">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <label for="busca" class="cardapio-sr">Buscar no cardápio</label>
+                    <input type="search" id="busca" placeholder="Buscar no cardápio (ex.: pão de queijo)" autocomplete="off">
+                </div>
+                <nav class="cardapio-chips" aria-label="Categorias do cardápio">
+                    <a href="#paes"><i class="fa-solid fa-bread-slice" aria-hidden="true"></i> Pães</a>
+                    <a href="#bolos"><i class="fa-solid fa-cake-candles" aria-hidden="true"></i> Bolos e tortas</a>
+                    <a href="#doces"><i class="fa-solid fa-cookie-bite" aria-hidden="true"></i> Doces</a>
+                    <a href="#salgados"><i class="fa-solid fa-pizza-slice" aria-hidden="true"></i> Salgados</a>
+                    <a href="#lanches"><i class="fa-solid fa-burger" aria-hidden="true"></i> Lanches</a>
+                    <a href="#biscoitos"><i class="fa-solid fa-cookie" aria-hidden="true"></i> Biscoitos e sequilhos</a>
+                    <a href="#frios"><i class="fa-solid fa-cheese" aria-hidden="true"></i> Frios e complementos</a>
+                    <a href="#bebidas"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i> Bebidas</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="cardapio-aviso">
+            <div class="container">
+                <p><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Os itens podem variar conforme a produção do dia. Para valores, disponibilidade e encomendas, <a href="https://wa.me/553134583666?text=Ol%C3%A1!%20Vi%20o%20card%C3%A1pio%20no%20site%20da%20Padaria%20Let%C3%ADcia." target="_blank" rel="noopener noreferrer">fale com a gente pelo WhatsApp</a>.</p>
+            </div>
+        </div>
+
+        <p class="cardapio-vazio" id="sem-resultado" role="status" hidden>Nenhum item encontrado. Tente outra palavra ou fale com a gente pelo WhatsApp.</p>
+
+        <!-- PÃES -->
+        <section class="cardapio-categoria section-padding" id="paes" aria-labelledby="t-paes">
+            <div class="container">
+                <div class="cardapio-titulo">
+                    <span class="cardapio-icone"><i class="fa-solid fa-bread-slice" aria-hidden="true"></i></span>
+                    <div>
+                        <span class="home-section-tag">Da nossa padaria</span>
+                        <h2 id="t-paes">Pães</h2>
+                        <p>O cheirinho de pão fresquinho para começar bem o dia.</p>
+                    </div>
+                </div>
+                <ul class="cardapio-lista">
+                        <li class="cardapio-item"><img src="images/cardapio/pao-frances.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão francês</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-de-forma.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de forma</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-de-queijo.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de queijo</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-doce.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão doce</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-sovado.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão sovado</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-integral.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão integral</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-de-milho.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de milho</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-de-batata.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de batata</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-de-hamburguer.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de hambúrguer</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-de-cachorro-quente.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de cachorro-quente</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/baguete.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Baguete</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/broa-de-fuba.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Broa de fubá</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/bisnaguinha.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bisnaguinha</span></li>
+                </ul>
+            </div>
+        </section>
+        <!-- BOLOS E TORTAS -->
+        <section class="cardapio-categoria cardapio-categoria-alt section-padding" id="bolos" aria-labelledby="t-bolos">
+            <div class="container">
+                <div class="cardapio-titulo">
+                    <span class="cardapio-icone"><i class="fa-solid fa-cake-candles" aria-hidden="true"></i></span>
+                    <div>
+                        <span class="home-section-tag">Para compartilhar</span>
+                        <h2 id="t-bolos">Bolos e tortas</h2>
+                        <p>Sabores caseiros para o café e para celebrar.</p>
+                    </div>
+                </div>
+                <ul class="cardapio-lista">
+                        <li class="cardapio-item"><img src="images/cardapio/bolo-de-cenoura.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo de cenoura</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/bolo-de-chocolate.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo de chocolate</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/bolo-de-fuba.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo de fubá</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/bolo-de-milho.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo de milho</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/bolo-de-laranja.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo de laranja</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/bolo-de-coco.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo de coco</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/bolo-formigueiro.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolo formigueiro</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/tortas-doces.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Tortas doces</span></li>
+                </ul>
+            </div>
+        </section>
+        <!-- DOCES -->
+        <section class="cardapio-categoria section-padding" id="doces" aria-labelledby="t-doces">
+            <div class="container">
+                <div class="cardapio-titulo">
+                    <span class="cardapio-icone"><i class="fa-solid fa-cookie-bite" aria-hidden="true"></i></span>
+                    <div>
+                        <span class="home-section-tag">Um toque de doçura</span>
+                        <h2 id="t-doces">Doces</h2>
+                        <p>Pequenas delícias para adoçar a rotina.</p>
+                    </div>
+                </div>
+                <ul class="cardapio-lista">
+                        <li class="cardapio-item"><img src="images/cardapio/sonho.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Sonho</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/rosquinha-doce.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Rosquinha doce</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/roscas.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Roscas</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/donuts.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Donuts</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/brigadeiro.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Brigadeiro</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/beijinho.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Beijinho</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pudim.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pudim</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/panetone.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Panetone</span></li>
+                </ul>
+            </div>
+        </section>
+        <!-- SALGADOS -->
+        <section class="cardapio-categoria cardapio-categoria-alt section-padding" id="salgados" aria-labelledby="t-salgados">
+            <div class="container">
+                <div class="cardapio-titulo">
+                    <span class="cardapio-icone"><i class="fa-solid fa-pizza-slice" aria-hidden="true"></i></span>
+                    <div>
+                        <span class="home-section-tag">Para a pausa do dia</span>
+                        <h2 id="t-salgados">Salgados</h2>
+                        <p>Opções saborosas para o lanche.</p>
+                    </div>
+                </div>
+                <ul class="cardapio-lista">
+                        <li class="cardapio-item"><img src="images/cardapio/coxinha.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Coxinha</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/empada.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Empada</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/esfirra.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Esfirra</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pastel-assado.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pastel assado</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pastel-frito.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pastel frito</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/enroladinho-de-salsicha.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Enroladinho de salsicha</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/quibe.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Quibe</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/risole.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Risole</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-de-batata-recheado.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão de batata recheado</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/mini-pizza.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Mini pizza</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/torta-salgada.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Torta salgada</span></li>
+                </ul>
+            </div>
+        </section>
+        <!-- LANCHES -->
+        <section class="cardapio-categoria section-padding" id="lanches" aria-labelledby="t-lanches">
+            <div class="container">
+                <div class="cardapio-titulo">
+                    <span class="cardapio-icone"><i class="fa-solid fa-burger" aria-hidden="true"></i></span>
+                    <div>
+                        <span class="home-section-tag">Feitos na hora</span>
+                        <h2 id="t-lanches">Lanches</h2>
+                        <p>Uma pausa gostosa durante o dia.</p>
+                    </div>
+                </div>
+                <ul class="cardapio-lista">
+                        <li class="cardapio-item"><img src="images/cardapio/misto-quente.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Misto-quente</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/misto-com-ovo.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Misto com ovo</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/sanduiche-natural.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Sanduíche natural</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-na-chapa.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão na chapa</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-com-manteiga.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão com manteiga</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-com-queijo.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão com queijo</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/pao-com-ovo.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Pão com ovo</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/queijo-quente.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Queijo quente</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/bauru.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bauru</span></li>
+                </ul>
+            </div>
+        </section>
+        <!-- BISCOITOS E SEQUILHOS -->
+        <section class="cardapio-categoria cardapio-categoria-alt section-padding" id="biscoitos" aria-labelledby="t-biscoitos">
+            <div class="container">
+                <div class="cardapio-titulo">
+                    <span class="cardapio-icone"><i class="fa-solid fa-cookie" aria-hidden="true"></i></span>
+                    <div>
+                        <span class="home-section-tag">Para acompanhar o café</span>
+                        <h2 id="t-biscoitos">Biscoitos e sequilhos</h2>
+                        <p>Crocantes e amanteigados, para levar para casa.</p>
+                    </div>
+                </div>
+                <ul class="cardapio-lista">
+                        <li class="cardapio-item"><img src="images/cardapio/biscoito-de-polvilho.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Biscoito de polvilho</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/sequilhos.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Sequilhos</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/biscoito-amanteigado.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Biscoito amanteigado</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/bolacha-de-maisena.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolacha de maisena</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/bolacha-cream-cracker.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Bolacha cream cracker</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/cookies.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Cookies</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/biscoito-de-queijo.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Biscoito de queijo</span></li>
+                </ul>
+            </div>
+        </section>
+        <!-- FRIOS E COMPLEMENTOS -->
+        <section class="cardapio-categoria section-padding" id="frios" aria-labelledby="t-frios">
+            <div class="container">
+                <div class="cardapio-titulo">
+                    <span class="cardapio-icone"><i class="fa-solid fa-cheese" aria-hidden="true"></i></span>
+                    <div>
+                        <span class="home-section-tag">Para montar sua mesa</span>
+                        <h2 id="t-frios">Frios e complementos</h2>
+                        <p>Frios, queijos e itens para o seu café da manhã.</p>
+                    </div>
+                </div>
+                <ul class="cardapio-lista">
+                        <li class="cardapio-item"><img src="images/cardapio/presunto.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Presunto</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/mucarela.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Muçarela</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/queijo-prato.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Queijo prato</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/mortadela.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Mortadela</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/peito-de-peru.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Peito de peru</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/requeijao.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Requeijão</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/manteiga.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Manteiga</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/margarina.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Margarina</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/cream-cheese.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Cream cheese</span></li>
+                </ul>
+            </div>
+        </section>
+        <!-- BEBIDAS -->
+        <section class="cardapio-categoria cardapio-categoria-alt section-padding" id="bebidas" aria-labelledby="t-bebidas">
+            <div class="container">
+                <div class="cardapio-titulo">
+                    <span class="cardapio-icone"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i></span>
+                    <div>
+                        <span class="home-section-tag">Para acompanhar</span>
+                        <h2 id="t-bebidas">Bebidas</h2>
+                        <p>Uma bebida para qualquer hora do dia.</p>
+                    </div>
+                </div>
+                <ul class="cardapio-lista">
+                        <li class="cardapio-item"><img src="images/cardapio/cafe-expresso.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Café expresso</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/cafe-com-leite.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Café com leite</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/cappuccino.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Cappuccino</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/chocolate-quente.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Chocolate quente</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/achocolatado.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Achocolatado</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/leite.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Leite</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/suco-natural.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Suco natural</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/refrigerante.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Refrigerante</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/agua-mineral.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Água mineral</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/cha.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Chá</span></li>
+                        <li class="cardapio-item"><img src="images/cardapio/agua-de-coco.jpg" alt="" width="400" height="400" loading="lazy" decoding="async"><span>Água de coco</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CHAMADA FINAL -->
+        <section class="cardapio-closing">
+            <div class="container">
+                <span class="home-section-tag">Padaria Letícia · Desde 1996</span>
+                <h2>Não encontrou o que procurava?</h2>
+                <p>Fale com a nossa equipe ou venha nos visitar. Será um prazer atender você.</p>
+                <div class="cardapio-closing-buttons">
+                    <a href="/#localizacao" class="home-btn home-btn-primary">Visite-nos</a>
+                    <a href="https://wa.me/553134583666?text=Ol%C3%A1!%20Vi%20o%20card%C3%A1pio%20no%20site%20da%20Padaria%20Let%C3%ADcia." target="_blank" rel="noopener noreferrer" class="home-btn home-btn-whatsapp">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Fale pelo WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="home-footer">
+        <div class="container home-footer-grid">
+            <div class="home-footer-brand">
+                <a href="/" aria-label="Voltar ao início"><img src="images/Logo.png" alt="Padaria Letícia" loading="lazy" decoding="async"></a>
+                <p>Mais de 30 anos de tradição, carinho e sabor em Belo Horizonte.</p>
+            </div>
+
+            <div class="home-footer-links">
+                <h3>Navegação</h3>
+                <a href="/">Início</a>
+                <a href="historia.html">Nossa história</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="cardapio.html" aria-current="page">Cardápio</a>
+                <a href="/#galeria">Galeria</a>
+                <a href="contato.html">Contato</a>
+                <a href="trabalhe-conosco.html">Trabalhe conosco</a>
+                <a href="https://pages.padarialeticia.com/" target="_blank" rel="noopener noreferrer">Para empresas</a>
+            </div>
+
+            <div class="home-footer-contact">
+                <h3>Fale conosco</h3>
+                <p>Avenida Elias Antônio Issa, 1048</p>
+                <p>Bairro Letícia - Belo Horizonte - MG</p>
+                <p>Todos os dias, das 06h às 21h</p>
+                <a href="tel:+553134583666">(31) 3458-3666</a>
+            </div>
+
+            <div class="home-footer-social">
+                <h3>Acompanhe</h3>
+                <a href="https://www.instagram.com/padaria_leticia_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Padaria Letícia"><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</a>
+                <a href="https://wa.me/553134583666" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp da Padaria Letícia"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="home-footer-bottom">
+            <div class="container">
+                <p>© <span id="current-year">2026</span> Padaria Letícia. Todos os direitos reservados.</p>
+                <p>Tradição familiar desde 1996.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FLUTUANTE -->
+    <a href="https://wa.me/553134583666?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Padaria%20Let%C3%ADcia." class="home-whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Fale conosco pelo WhatsApp">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        var y = document.getElementById("current-year");
+        if (y) y.textContent = new Date().getFullYear();
+
+        // Busca no cardápio (ignora acentos e maiúsculas)
+        (function () {
+            var campo = document.getElementById("busca");
+            if (!campo) return;
+            var aviso = document.getElementById("sem-resultado");
+            var secoes = document.querySelectorAll(".cardapio-categoria");
+            function limpa(t) {
+                return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+            }
+            campo.addEventListener("input", function () {
+                var q = limpa(campo.value.trim());
+                var total = 0;
+                secoes.forEach(function (sec) {
+                    var visiveis = 0;
+                    sec.querySelectorAll(".cardapio-item").forEach(function (li) {
+                        var ok = !q || limpa(li.textContent).indexOf(q) !== -1;
+                        li.hidden = !ok;
+                        if (ok) visiveis++;
+                    });
+                    sec.hidden = visiveis === 0;
+                    total += visiveis;
+                });
+                aviso.hidden = total !== 0;
+            });
+        })();
+    </script>
+</body>
+</html>
