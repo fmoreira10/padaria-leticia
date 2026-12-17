@@ -14,13 +14,13 @@
 .products-category-nav a:hover { border-color: var(--red); background: var(--red); color: #fff; transform: translateY(-2px); }
 .products-category-nav a:hover i { color: #fff; }
 
-/* Categorias */
+/* Categorias: 4 por linha no computador */
 .products-category { background: #fff; }
 .products-category-alt { background: var(--paper); }
-.products-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+.products-page .products-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 .products-card { min-width: 0; overflow: hidden; border: 1px solid var(--border); border-radius: 8px; background: #fff; box-shadow: 0 5px 20px rgba(68,48,40,.055); transition: transform .22s, box-shadow .22s; }
 .products-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(68,48,40,.11); }
-.products-card img { width: 100%; height: 250px; object-fit: cover; }
+.products-card img { display: block; width: 100%; height: 230px; object-fit: cover; }
 .products-card-caption { padding: 17px 18px 20px; border-top: 6px solid var(--blue); }
 .products-page .products-card-caption h3 { margin: 0 0 7px; font-size: 1.18rem; }
 .products-card-caption p { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.55; }
@@ -32,22 +32,73 @@
 .products-closing p { margin: 0 auto 26px; max-width: 560px; color: var(--muted); }
 .products-closing-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
 
+/* Telas menores: 2 por linha */
 @media (max-width: 850px) {
-    .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .products-page .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
     .products-card img { height: 220px; }
 }
+
+/* Celular: continua 2 por linha */
 @media (max-width: 560px) {
     .products-page .home-hero { min-height: 620px; }
     .products-category-nav { gap: 8px; }
     .products-category-nav a { padding: 10px 13px; font-size: .84rem; }
-    .products-grid { gap: 12px; }
+    .products-page .products-grid { gap: 10px; }
     .products-card img { height: auto; aspect-ratio: 1 / 1; }
-    .products-card-caption { padding: 12px 12px 15px; border-top-width: 5px; }
+    .products-card-caption { padding: 12px 10px 14px; border-top-width: 5px; }
     .products-page .products-card-caption h3 { font-size: 1rem; }
     .products-card-caption p { font-size: .8rem; line-height: 1.45; }
     .products-closing-buttons .home-btn { width: 100%; }
 }
-@media (max-width: 380px) {
-    .products-grid { grid-template-columns: 1fr; }
-    .products-card img { aspect-ratio: 4 / 3; }
+/* PADARIA LETÍCIA — CSS DA PÁGINA PRODUTOS (substitui o produtos.css antigo)
+   Carregar depois de style.css e home.css. Cabeçalho, botões, rodapé, WhatsApp e cores vêm do home.css. */
+
+/* Capa */
+.products-page .home-hero { min-height: 600px; background-image: url("images/paes.jpg"); background-position: center 52%; }
+.products-page .products-hours { display: flex; align-items: center; gap: 9px; width: fit-content; margin: 24px 0 0; padding: 9px 14px; border: 1px solid rgba(255,255,255,.38); border-radius: 5px; background: rgba(20,15,12,.28); color: #fff; font-size: .9rem; font-weight: 600; line-height: 1.4; }
+.products-page .products-hours i { color: #f1d9c2; }
+
+/* Navegação entre categorias */
+.products-intro { position: relative; overflow: hidden; background: var(--paper); }
+.products-category-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.products-category-nav a { display: inline-flex; align-items: center; gap: 9px; padding: 12px 18px; border: 1px solid var(--border); border-radius: 5px; background: #fff; color: var(--brown); font-size: .9rem; font-weight: 700; transition: background-color .2s, color .2s, border-color .2s, transform .2s; }
+.products-category-nav a i { color: var(--blue-ink); transition: color .2s; }
+.products-category-nav a:hover { border-color: var(--red); background: var(--red); color: #fff; transform: translateY(-2px); }
+.products-category-nav a:hover i { color: #fff; }
+
+/* Categorias: 4 por linha no computador */
+.products-category { background: #fff; }
+.products-category-alt { background: var(--paper); }
+.products-page .products-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.products-card { min-width: 0; overflow: hidden; border: 1px solid var(--border); border-radius: 8px; background: #fff; box-shadow: 0 5px 20px rgba(68,48,40,.055); transition: transform .22s, box-shadow .22s; }
+.products-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(68,48,40,.11); }
+.products-card img { display: block; width: 100%; height: 230px; object-fit: cover; }
+.products-card-caption { padding: 17px 18px 20px; border-top: 6px solid var(--blue); }
+.products-page .products-card-caption h3 { margin: 0 0 7px; font-size: 1.18rem; }
+.products-card-caption p { margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.55; }
+
+/* Chamada final */
+.products-closing { position: relative; padding: 90px 0 80px; background: var(--paper); text-align: center; overflow: hidden; }
+.products-closing::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 12px; background: repeating-linear-gradient(90deg, var(--blue) 0 7px, var(--paper) 7px 16px); }
+.products-page .products-closing h2 { margin: 6px 0 12px; font-size: clamp(1.9rem, 3vw, 2.7rem); line-height: 1.2; }
+.products-closing p { margin: 0 auto 26px; max-width: 560px; color: var(--muted); }
+.products-closing-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+
+/* Telas menores: 2 por linha */
+@media (max-width: 850px) {
+    .products-page .products-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .products-card img { height: 220px; }
+}
+
+/* Celular: continua 2 por linha */
+@media (max-width: 560px) {
+    .products-page .home-hero { min-height: 620px; }
+    .products-category-nav { gap: 8px; }
+    .products-category-nav a { padding: 10px 13px; font-size: .84rem; }
+    .products-page .products-grid { gap: 10px; }
+    .products-card img { height: auto; aspect-ratio: 1 / 1; }
+    .products-card-caption { padding: 12px 10px 14px; border-top-width: 5px; }
+    .products-page .products-card-caption h3 { font-size: 1rem; }
+    .products-card-caption p { font-size: .8rem; line-height: 1.45; }
+    .products-closing-buttons .home-btn { width: 100%; }
 }
